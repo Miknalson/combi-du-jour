@@ -65,8 +65,8 @@
       "paper-engine.js": "47e1c50b55b3a50efe9ee5f0e700aac8a3a07a8fc757815b1a6e07a4b7212e92",
       "safe-multi-engine.js": "d1cc0aa35535c25d91b7184408269fc885d4f57eff77f24a2afb54379cc54e07",
       "paper-multi-engine.js": "8f147c61fd4ca43388f80cbda5b132c494792c49eda21c263d7609527362c99b",
-      "ticket-spread.js": "c0b132a06f8000c7f965ba548d8d6dea1a0775e9655049b2e88982fc652f9392",
-      "scripts/paper_multi_tests.cjs": "8bd25c1feb226cd560085ea0384569f144ded43ab76b65160f59d1cc008700bb",
+      "ticket-spread.js": "efea86dd934cac67ecb618175bbbe63e7cf1ceb1af0a0f4a5d022706ff2f9d3d",
+      "scripts/paper_multi_tests.cjs": "50617f7c1d120cd46e17a25bd7bdd4065b290c814330214865ec339a7f420b3d",
       "scripts/update_sports.py": "f44684c66fa1e71eb21d5df64132bcbe3200862036bd88dd7ede5ed3fb17966f"
     },
     "startedAt": "2026-11-28T06:16:58.923Z",
@@ -236,6 +236,17 @@
           "reason": "Safe foot relevé à 1,70–2,00 (ticket 50 % mini, sélections 60 % mini) car le Très sûr passe à 1,50–1,70. Algo et Safe des autres sports inchangés."
         },
         "endedAt": "2026-11-28T06:16:58.923Z"
+      }
+    ],
+    "amendments": [
+      {
+        "id": "2026-11-29-combine-tres-sur",
+        "appliedAt": "2026-11-29T07:58:03.543Z",
+        "files": [
+          "ticket-spread.js",
+          "scripts/paper_multi_tests.cjs"
+        ],
+        "reason": "Le Combiné très sûr (nouveau, juste après le Réel) est ajouté à la liste des tickets qui se partagent les matchs du jour. Règles Safe/Algo, cotes et mises inchangées."
       }
     ]
   },
@@ -1699,6 +1710,151 @@
       "searchLimited": false,
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "paper-multisport-v4|2026-11-29|algo|football",
+      "day": "2026-11-29",
+      "method": "algo",
+      "sport": "football",
+      "version": "algo-real-v1",
+      "createdAt": "2026-11-29T07:58:03.543Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 3.0212,
+      "probability": 0.2645658045784276,
+      "legs": [
+        {
+          "matchId": "ere-fortuna-sittard-heerenveen",
+          "sport": "football",
+          "home": "Fortuna Sittard",
+          "away": "Heerenveen",
+          "league": "ERE",
+          "kickoff": "2026-11-29T13:30Z",
+          "date": "2026-11-29",
+          "code": "2",
+          "label": "Victoire Heerenveen",
+          "o": 1.82,
+          "p": 0.5032996219771352,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:09Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "quoteSource": "api",
+          "est": false
+        },
+        {
+          "matchId": "liga2-mallorca-cd-castellon",
+          "sport": "football",
+          "home": "Mallorca",
+          "away": "CD Castellón",
+          "league": "LIGA2",
+          "kickoff": "2026-11-29T15:15Z",
+          "date": "2026-11-29",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.66,
+          "p": 0.5256626332027065,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "quoteSource": "api",
+          "est": false
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:53:13.345661+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-11-29|safe|football",
+      "day": "2026-11-29",
+      "method": "safe",
+      "sport": "football",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-11-29T07:58:03.543Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:53:13.345661+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-11-29|safe|rugby_xiii",
+      "day": "2026-11-29",
+      "method": "safe",
+      "sport": "rugby_xiii",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-11-29T07:58:03.543Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:53:13.345661+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
