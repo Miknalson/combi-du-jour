@@ -105,7 +105,8 @@ def run():
         except (OSError, ValueError):
             continue
         old = originals.get(sport, {})
-        if not doc.get('matches') and doc.get('status')=='quota' and old.get('status')=='ok' and any(0<=(now-dt.datetime.fromisoformat(m['asOf'].replace('Z','+00:00'))).total_seconds()<=86400 and dt.datetime.fromisoformat(m['kickoff'].replace('Z','+00:00'))>now for m in old.get('matches',[]) if m.get('asOf') and m.get('kickoff')):
+        # Relevé OddsPapi (basket, tennis) du jour gardé quand The Odds API n'a rien (quota, compétition « inactive ») : avant le 29/11/2026, le tennis était effacé.
+        if not doc.get('matches') and (doc.get('status')=='quota' or str(old.get('source','')).startswith('OddsPapi')) and old.get('status')=='ok' and any(0<=(now-dt.datetime.fromisoformat(m['asOf'].replace('Z','+00:00'))).total_seconds()<=86400 and dt.datetime.fromisoformat(m['kickoff'].replace('Z','+00:00'))>now for m in old.get('matches',[]) if m.get('asOf') and m.get('kickoff')):
             doc={**old,'partial':True,'collectionDeferred':'quota','lastAttemptAt':now.isoformat()}
             path.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n')
         if not doc.get('matches'):

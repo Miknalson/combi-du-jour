@@ -128,6 +128,30 @@ class FootballGoals(unittest.TestCase):
             self.assertEqual(len(calls), 2)
         self.assertNotIn('lastFootballDay', json.loads(C.LEDGER.read_text()))
 
+    def test_basket_tennis_daily_after_7am(self):
+        # 29/11 : le relevé basket/tennis partait vers 0 h 30 (Paris), ne voyait que des matchs finis et bloquait 2 jours.
+        import os
+        from unittest import mock
+        seen = []
+        def fake(api, sport, now):
+            seen.append((sport, now)); api.ledger['used'] += 2; return [], 0
+        C.LEDGER = C.DATA / 'oddspapi-budget.json'
+        C.LEDGER.write_text(json.dumps({'month': '2026-11', 'used': 0, 'lastDay': '2026-11-28', 'lastFootballDay': '2026-11-29'}))
+        with mock.patch.dict(os.environ, {'ODDSPAPI_KEY': 'k'}), mock.patch.object(C, 'collect', fake), \
+                mock.patch.object(C.dt, 'datetime', wraps=dt.datetime) as clock:
+            clock.now.return_value = dt.datetime(2026, 11, 28, 23, 33, tzinfo=dt.timezone.utc)  # 00:33 à Paris le 29
+            C.main()
+            self.assertEqual(seen, [])
+            clock.now.return_value = dt.datetime(2026, 11, 29, 7, 30, tzinfo=dt.timezone.utc)  # 08:30 à Paris
+            C.main()
+            self.assertEqual([s for s, _ in seen], ['basket', 'tennis'])
+            C.main()  # déjà fait aujourd'hui
+            self.assertEqual(len(seen), 2)
+            clock.now.return_value = dt.datetime(2026, 11, 30, 7, 30, tzinfo=dt.timezone.utc)  # lendemain : chaque jour
+            C.main()
+            self.assertEqual(len(seen), 4)
+        self.assertEqual(json.loads(C.LEDGER.read_text())['lastDay'], '2026-11-30')
+
     def test_team_names(self):
         self.assertTrue(C.same_team('Atalanta BC', 'Atalanta'))
         self.assertTrue(C.same_team('Inter Milan', 'Inter'))

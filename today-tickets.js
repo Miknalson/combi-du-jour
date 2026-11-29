@@ -1,6 +1,6 @@
 /* Tickets du jour + bilan, en haut de l'écran Analyse.
    Lecture seule : affiche les tickets fictifs déjà figés par les tâches automatiques
-   (data/tres-sur-tests.json, data/paper-tests-v2.json, data/safe-but-tests.json, data/combi23-tests.json, data/algo-mix-tests.json, data/reel-tests.json, data/simu-tests.json). Ne recalcule rien. */
+   (data/tres-sur-tests.json, data/paper-tests-v2.json, data/safe-but-tests.json, data/combi23-tests.json, data/algo-mix-tests.json, data/reel-tests.json, data/simu-tests.json, data/basket-tennis-tests.json). Ne recalcule rien. */
 (function(){
 'use strict';
 var box=document.getElementById('todayTickets'),bilan=document.getElementById('todayBilan');
@@ -22,10 +22,12 @@ var KINDS={
   safe_but:{name:'Safe but (ancien)',range:'buts · cote 1,50 à 2,00',tone:'k-but'},
   combi23:{name:'Combiné 2 à 3',range:'victoires · cote 2 à 3',tone:'k-c23'},
   algo_mix:{name:'Algo',range:'victoires + buts · cote 3 à 5',tone:'k-algo'},
+  basket:{name:'Basket',range:'victoires NBA Winamax · cote 1,50 à 2,20',tone:'k-sur'},
+  tennis:{name:'Tennis',range:'victoires Winamax · cote 1,50 à 2,20',tone:'k-sur'},
   simu:{name:'Simulation',range:'ta simulation personnelle · tes réglages',tone:'k-simu'},
   algo:{name:'Algo victoires (ancien)',range:'victoires seules · cote 3 à 5',tone:'k-algo'}
 };
-var ORDER=['reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','algo'];
+var ORDER=['reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','basket','tennis','algo'];
 // Tickets retirés : plus créés ni affichés (Algo victoires + buts, 0 gagné sur 4, retiré le 29/11/2026 à la demande de Nano ; Combiné 2 à 3, retiré le même jour).
 var RETIRED=['algo_mix','combi23'];
 var STATUS={won:['Gagné','st-won'],lost:['Perdu','st-lost'],pending:['En attente','st-wait'],void:['Annulé','st-void']};
@@ -66,7 +68,7 @@ function legScore(l){var m=findMatch(l);if(!m||!/^\d+\s*-\s*\d+$/.test(String(m.
  else if(l.marketFamily==='totals'&&Number.isFinite(Number(l.marketLine))){var side=code.split('|').pop();ok=side==='over'?h+a>l.marketLine:side==='under'?h+a<l.marketLine:null;}
  else if(window.SimuPerso&&(/^CS\d+-\d+$/.test(code)||code.indexOf('&')>-1)){var r=SimuPerso.make({},{}).settleCode(code,h,a);ok=r===null?null:!!r;}
  return {text:h+'-'+a,ok:ok,final:m.scoreStatus!=='live'};}
-function scoreBadge(l){var s=legScore(l);if(!s){var m=findMatch(l);return m&&window.LiveScores?LiveScores.badge(m):'';}return '<span class="tt-score '+(s.ok===true?'sc-ok':s.ok===false?'sc-ko':'')+'">'+esc(s.text)+(s.ok===true?' ✓':s.ok===false?' ✗':'')+'</span>';}
+function scoreBadge(l){if(l.result)return '<span class="tt-score '+(l.result==='won'?'sc-ok':l.result==='lost'?'sc-ko':'')+'">'+(l.result==='won'?'✓':l.result==='lost'?'✗':'annulé')+'</span>';var s=legScore(l);if(!s){var m=findMatch(l);return m&&window.LiveScores?LiveScores.badge(m):'';}return '<span class="tt-score '+(s.ok===true?'sc-ok':s.ok===false?'sc-ko':'')+'">'+esc(s.text)+(s.ok===true?' ✓':s.ok===false?' ✗':'')+'</span>';}
 // « J'ai joué ce ticket » : enregistre CE ticket (et pas une simulation) dans le suivi de l'appareil (cdj.bets).
 var BY_ID={};
 function bets(){try{return JSON.parse(localStorage.getItem('cdj.bets')||'[]')||[];}catch(e){return [];}}
@@ -228,9 +230,9 @@ function persoSimu(){if(!window.SimuPerso||!window.UefaCalendar)return Promise.r
 // Anciennes simulations enregistrées sans le nom des équipes : complété avec les matchs du jour.
 function fillNames(records){records.forEach(function(r){if(!r.perso)return;r.legs.forEach(function(l){if(l.home)return;var m=(SCORES[l.date]||[]).concat(SCORES[r.day]||[]).find(function(x){return x.id===l.matchId;});if(m){l.home=m.home;l.away=m.away;l.league=m.league;}else{l.home='?';l.away='?';}});});}
 
-Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json')]).then(function(v){
+Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json'),load('data/basket-tennis-tests.json')]).then(function(v){
   var perso=v.shift();NEWS=v[3];
-  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
+  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[],v[10]&&v[10].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
   if(perso.length)records=records.filter(function(r){return r.method!=='simu';}).concat(perso);
   var m=manual();
   if(!records.length){box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.hidden=true;return;}
