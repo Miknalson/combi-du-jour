@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1] / 'data'
-LEAGUES = {'PL':'eng.1','CHA':'eng.2','LIGA':'esp.1','LIGA2':'esp.2','SA':'ita.1','BL':'ger.1','BL2':'ger.2','L1':'fra.1','L2':'fra.2','POR':'por.1','POR2':'por.2','ERE':'ned.1','BEL':'bel.1','UCL':'uefa.champions','UEL':'uefa.europa','UECL':'uefa.europa.conf','UNL':'uefa.nations','EURO':'uefa.euro','EUROQ':'uefa.euroq','UWCL':'uefa.wchampions','TUR':'tur.1','DEN':'den.1','SWE':'swe.1','ROU':'rou.1','RUS':'rus.1','IRL':'irl.1'}
+LEAGUES = {'PL':'eng.1','CHA':'eng.2','LIGA':'esp.1','LIGA2':'esp.2','SA':'ita.1','BL':'ger.1','BL2':'ger.2','L1':'fra.1','L2':'fra.2','POR':'por.1','POR2':'por.2','ERE':'ned.1','BEL':'bel.1','UCL':'uefa.champions','UEL':'uefa.europa','UECL':'uefa.europa.conf','UNL':'uefa.nations','EURO':'uefa.euro','EUROQ':'uefa.euroq','UWCL':'uefa.wchampions','TUR':'tur.1','DEN':'den.1','SWE':'swe.1','ROU':'rou.1','RUS':'rus.1','SUI':'sui.1','IRL':'irl.1'}
 # Pologne, Serbie et Ukraine : ESPN répond toujours 400 (non couvertes). Ces scores restent relevés par la tâche de nuit.
 
 def team(value, league):

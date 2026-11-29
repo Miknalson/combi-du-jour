@@ -41,7 +41,8 @@ LEAGUES = [
     ('soccer_sweden_allsvenskan', 'SWE', False, 'sweden/allsvenskan'),
     ('soccer_poland_ekstraklasa', 'POL', False, 'poland/ekstraklasa'),
     ('soccer_league_of_ireland', 'IRL', False, 'ireland/premier-division'),
-    ('soccer_russia_premier_league', 'RUS', False, 'russia/premier-league'),
+    # Russie remplacée par la Suisse le 29/11/2026 (demande de Nano).
+    ('soccer_switzerland_superleague', 'SUI', False, 'switzerland/super-league'),
     ('soccer_portugal_segunda_liga', 'POR2', False, 'portugal/liga-portugal-2'),
     ('soccer_romania_liga_1', 'ROU', False, 'romania/superliga'),
     ('soccer_serbia_super_liga', 'SRB', False, 'serbia/super-liga'),
