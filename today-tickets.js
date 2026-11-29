@@ -13,7 +13,8 @@ revealHash();window.addEventListener('hashchange',revealHash);
 var WINAMAX='https://www.winamax.fr/paris-sportifs';
 var SPORTS={football:'Foot',basket:'Basket',tennis:'Tennis',rugby_xv:'Rugby XV',rugby_xiii:'Rugby XIII',football_us:'Foot US',mixed:'Mix',hockey:'Hockey',volley:'Volley'};
 var KINDS={
-  reel:{name:'Réel',range:'le plus sûr · cote Winamax 1,50 à 3 · 58 % mini',tone:'k-reel'},
+  reel:{name:'Réel',range:'le plus sûr · cote Winamax 1,50 à 3 · 60 % mini',tone:'k-reel'},
+  combi_sur:{name:'Combiné très sûr',range:'2 à 3 victoires à 70 % · cote 1,50 à 2,20 · à jouer à part du Réel',tone:'k-sur'},
   tres_sur_bas:{name:'Très sûr 1,20',range:'cote 1,20 à 1,35',tone:'k-sur'},
   tres_sur:{name:'Très sûr',range:'cote 1,50 à 1,70',tone:'k-sur'},
   safe:{name:'Safe',range:'cote 1,50 à 2,00',tone:'k-safe'},
@@ -24,7 +25,9 @@ var KINDS={
   simu:{name:'Simulation',range:'ta simulation personnelle · tes réglages',tone:'k-simu'},
   algo:{name:'Algo victoires (ancien)',range:'victoires seules · cote 3 à 5',tone:'k-algo'}
 };
-var ORDER=['reel','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','algo_mix','simu','algo'];
+var ORDER=['reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','algo'];
+// Tickets retirés : plus créés ni affichés (Algo victoires + buts, 0 gagné sur 4, retiré le 29/11/2026 à la demande de Nano ; Combiné 2 à 3, retiré le même jour).
+var RETIRED=['algo_mix','combi23'];
 var STATUS={won:['Gagné','st-won'],lost:['Perdu','st-lost'],pending:['En attente','st-wait'],void:['Annulé','st-void']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function num(x,d){return Number(x).toFixed(d==null?2:d).replace('.',',');}
@@ -124,7 +127,7 @@ function renderToday(records,m){
   // Réel v2 : pas de pari forcé. Le dire clairement les jours sans match assez sûr.
   var reelNo=records.some(function(r){return r.method==='reel'&&r.day===day&&r.status==='no_pick';});
   missing=missing.filter(function(k){return !(k==='reel'&&reelNo);});
-  head+=reelNo?'<p class="tt-noreel"><b>Pas de Réel aujourd’hui.</b> Aucun ticket entre 1,50 et 3 n’atteint 58 % de chances chez Winamax. Mieux vaut ne pas miser que forcer un pari.</p>':'';
+  head+=reelNo?'<p class="tt-noreel"><b>Pas de Réel aujourd’hui.</b> Aucun ticket entre 1,50 et 3 n’atteint 60 % de chances chez Winamax. Mieux vaut ne pas miser que forcer un pari.</p>':'';
   if(!list.length){box.innerHTML=head+'<p class="tt-empty">Pas encore de ticket figé. Les tickets apparaissent après la collecte du matin.</p>';return;}
   box.innerHTML=head+'<div class="tt-grid">'+list.map(function(r){return card(r,outcome(r,m),day);}).join('')+'</div>'+
     newsBlock(day)+
@@ -224,9 +227,9 @@ function persoSimu(){if(!window.SimuPerso||!window.UefaCalendar)return Promise.r
 // Anciennes simulations enregistrées sans le nom des équipes : complété avec les matchs du jour.
 function fillNames(records){records.forEach(function(r){if(!r.perso)return;r.legs.forEach(function(l){if(l.home)return;var m=(SCORES[l.date]||[]).concat(SCORES[r.day]||[]).find(function(x){return x.id===l.matchId;});if(m){l.home=m.home;l.away=m.away;l.league=m.league;}else{l.home='?';l.away='?';}});});}
 
-Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json')]).then(function(v){
+Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json')]).then(function(v){
   var perso=v.shift();NEWS=v[3];
-  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[]).filter(function(r){return KINDS[r.method]&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
+  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
   if(perso.length)records=records.filter(function(r){return r.method!=='simu';}).concat(perso);
   var m=manual();
   if(!records.length){box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.hidden=true;return;}
