@@ -1,11 +1,18 @@
 {
-  "updatedAt": "2026-11-29T08:08:43.386965+00:00",
-  "status": "ok",
+  "updatedAt": "2026-11-29T15:27:09.923149+00:00",
+  "status": "partial",
   "source": "ESPN public football scoreboards",
-  "queried": 0,
-  "updatedMatches": 0,
-  "pendingMatches": 0,
-  "unmatchedFixtures": 0,
-  "failures": [],
-  "message": "0 score(s) final(aux) de football récupéré(s)."
+  "queried": 12,
+  "updatedMatches": 9,
+  "pendingMatches": 9,
+  "unmatchedFixtures": 8,
+  "failures": [
+    {
+      "day": "2026-11-29",
+      "league": "POR2",
+      "type": "http",
+      "httpStatus": 400
+    }
+  ],
+  "message": "9 score(s) final(aux) de football récupéré(s). Certains résultats restent à vérifier : score absent, identité différente ou fin du temps réglementaire non confirmée."
 }
