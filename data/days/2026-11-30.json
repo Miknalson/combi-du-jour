@@ -1,8 +1,45 @@
 {
  "date": "2026-11-30",
- "updatedAt": "2026-11-27T07:51:32Z",
+ "updatedAt": "2026-11-29T07:51:23Z",
  "source": "Oddsportal (secours) + oddsportal (secours)",
  "matches": [
+  {
+   "id": "ukr-kudrivka-fc-kharkiv",
+   "league": "UKR",
+   "kickoff": "2026-11-30T11:00Z",
+   "home": "Kudrivka",
+   "away": "FC Kharkiv",
+   "o1": 7.75,
+   "oX": 4.8,
+   "o2": 1.36
+  },
+  {
+   "id": "srb-zemun-radnicki-1923",
+   "league": "SRB",
+   "kickoff": "2026-11-30T13:00Z",
+   "home": "Zemun",
+   "away": "Radnicki 1923",
+   "o1": 4.1,
+   "oX": 3.3,
+   "o2": 1.9,
+   "mine": {
+    "book": "Winamax France",
+    "bookKey": "winamax_fr",
+    "ou": {
+     "2.5": {
+      "o": 1.66,
+      "u": 1.8,
+      "asOf": "2026-11-28T06:13:21Z",
+      "quoteSource": "oddspapi"
+     }
+    },
+    "asOf": "2026-11-28T06:13:21Z",
+    "o1": 3.85,
+    "oX": 3.6,
+    "o2": 1.64,
+    "quoteSource": "oddspapi"
+   }
+  },
   {
    "id": "tur-goztepe-trabzonspor",
    "league": "TUR",
@@ -14,34 +51,34 @@
    "o2": 2.05
   },
   {
+   "id": "ukr-shakhtar-donetsk-bukovyna",
+   "league": "UKR",
+   "kickoff": "2026-11-30T16:00Z",
+   "home": "Shakhtar Donetsk",
+   "away": "Bukovyna",
+   "o1": 1.33,
+   "oX": 5.0,
+   "o2": 9.25
+  },
+  {
    "id": "sa-lecce-atalanta",
    "league": "SA",
    "kickoff": "2026-11-30T17:30Z",
    "home": "Lecce",
    "away": "Atalanta",
-   "o1": 4.2,
+   "o1": 4.3,
    "oX": 4.1,
-   "o2": 1.85
+   "o2": 1.87
   },
   {
-   "id": "por2-academica-torreense",
-   "league": "POR2",
+   "id": "den-odense-bk-fc-nordsjaelland",
+   "league": "DEN",
    "kickoff": "2026-11-30T18:00Z",
-   "home": "Academica",
-   "away": "Torreense",
-   "o1": 2.6,
-   "oX": 3.3,
-   "o2": 2.6
-  },
-  {
-   "id": "tur-besiktas-jk-galatasaray",
-   "league": "TUR",
-   "kickoff": "2026-11-30T18:00Z",
-   "home": "Besiktas JK",
-   "away": "Galatasaray",
-   "o1": 2.05,
-   "oX": 4.0,
-   "o2": 3.2
+   "home": "Odense BK",
+   "away": "FC Nordsjaelland",
+   "o1": 3.6,
+   "oX": 4.1,
+   "o2": 1.87
   },
   {
    "id": "pol-korona-kielce-cracovia-krakow",
@@ -54,24 +91,34 @@
    "o2": 3.3
   },
   {
+   "id": "por2-academica-torreense",
+   "league": "POR2",
+   "kickoff": "2026-11-30T18:00Z",
+   "home": "Academica",
+   "away": "Torreense",
+   "o1": 2.6,
+   "oX": 3.3,
+   "o2": 2.6
+  },
+  {
    "id": "rou-univ-craiova-dinamo-bucuresti",
    "league": "ROU",
    "kickoff": "2026-11-30T18:00Z",
    "home": "Univ. Craiova",
    "away": "Dinamo Bucuresti",
-   "o1": 1.68,
-   "oX": 3.8,
-   "o2": 4.6
+   "o1": 1.71,
+   "oX": 3.7,
+   "o2": 4.5
   },
   {
-   "id": "den-odense-bk-fc-nordsjaelland",
-   "league": "DEN",
+   "id": "tur-besiktas-jk-galatasaray",
+   "league": "TUR",
    "kickoff": "2026-11-30T18:00Z",
-   "home": "Odense BK",
-   "away": "FC Nordsjaelland",
-   "o1": 3.6,
+   "home": "Besiktas JK",
+   "away": "Galatasaray",
+   "o1": 2.1,
    "oX": 4.0,
-   "o2": 1.87
+   "o2": 3.15
   },
   {
    "id": "liga2-oviedo-celta-fortuna",
@@ -79,9 +126,9 @@
    "kickoff": "2026-11-30T19:30Z",
    "home": "Oviedo",
    "away": "Celta Fortuna",
-   "o1": 1.5,
+   "o1": 1.51,
    "oX": 4.5,
-   "o2": 7.0
+   "o2": 6.25
   },
   {
    "id": "sa-cagliari-ac-milan",
@@ -89,9 +136,9 @@
    "kickoff": "2026-11-30T19:45Z",
    "home": "Cagliari",
    "away": "AC Milan",
-   "o1": 5.25,
-   "oX": 3.9,
-   "o2": 1.71
+   "o1": 5.0,
+   "oX": 3.8,
+   "o2": 1.72
   },
   {
    "id": "liga-espanyol-getafe",
@@ -99,9 +146,9 @@
    "kickoff": "2026-11-30T20:00Z",
    "home": "Espanyol",
    "away": "Getafe",
-   "o1": 2.05,
-   "oX": 3.2,
-   "o2": 4.0
+   "o1": 2.0,
+   "oX": 3.3,
+   "o2": 4.4
   },
   {
    "id": "por-benfica-famalicao",
