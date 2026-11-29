@@ -182,6 +182,9 @@ jobs:
       - name: Consigner le ticket Réel (le plus sûr, cote 1,50 à 3)
         continue-on-error: true
         run: node scripts/reel.cjs
+      - name: Consigner le Combiné très sûr fictif (2 à 3 victoires, cote 1,50 à 2,20)
+        continue-on-error: true
+        run: node scripts/combi_sur.cjs
       - name: Consigner le ticket Très sûr fictif
         continue-on-error: true
         run: node scripts/tres_sur.cjs
@@ -191,15 +194,9 @@ jobs:
       - name: Consigner les tests fictifs sans passer d’ordre
         continue-on-error: true
         run: node scripts/paper_multi_tests.cjs
-      - name: Consigner le ticket Combiné 2 à 3 fictif
-        continue-on-error: true
-        run: node scripts/combi23.cjs
       - name: Consigner le ticket BTTS Oui fictif (2 matchs minimum, avant l’Algo qui prenait ses matchs)
         continue-on-error: true
         run: node scripts/safe_but.cjs
-      - name: Consigner le ticket Algo fictif (victoires + buts + les deux marquent)
-        continue-on-error: true
-        run: node scripts/algo_mix.cjs
       - name: Consigner le ticket Simulation fictif (simulation personnelle, handicaps, cote 2 à 3)
         continue-on-error: true
         run: node scripts/simu.cjs
@@ -231,6 +228,7 @@ jobs:
           git add data/paper-tests-v1.json data/paper-status-v1.json data/paper-tests-v2.json data/paper-status-v2.json 2>/dev/null || true
           if [ -f data/tres-sur-tests.json ]; then git add data/tres-sur-tests.json; fi
           if [ -f data/tres-sur-bas-tests.json ]; then git add data/tres-sur-bas-tests.json; fi
+          if [ -f data/combi-sur-tests.json ]; then git add data/combi-sur-tests.json; fi
           if [ -f data/safe-but-tests.json ]; then git add data/safe-but-tests.json; fi
           if [ -f data/combi23-tests.json ]; then git add data/combi23-tests.json; fi
           if [ -f data/algo-mix-tests.json ]; then git add data/algo-mix-tests.json; fi
