@@ -1532,6 +1532,51 @@
             "https://www.442fantasy.se/allsvenskan/kalmar-ff/",
             "https://kalmarff.se/infor-kalmar-ff-aik-vi-vill-sjalva-se-till-att-gora-jobbet-klart/"
           ]
+        },
+        "football|2026-11-29|fortuna sittard|heerenveen": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "Fortuna Sittard",
+          "away": "Heerenveen",
+          "kickoff": "2026-11-29T13:30Z",
+          "pick": "Victoire Heerenveen",
+          "checkedAt": "2026-11-29T07:41:45.609Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Un seul incertain côté Heerenveen; onze probable quasi type, pas de rotation signalée.",
+          "absents": [
+            "Hristiyan Petrov (incertain/blessé)"
+          ],
+          "sources": [
+            "https://opstellingvandaag.nl/eredivisie/fortuna-sittard-sc-heerenveen-29-11-2026/",
+            "https://www.fotmob.com/en-GB/matches/fortuna-sittard-vs-sc-heerenveen/2aj8i5",
+            "https://thefootballtube.com/fr/matches/fortuna-sittard-vs-heerenveen-8805"
+          ]
+        },
+        "football|2026-11-29|mallorca|cd castellon": {
+          "sport": "football",
+          "league": "LIGA2",
+          "home": "Mallorca",
+          "away": "CD Castellón",
+          "kickoff": "2026-11-29T15:15Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-29T07:41:45.609Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Bajas vérifiées; Suero récupéré, pas de rotation ni perte offensive clé signalée.",
+          "absents": [
+            "Antoniu Roca (blessé)",
+            "Manu Morlanes (blessé)",
+            "John Donald (incertain)",
+            "Fabrizio Brignani (blessé)",
+            "Fran Castillo (blessé)",
+            "Rodrigo Rêgo (blessé)"
+          ],
+          "sources": [
+            "https://www.rcdmallorca.es/noticias/luis-garcia-tenemos-una-grandisima-oportunidad-de-ganar-recortar-y-crecer-en-confianza",
+            "https://www.jornadaperfecta.com/segunda/partido/14247/mallorca-cd-castellon",
+            "https://castellonplaza.com/castellonplaza/deportes4966/pablo-hernandez-confirma-la-recuperacion-de-suero"
+          ]
         }
       },
       "calls": [
@@ -1566,10 +1611,18 @@
           "input": 52191,
           "output": 3539,
           "searches": 7
+        },
+        {
+          "at": "2026-11-29T07:41:45.609Z",
+          "model": "gpt-5.5",
+          "matches": 2,
+          "input": 36410,
+          "output": 2262,
+          "searches": 5
         }
       ],
       "status": "ok",
-      "updatedAt": "2026-11-29T07:26:16.364Z"
+      "updatedAt": "2026-11-29T07:41:45.609Z"
     }
   }
 }
