@@ -5,7 +5,7 @@
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.LiveScores=factory();})(typeof globalThis!=='undefined'?globalThis:this,function(){
 'use strict';
 // Mêmes codes que scripts/update_scores.py (Pologne, Serbie et Ukraine ne sont pas couvertes par ESPN : réponse 400).
-var LEAGUES={PL:'eng.1',CHA:'eng.2',LIGA:'esp.1',LIGA2:'esp.2',SA:'ita.1',BL:'ger.1',BL2:'ger.2',L1:'fra.1',L2:'fra.2',POR:'por.1',POR2:'por.2',ERE:'ned.1',BEL:'bel.1',UCL:'uefa.champions',UEL:'uefa.europa',UECL:'uefa.europa.conf',UNL:'uefa.nations',EURO:'uefa.euro',EUROQ:'uefa.euroq',UWCL:'uefa.wchampions',TUR:'tur.1',DEN:'den.1',SWE:'swe.1',ROU:'rou.1',RUS:'rus.1',IRL:'irl.1'};
+var LEAGUES={PL:'eng.1',CHA:'eng.2',LIGA:'esp.1',LIGA2:'esp.2',SA:'ita.1',BL:'ger.1',BL2:'ger.2',L1:'fra.1',L2:'fra.2',POR:'por.1',POR2:'por.2',ERE:'ned.1',BEL:'bel.1',UCL:'uefa.champions',UEL:'uefa.europa',UECL:'uefa.europa.conf',UNL:'uefa.nations',EURO:'uefa.euro',EUROQ:'uefa.euroq',UWCL:'uefa.wchampions',TUR:'tur.1',DEN:'den.1',SWE:'swe.1',ROU:'rou.1',RUS:'rus.1',SUI:'sui.1',IRL:'irl.1'};
 var WINDOW_BEFORE=5*60000,WINDOW_AFTER=4*3600000;
 function paris(t){return new Date(t).toLocaleDateString('en-CA',{timeZone:'Europe/Paris'});}
 function norm(s){return String(s||'').replace(/[øØ]/g,'o').replace(/[łŁ]/g,'l').replace(/ß/g,'ss').replace(/æ/g,'ae').replace(/œ/g,'oe').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\b(fc|cf|afc|sc|ac|women|w)\b/g,'').replace(/[^a-z0-9]+/g,'');}
