@@ -1,87 +1,80 @@
 {
   "sport": "basket",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-11-24T23:33:14.565618+00:00",
-  "status": "ok",
-  "matches": [
+  "updatedAt": "2026-11-29T07:51:46.032965+00:00",
+  "status": "quota",
+  "matches": [],
+  "leaguesQueried": 0,
+  "leaguesAvailable": 3,
+  "partial": true,
+  "competitions": [
     {
-      "id": "basket-oddspapi-id1100013273697014",
-      "sport": "basket",
-      "league": "USA · NBA",
-      "kickoff": "2026-11-25T00:00:00Z",
-      "home": "Orlando Magic",
-      "away": "Detroit Pistons",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-11-24T23:33:16Z",
-      "market": "h2h",
-      "o1": 1.96,
-      "o2": 1.7,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-11-24T23:33:16Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Orlando Magic",
-              "odds": 1.96,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Detroit Pistons",
-              "odds": 1.7,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||212.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "points",
-          "line": 212.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-11-24T23:33:16Z",
-          "outcomes": [
-            {
-              "code": "totals||212.5|over",
-              "side": "over",
-              "label": "Plus de 212,5 points",
-              "odds": 1.74,
-              "participant": ""
-            },
-            {
-              "code": "totals||212.5|under",
-              "side": "under",
-              "label": "Moins de 212,5 points",
-              "odds": 1.72,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_132",
-      "eventId": "id1100013273697014",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
+      "key": "basketball_euroleague",
+      "title": "Basketball Euroleague",
+      "active": true,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nba",
+      "title": "NBA",
+      "active": true,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nba_all_stars",
+      "title": "NBA All Star",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nba_championship_winner",
+      "title": "NBA Championship Winner",
+      "active": true,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nba_preseason",
+      "title": "NBA Preseason",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nba_summer_league",
+      "title": "NBA Summer League",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_nbl",
+      "title": "NBL",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_ncaab",
+      "title": "NCAAB",
+      "active": true,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_ncaab_championship_winner",
+      "title": "NCAAB Championship Winner",
+      "active": true,
+      "gender": "unspecified"
+    },
+    {
+      "key": "basketball_wnba",
+      "title": "WNBA",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "basketball_wncaab",
+      "title": "WNCAAB",
+      "active": false,
+      "gender": "women"
     }
   ],
-  "source": "OddsPapi (Winamax FR)",
-  "partial": false,
+  "winamaxUnavailableLeagues": 0,
   "femaleMatches": 0
 }
