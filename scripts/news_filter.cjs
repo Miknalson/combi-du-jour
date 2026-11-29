@@ -70,6 +70,7 @@ function pendingLegs(sports,dayDoc,list,journals){
   for(let round=0;round<N.rules.maxRounds;round++){
     const list=N.toCheck(pendingLegs(sports,dayDoc,N.excluded(day),journals),day,now);
     if(!list.length){day.status='ok';break;}
+    if(read(path.join(root,'data/ai-filter.json'),{enabled:true}).enabled===false){day.status='off';console.log('Filtre actu : arrêté par Nano (data/ai-filter.json), aucun appel OpenAI, aucun match écarté ('+list.length+' à vérifier).');break;}
     if(!key){day.status='no_key';console.log('Filtre actu : pas de clé OPENAI_API_KEY, aucun match écarté ('+list.length+' à vérifier).');break;}
     let res;
     try{res=await ask(list);}catch(e){day.status='error';day.error=String(e&&e.message||e).slice(0,200);console.log('Filtre actu : erreur, aucun match écarté.',day.error);break;}

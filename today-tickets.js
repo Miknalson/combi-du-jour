@@ -108,6 +108,7 @@ function card(r,res,today){
 // Filtre actu (data/news-checks.json) : matchs vérifiés par l'IA avant de figer les tickets, et ceux écartés.
 function newsBlock(day){var d=NEWS&&NEWS.days&&NEWS.days[day];if(!d)return '';
   var all=Object.keys(d.checks||{}).map(function(k){return d.checks[k];}),bad=all.filter(function(c){return c.verdict==='douteux'||c.verdict==='non_verifie'&&(c.tries||1)>=2;});
+  if(!all.length&&d.status==='off')return '<p class="tt-empty tt-news">Filtre IA arrêté ce jour-là : actu non vérifiée, aucun match écarté.</p>';
   if(!all.length)return d.status==='error'?'<p class="tt-empty tt-news">Vérification de l’actu par l’IA indisponible ce jour-là : aucun match écarté.</p>':'';
   function host(u){try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return '';}}
   return '<section class="tt-news"><h3>Actu de dernière minute</h3><p class="tt-empty">L’IA a lu les nouvelles de '+all.length+' match'+(all.length>1?'s':'')+' avant de faire les tickets. '+
