@@ -124,6 +124,40 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-11-29T07:30:59.205Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": null,
+      "probability": null,
+      "step": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "matches": 35,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "matches": 34,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }

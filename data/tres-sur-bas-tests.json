@@ -76,6 +76,58 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-bas-v1|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "tres_sur_bas",
+      "sport": "football",
+      "version": "tres-sur-bas-v1",
+      "createdAt": "2026-11-29T07:30:59.464Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.2,
+      "maxOdds": 1.35,
+      "odds": 1.23,
+      "probability": 0.7564199332648631,
+      "legs": [
+        {
+          "id": "football|bl-tsg-hoffenheim-augsburg|2026-11-29T16:30Z|totals||2.5|O2.5",
+          "matchId": "bl-tsg-hoffenheim-augsburg",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "BL",
+          "home": "TSG Hoffenheim",
+          "away": "Augsburg",
+          "kickoff": "2026-11-29T16:30Z",
+          "date": "2026-11-29",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.23,
+          "p": 0.7564199332648631,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "matches": 33
+        }
+      ]
     }
   ]
 }

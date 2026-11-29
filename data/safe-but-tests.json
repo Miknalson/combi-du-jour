@@ -214,6 +214,80 @@
           "matches": 54
         }
       ]
+    },
+    {
+      "id": "btts-v1|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-11-29T07:30:59.570Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.8225000000000002,
+      "probability": 0.4547157578473894,
+      "legs": [
+        {
+          "id": "football|bl-borussia-dortmund-bayer-leverkusen|2026-11-29T18:30Z|btts|BTTS_Y",
+          "matchId": "bl-borussia-dortmund-bayer-leverkusen",
+          "sport": "football",
+          "league": "BL",
+          "home": "Borussia Dortmund",
+          "away": "Bayer Leverkusen",
+          "kickoff": "2026-11-29T18:30Z",
+          "date": "2026-11-29",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.35,
+          "p": 0.6743261509443256,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|bl-sc-freiburg-rb-leipzig|2026-11-29T14:30Z|btts|BTTS_Y",
+          "matchId": "bl-sc-freiburg-rb-leipzig",
+          "sport": "football",
+          "league": "BL",
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "kickoff": "2026-11-29T14:30Z",
+          "date": "2026-11-29",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.35,
+          "p": 0.6743261509443256,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "matches": 31
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "matches": 32
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "rules": {
+      "version": "combi-sur-v1",
+      "sport": "football",
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "stake": 50,
+      "currency": "EUR",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "minLegProbability": 0.7,
+      "minTicketProbability": 0.5,
+      "minLegs": 2,
+      "maxLegs": 3,
+      "maxPool": 12,
+      "families": [
+        "h2h"
+      ],
+      "codes": [
+        "1",
+        "2"
+      ],
+      "quoteMaxAgeMinutes": 60,
+      "quotes": "cotes Winamax France relevées par API, jamais une moyenne de bookmakers ni une cote estimée"
+    },
+    "startedAt": "2026-11-29T07:30:59.345Z"
+  },
+  "records": [
+    {
+      "id": "combi-sur-v1|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "combi_sur",
+      "sport": "football",
+      "version": "combi-sur-v1",
+      "createdAt": "2026-11-29T07:30:59.345Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "matches": 35
+        }
+      ]
+    }
+  ]
+}

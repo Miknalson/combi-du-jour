@@ -105,6 +105,83 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "simu-v1|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-11-29T07:30:59.700Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.004,
+      "probability": 0.45343480451500395,
+      "legs": [
+        {
+          "matchId": "bl2-1-fc-magdeburg-fc-energie-cottbus",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "BL2",
+          "home": "1. FC Magdeburg",
+          "away": "FC Energie Cottbus",
+          "kickoff": "2026-11-29T12:30Z",
+          "date": "2026-11-29",
+          "bookKey": "winamax_fr",
+          "id": "football|bl2-1-fc-magdeburg-fc-energie-cottbus|2026-11-29T12:30Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap FC Energie Cottbus +1,5",
+          "o": 1.67,
+          "p": 0.565332440882477,
+          "est": true,
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        },
+        {
+          "matchId": "liga2-almeria-sporting-gijon",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "LIGA2",
+          "home": "Almería",
+          "away": "Sporting Gijón",
+          "kickoff": "2026-11-29T20:00Z",
+          "date": "2026-11-29",
+          "bookKey": "winamax_fr",
+          "id": "football|liga2-almeria-sporting-gijon|2026-11-29T20:00Z|H2+2.5",
+          "code": "H2+2.5",
+          "label": "Handicap Sporting Gijón +2,5",
+          "o": 1.2,
+          "p": 0.8020675477373946,
+          "est": true,
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketFamily": "handicap",
+          "marketLine": 2.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        }
+      ],
+      "oddsNote": "handicaps à cote estimée (≈), à vérifier chez Winamax",
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "matches": 30
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": false,
+          "matches": 29
+        }
+      ]
     }
   ]
 }

@@ -1106,10 +1106,470 @@
       "updatedAt": "2026-11-28T19:56:29.532Z"
     },
     "2026-11-29": {
-      "checks": {},
-      "calls": [],
+      "checks": {
+        "football|2026-11-29|as roma|monza": {
+          "sport": "football",
+          "league": "SA",
+          "home": "AS Roma",
+          "away": "Monza",
+          "kickoff": "2026-11-29T17:00Z",
+          "pick": "Victoire AS Roma",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Roma sans Pellegrini, joueur cadre/créateur; absence notable malgré seulement 2 forfaits confirmés.",
+          "absents": [
+            "Lorenzo Pellegrini (blessé)",
+            "Devyne Rensch (blessé)"
+          ],
+          "sources": [
+            "https://forzalupi.it/indisponibili/",
+            "https://www.hot-news.it/portal/news/25514-roma-monza-orario-dove-vederla-in-tv-e-streaming-e-probabili-formazioni"
+          ]
+        },
+        "football|2026-11-29|standard liege|club brugge": {
+          "sport": "football",
+          "league": "BEL",
+          "home": "Standard Liege",
+          "away": "Club Brugge",
+          "kickoff": "2026-11-29T17:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Pas d’hécatombe offensive signalée; Standard annoncé sans blessés, buteur brugeois attendu titulaire.",
+          "absents": [
+            "Club Brugge: Joel Ordóñez (blessé)",
+            "Club Brugge: Virgili (incertain)"
+          ],
+          "sources": [
+            "https://www.dailyil.com/en/games/belgianpro-2026-11-30-clb-std/",
+            "https://www.footballant.com/fr/football-data/league/5/injuries",
+            "https://mediapronos.com/pronostic-standard-liege-club-brugge-kv-compo-probable-29-11/"
+          ]
+        },
+        "football|2026-11-29|deportivo la coruna|barcelona": {
+          "sport": "football",
+          "league": "LIGA",
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "kickoff": "2026-11-29T15:15Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Barça a des absents, mais récupère Lamine, Rodri et Christensen; pas de rotation B annoncée.",
+          "absents": [
+            "Barcelona: Fermín López (suspendu)",
+            "Barcelona: Alejandro Balde (blessé)",
+            "Barcelona: Marc Bernal (blessé)",
+            "Barcelona: Roony Bardghji (blessé)",
+            "Barcelona: Xavi Espart (blessé)",
+            "Deportivo: Bright Ede (incertain)",
+            "Deportivo: Zakaria Eddahchouri (incertain)"
+          ],
+          "sources": [
+            "https://www.fcbarcelona.com/en/news/4615837/hansi-flick-we-have-a-quality-team/amp",
+            "https://as.com/futbol/primera/flick-recupera-a-rodri-christensen-y-lamine-f202611-n/",
+            "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/team-news/deportivo-vs-barcelona-injury-suspension-list-predicted-xis_609988.html"
+          ]
+        },
+        "football|2026-11-29|eintracht braunschweig|vfl wolfsburg": {
+          "sport": "football",
+          "league": "BL2",
+          "home": "Eintracht Braunschweig",
+          "away": "VfL Wolfsburg",
+          "kickoff": "2026-11-29T12:30Z",
+          "pick": "Victoire VfL Wolfsburg",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Wolfsburg a 5 absents officiels, dont Svanberg et Cleiton; compo défensive/milieu remaniée.",
+          "absents": [
+            "Rogério (blessé)",
+            "Trevor Benedict (blessé)",
+            "Mattias Svanberg (blessé)",
+            "Kento Shiogai (blessé)",
+            "Cleiton (suspendu)"
+          ],
+          "sources": [
+            "https://www.vfl-wolfsburg.de/matchcenter/matchcenter-maenner-2/2-bundesliga-spieltag-13-2026/2027/aufstellung",
+            "https://www.buli-tipphilfe.de/voraussichtliche-aufstellung/eintracht-braunschweig",
+            "https://www.eintracht.com/news/artikel/kein-langer-aufenthalt-gewuenscht"
+          ]
+        },
+        "football|2026-11-29|degerfors if|orgryte is": {
+          "sport": "football",
+          "league": "SWE",
+          "home": "Degerfors IF",
+          "away": "Örgryte IS",
+          "kickoff": "2026-11-29T14:00Z",
+          "pick": "Victoire Degerfors IF",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Degerfors privé de 4 joueurs dont 2 suspendus; absents représentant 19% des titularisations de ligue.",
+          "absents": [
+            "Daniel Sundgren (suspendu)",
+            "Y. Gideon (suspendu)",
+            "Juhani Pikkarainen (blessé)",
+            "Sebastian Ohlsson (blessé)"
+          ],
+          "sources": [
+            "https://totalodds.co.uk/allsvenskan/injuries",
+            "https://www.fotmob.com/matches/degerfors-vs-orgryte/29i8mb"
+          ]
+        },
+        "football|2026-11-29|tsg hoffenheim|augsburg": {
+          "sport": "football",
+          "league": "BL",
+          "home": "TSG Hoffenheim",
+          "away": "Augsburg",
+          "kickoff": "2026-11-29T16:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Absences surtout défensives; pas de forfait majeur offensif ni équipe B annoncée pour le pari buts.",
+          "absents": [
+            "Hoffenheim: Albian Hajdari (blessé)",
+            "Hoffenheim: Konstantinos De Cat (blessé)",
+            "Hoffenheim: Valentin Gendrey (blessé)",
+            "Hoffenheim: Robin Hranac (blessé)",
+            "Hoffenheim: Ozan Kabak (suspendu)",
+            "Augsburg: Banks (blessé)",
+            "Augsburg: Mounié (reprise)",
+            "Augsburg: Matsima (blessé)",
+            "Augsburg: Gouweleeuw (blessé)",
+            "Augsburg: Massengo (blessé)"
+          ],
+          "sources": [
+            "https://magazin.comunio.de/tsg-hoffenheim-fc-augsburg-voraussichtliche-aufstellungen-4/",
+            "https://www.sportsmole.co.uk/football/hoffenheim/preview/hoffenheim-vs-augsburg-prediction-team-news-lineups_610054.html",
+            "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/11/tsg-hoffenheim-vs-fc-augsburg/vorbericht"
+          ]
+        },
+        "football|2026-11-29|1 fc magdeburg|fc energie cottbus": {
+          "sport": "football",
+          "league": "BL2",
+          "home": "1. FC Magdeburg",
+          "away": "FC Energie Cottbus",
+          "kickoff": "2026-11-29T12:30Z",
+          "pick": "Victoire 1. FC Magdeburg",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Absences limitées côté Magdeburg; pas de perte clé ni rotation B signalée.",
+          "absents": [
+            "Lubambo Musonda (blessé)",
+            "Torben Müsel (blessé, déchirure musculaire)",
+            "Falko Michel (incertain, problèmes musculaires)"
+          ],
+          "sources": [
+            "https://www.buli-tipphilfe.de/voraussichtliche-aufstellung/energie-cottbus",
+            "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-magdeburg-vs-energie-cottbus-voraussichtliche-aufstellungen",
+            "https://www.buli-tipphilfe.de/sportwetten-tipps/magdeburg-cottbus-wett-tipp-prognose-2-bundesliga-2026-27"
+          ]
+        },
+        "football|2026-11-29|malmo ff|if brommapojkarna": {
+          "sport": "football",
+          "league": "SWE",
+          "home": "Malmo FF",
+          "away": "IF Brommapojkarna",
+          "kickoff": "2026-11-29T14:00Z",
+          "pick": "Victoire Malmo FF",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "3 suspendus + longue liste; Olsen/Jansson touchent des postes clés, XI remanié annoncé.",
+          "absents": [
+            "Stian Gregersen (suspendu)",
+            "Adrian Skogmar (suspendu)",
+            "Andrej Djuric (suspendu)",
+            "Warren Kamanzi (blessé longue durée)",
+            "Pontus Jansson (blessé longue durée)",
+            "Kenan Busuladzic (blessé longue durée)",
+            "Oscar Sjöstrand (blessé longue durée)",
+            "Emmanuel Ekong (reprise/rehab)",
+            "Robin Olsen (absence prévue à l'entraînement)",
+            "Omar Krajina (malade/incertain)"
+          ],
+          "sources": [
+            "https://stadionmalmo.se/nyheter/mff-utan-tre-avstangda-mot-bp-krajina-sjuk-infor-finalen",
+            "https://bollsvenskan.se/mff-infor-bp-gregersen-skogmar-och-djuric-avstangda-olsen-planerad-franvaro-krajina-sjuk-traningselva-testad/"
+          ]
+        },
+        "football|2026-11-29|brighton and hove albion|newcastle united": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Brighton and Hove Albion",
+          "away": "Newcastle United",
+          "kickoff": "2026-11-29T14:05Z",
+          "pick": "Victoire Brighton and Hove Albion",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Brighton a au moins 6 absents, dont Mitoma et plusieurs offensifs; risque nettement accru.",
+          "absents": [
+            "Costinha (suspendu)",
+            "Jaouen Hadjam (blessé/incertain selon sources)",
+            "Stefanos Tzimas (blessé)",
+            "Evan Ferguson (blessé)",
+            "Kaoru Mitoma (blessé)",
+            "Malick Yalcouyé (blessé)",
+            "Zadok Yohanna (blessé)",
+            "Matt O'Riley (incertain, cheville)"
+          ],
+          "sources": [
+            "https://www.racingpost.com/sport/football-tips/premier-league/brighton-vs-newcastle-predictions-team-news-odds-betting-tips-bet-builder-aBN9n4g2bY1K/",
+            "https://www.tntsports.co.uk/betting/tips/brighton-vs-newcastle-prediction-tips-and-odds-premier-league-29-11-26/",
+            "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/team-news/brighton--hove-albion-vs-newcastle-injury-suspension-list-predicted-xis_610047.html"
+          ]
+        },
+        "football|2026-11-29|feyenoord|ajax": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "Feyenoord",
+          "away": "Ajax",
+          "kickoff": "2026-11-29T13:30Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "BTTS fragile: Feyenoord et Ajax ont plusieurs absents/incertains, dont des offensifs clés.",
+          "absents": [
+            "Feyenoord: Thomas Beelen (jambe cassée)",
+            "Feyenoord: Gijs Smal (incertain)",
+            "Feyenoord: Jaden Slory Bos (genou)",
+            "Feyenoord: Bart Nieuwkoop (genou)",
+            "Feyenoord: Jeremiah St. Juste (jambe)",
+            "Feyenoord: Wessels (genou)",
+            "Feyenoord: Jakub Moder (incertain)",
+            "Feyenoord: Anis Hadj-Moussa (incertain)",
+            "Ajax: Simon Adingra (manque de rythme)",
+            "Ajax: Kasper Dolberg (genou)",
+            "Ajax: Luis Henrique (absent)",
+            "Ajax: Jorthy Mokio (jambe cassée)"
+          ],
+          "sources": [
+            "https://starting11.com/eredivisie",
+            "https://www.dailyil.com/en/games/eredivisie-2026-11-29-aja-fey/",
+            "https://news.bet365.nl/nl-nl/article/feyenoord-ajax-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026112517043766304"
+          ]
+        },
+        "football|2026-11-29|nec nijmegen|fc twente enschede": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "NEC Nijmegen",
+          "away": "FC Twente Enschede",
+          "kickoff": "2026-11-29T19:00Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Nombreuses absences/incertitudes des deux côtés; Twente perd notamment son gardien titulaire.",
+          "absents": [
+            "NEC: Bram Nuytinck (cheville)",
+            "NEC: Perr Schuurs (ischio/incertain)",
+            "NEC: Philippe Sandler (blessé/incertain selon sources)",
+            "NEC: Dele Thomas (disciplinaire/incertain)",
+            "FC Twente: Lars Unnerstall (blessé)",
+            "FC Twente: Thomas van den Belt (blessé)",
+            "FC Twente: Filip Thorvaldsen (blessé)",
+            "FC Twente: Krzysztof Kurowski (blessé)",
+            "FC Twente: Max Bruns (blessé)",
+            "FC Twente: Lemkin (incertain, muscle)"
+          ],
+          "sources": [
+            "https://opstellingvandaag.nl/eredivisie/nec-fc-twente-29-11-2026/",
+            "https://www.dailyil.com/en/games/eredivisie-2026-11-30-twe-nec/",
+            "https://www.sportsmole.co.uk/football/nec/preview/nijmegen-vs-fc-twente-prediction-team-news-lineups_610018.html"
+          ]
+        },
+        "football|2026-11-29|greuther furth|arminia bielefeld": {
+          "sport": "football",
+          "league": "BL2",
+          "home": "Greuther Fürth",
+          "away": "Arminia Bielefeld",
+          "kickoff": "2026-11-29T12:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Klaus, capitaine/meilleur buteur de Fürth, reste incertain avec plusieurs absents: risque pour le +2,5.",
+          "absents": [
+            "Felix Klaus (incertain, pied)",
+            "Maxim Dal (blessé)",
+            "Sacha Bansé (blessé)",
+            "Mika Wallentowitz (blessé)",
+            "Jordan Siebatcheu (blessé)",
+            "David Min (blessé)"
+          ],
+          "sources": [
+            "https://www.tipico.de/wett-tipps/sportwetten-news/greuther-fuerth-vs-arminia-bielefeld-voraussichtliche-aufstellungen",
+            "https://www.sgf1903.de/news/profis/gemeinsamkeit-demonstrieren",
+            "https://www.arminia.de/neues/schlagzeilen/detail/wir-muessen-umschaltmomente-in-torchancen-ummuenzen"
+          ]
+        },
+        "football|2026-11-29|sunderland|tottenham hotspur": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Sunderland",
+          "away": "Tottenham Hotspur",
+          "kickoff": "2026-11-29T14:05Z",
+          "pick": "Victoire Tottenham Hotspur",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Spurs privés de plusieurs offensifs et Bergvall incertain; effectif d’attaque amoindri pour une victoire sèche.",
+          "absents": [
+            "Sávio (blessé)",
+            "Xavi Simons (blessé)",
+            "Wilson Odobert (blessé)",
+            "Mathys Tel (blessé)",
+            "Mykhaylo Mudryk (blessé)",
+            "Lucas Bergvall (incertain, malade)",
+            "Tosin Adarabioyo (incertain)"
+          ],
+          "sources": [
+            "https://www.tottenhamhotspur.com/news/1268660/sunderland-vs-spurs-every-word-of-roberto-de-zerbis-pre-match-press-conference",
+            "https://www.sportsmole.co.uk/football/sunderland/injury-news/team-news/sunderland-vs-tottenham-injury-suspension-list-predicted-xis_609987.html",
+            "https://www.fotmob.com/en-GB/matches/sunderland-vs-tottenham-hotspur/2emo7x"
+          ]
+        },
+        "football|2026-11-29|borussia dortmund|bayer leverkusen": {
+          "sport": "football",
+          "league": "BL",
+          "home": "Borussia Dortmund",
+          "away": "Bayer Leverkusen",
+          "kickoff": "2026-11-29T18:30Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Guirassy est une option et Schick attendu; pas d’alerte offensive majeure ni rotation B signalée.",
+          "absents": [
+            "Emre Can (blessé)",
+            "Samuele Inácio (blessé)",
+            "Konstantelias (blessé)",
+            "Lerma (blessé)",
+            "Kennet Eichhorn (manque de rythme)",
+            "Martin Terrier (blessé)"
+          ],
+          "sources": [
+            "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+            "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/27/Kovac-vor-Leverkusen-Gegen-Dortmund-ist-es-schwierig-zu-spielen.html"
+          ]
+        },
+        "football|2026-11-29|sc freiburg|rb leipzig": {
+          "sport": "football",
+          "league": "BL",
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "kickoff": "2026-11-29T14:30Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Freiburg quasi complet; Leipzig a 3 absents dont 2 peu utilisés, sans rotation B annoncée.",
+          "absents": [
+            "Florent Muslija (blessé)",
+            "Marc Guiu (blessé)",
+            "Castello Lukeba (blessé)",
+            "Assan Ouédraogo (blessé)"
+          ],
+          "sources": [
+            "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+            "https://rbleipzig.com/en/match-news/rb-leipzig-sc-freiburg-match-preview-bundesliga-matchday-11-2026-11-25",
+            "https://www.scfreiburg.com/aktuell/nachrichten/profis/news/2026/27/effektiv-und-schwer-ausrechenbar"
+          ]
+        },
+        "football|2026-11-29|if elfsborg|gais": {
+          "sport": "football",
+          "league": "SWE",
+          "home": "IF Elfsborg",
+          "away": "GAIS",
+          "kickoff": "2026-11-29T14:00Z",
+          "pick": "Victoire IF Elfsborg",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Seul Wikström est titulaire régulier; pas de rotation forte signalée.",
+          "absents": [
+            "Lucas Hägg-Johansson (blessé, épaule)",
+            "Rasmus Wikström (blessé, fracture jambe)",
+            "Viggo Elfström (blessé, adducteurs)",
+            "Taylor Silverholt (blessé, cheville)",
+            "Marcus Rohdén (incertain, cuisse)",
+            "Per Frick (incertain)"
+          ],
+          "sources": [
+            "https://www.442fantasy.se/match/2026-11-29-if-elfsborg-vs-gais/",
+            "https://www.442fantasy.se/allsvenskan/if-elfsborg/",
+            "https://matchscan.co/en/database/allsvenskan/if-elfsborg"
+          ]
+        },
+        "football|2026-11-29|kalmar ff|aik": {
+          "sport": "football",
+          "league": "SWE",
+          "home": "Kalmar FF",
+          "away": "AIK",
+          "kickoff": "2026-11-29T14:00Z",
+          "pick": "Victoire Kalmar FF",
+          "checkedAt": "2026-11-29T07:26:16.364Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "5 absents/incertains dont Sætra et Magashy réguliers: effectif affaibli.",
+          "absents": [
+            "Aboubacar Keita (blessé, cuisse)",
+            "Noah Shamoun (blessé)",
+            "Elion Imeri (blessé, épaule)",
+            "Lars Sætra (incertain)",
+            "Abdussalam Magashy (incertain)"
+          ],
+          "sources": [
+            "https://www.442fantasy.se/match/2026-11-29-kalmar-ff-vs-aik/",
+            "https://www.442fantasy.se/allsvenskan/kalmar-ff/",
+            "https://kalmarff.se/infor-kalmar-ff-aik-vi-vill-sjalva-se-till-att-gora-jobbet-klart/"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "at": "2026-11-29T07:26:16.364Z",
+          "model": "gpt-5.5",
+          "matches": 6,
+          "input": 60632,
+          "output": 4141,
+          "searches": 8
+        },
+        {
+          "at": "2026-11-29T07:26:16.364Z",
+          "model": "gpt-5.5",
+          "matches": 5,
+          "input": 52075,
+          "output": 3840,
+          "searches": 7
+        },
+        {
+          "at": "2026-11-29T07:26:16.364Z",
+          "model": "gpt-5.5",
+          "matches": 4,
+          "input": 75549,
+          "output": 3862,
+          "searches": 11
+        },
+        {
+          "at": "2026-11-29T07:26:16.364Z",
+          "model": "gpt-5.5",
+          "matches": 2,
+          "input": 52191,
+          "output": 3539,
+          "searches": 7
+        }
+      ],
       "status": "ok",
-      "updatedAt": "2026-11-29T03:48:26.154Z"
+      "updatedAt": "2026-11-29T07:26:16.364Z"
     }
   }
 }

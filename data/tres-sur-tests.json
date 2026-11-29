@@ -310,6 +310,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-11-29|football",
+      "day": "2026-11-29",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-11-29T07:30:59.396Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5294999999999999,
+      "probability": 0.5818935273840683,
+      "legs": [
+        {
+          "id": "football|liga-deportivo-la-coruna-barcelona|2026-11-29T15:15Z|h2h||None|2",
+          "matchId": "liga-deportivo-la-coruna-barcelona",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "LIGA",
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "kickoff": "2026-11-29T15:15Z",
+          "date": "2026-11-29",
+          "code": "2",
+          "label": "Victoire Barcelona",
+          "o": 1.15,
+          "p": 0.8441462654702704,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:09Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|bel-standard-liege-club-brugge|2026-11-29T17:30Z|totals||2.5|O2.5",
+          "matchId": "bel-standard-liege-club-brugge",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "BEL",
+          "home": "Standard Liege",
+          "away": "Club Brugge",
+          "kickoff": "2026-11-29T17:30Z",
+          "date": "2026-11-29",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.33,
+          "p": 0.6893278465905406,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-29T07:26:12Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-29T07:26:07.540512+00:00",
+          "partial": true,
+          "matches": 35
+        }
+      ]
     }
   ]
 }
