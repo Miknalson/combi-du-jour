@@ -13,7 +13,7 @@ revealHash();window.addEventListener('hashchange',revealHash);
 var WINAMAX='https://www.winamax.fr/paris-sportifs';
 var SPORTS={football:'Foot',basket:'Basket',tennis:'Tennis',rugby_xv:'Rugby XV',rugby_xiii:'Rugby XIII',football_us:'Foot US',mixed:'Mix',hockey:'Hockey',volley:'Volley'};
 var KINDS={
-  reel:{name:'Réel',range:'le plus sûr · cote Winamax 1,50 à 3 · 58 % mini',tone:'k-reel'},
+  reel:{name:'Réel',range:'le plus sûr · cote Winamax 1,50 à 3 · 60 % mini',tone:'k-reel'},
   tres_sur_bas:{name:'Très sûr 1,20',range:'cote 1,20 à 1,35',tone:'k-sur'},
   tres_sur:{name:'Très sûr',range:'cote 1,50 à 1,70',tone:'k-sur'},
   safe:{name:'Safe',range:'cote 1,50 à 2,00',tone:'k-safe'},
@@ -124,7 +124,7 @@ function renderToday(records,m){
   // Réel v2 : pas de pari forcé. Le dire clairement les jours sans match assez sûr.
   var reelNo=records.some(function(r){return r.method==='reel'&&r.day===day&&r.status==='no_pick';});
   missing=missing.filter(function(k){return !(k==='reel'&&reelNo);});
-  head+=reelNo?'<p class="tt-noreel"><b>Pas de Réel aujourd’hui.</b> Aucun ticket entre 1,50 et 3 n’atteint 58 % de chances chez Winamax. Mieux vaut ne pas miser que forcer un pari.</p>':'';
+  head+=reelNo?'<p class="tt-noreel"><b>Pas de Réel aujourd’hui.</b> Aucun ticket entre 1,50 et 3 n’atteint 60 % de chances chez Winamax. Mieux vaut ne pas miser que forcer un pari.</p>':'';
   if(!list.length){box.innerHTML=head+'<p class="tt-empty">Pas encore de ticket figé. Les tickets apparaissent après la collecte du matin.</p>';return;}
   box.innerHTML=head+'<div class="tt-grid">'+list.map(function(r){return card(r,outcome(r,m),day);}).join('')+'</div>'+
     newsBlock(day)+

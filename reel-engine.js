@@ -6,11 +6,14 @@
    combinaison de victoires ne tombe dans la fourchette.
    v2 (28/11, validé par Nano) : plus de pari forcé. Le Réel ne sort que si le ticket atteint 58 % (sélections 60 % mini) ;
    sinon « pas de Réel aujourd'hui ». Rétro-test 32 jours (cotes moyennes −4 % ≈ Winamax) : Réel ~19 jours sur 32,
-   gagné 14 fois. Cotes Winamax réelles uniquement. */
+   gagné 14 fois. Cotes Winamax réelles uniquement.
+   v3 (29/11, choisi par Nano : « plus sûr, quitte à sauter des jours ») : ticket 60 % mini au lieu de 58 %.
+   Rétro-test 34 jours (24/10–28/11) : Réel ~18 à 20 jours sur 34 au lieu de 21 à 24, ~62 % de réussite attendue.
+   À cote 1,50 ou plus chez Winamax, aucun ticket ne dépasse ~63 % : monter plus haut supprimerait presque tous les jours. */
 (function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./safe-multi-engine'),require('./paper-engine'),require('./algo-mix-engine'));else root.TicketReel=factory(root.SafeMulti,root.PaperTests,root.AlgoMix);})(typeof globalThis!=='undefined'?globalThis:this,function(Safe,Paper,AlgoMix){
 'use strict';
-var RULES={version:'reel-v2',sport:'football',mode:'paper',realMoneyEnabled:false,stake:50,currency:'EUR',
- minOdds:1.50,maxOdds:3.00,minLegs:1,maxLegs:3,minLegOdds:1.10,maxPool:16,quoteMaxAgeMinutes:60,minTicketProbability:.58,
+var RULES={version:'reel-v3',sport:'football',mode:'paper',realMoneyEnabled:false,stake:50,currency:'EUR',
+ minOdds:1.50,maxOdds:3.00,minLegs:1,maxLegs:3,minLegOdds:1.10,maxPool:16,quoteMaxAgeMinutes:60,minTicketProbability:.60,
  steps:[{families:['h2h'],codes:['1','2'],minLegProbability:.60},
         {families:['h2h','totals','btts'],codes:['1','2','O2.5','U2.5','BTTS_Y','BTTS_N'],minLegProbability:.60}],
  quotes:'cotes Winamax France relevées par API, jamais une moyenne ni une estimation'};
