@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "rules": {
+      "version": "basket-tennis-v1",
+      "sports": [
+        "basket",
+        "tennis"
+      ],
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "stake": 50,
+      "currency": "EUR",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "minLegProbability": 0.55,
+      "minTicketProbability": 0.5,
+      "minLegs": 1,
+      "maxLegs": 3,
+      "maxPool": 14,
+      "horizonHours": 30,
+      "quoteMaxAgeMinutes": 90,
+      "voidAfterHours": 72,
+      "leagues": {
+        "basket": "NBA",
+        "tennis": "simples, hors Challenger / ITF / UTR"
+      },
+      "quotes": "cotes Winamax France relevées par OddsPapi, jamais une moyenne de bookmakers ni une cote estimée",
+      "results": "scores ESPN (NBA, ATP, WTA) ; sélection sans résultat 72 h après le début : annulée"
+    },
+    "startedAt": "2026-11-30T04:37:58.353Z"
+  },
+  "records": []
+}
