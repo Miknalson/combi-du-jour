@@ -431,13 +431,18 @@ def main():
     if ledger.get('month') != month:
         ledger = {'month': month, 'used': 0}
     force = bool(os.environ.get('ODDSPAPI_FORCE'))
+    # Collecte lancée à la main (bouton « Lancer la collecte maintenant ») : pas d'attente de 7 h. Le 30/11 à 5 h 37,
+    # le relevé football a été reporté et la collecte semblait n'avoir rien fait. Les règles d'essais restent en place
+    # et le jour n'est marqué fait que si des cotes Winamax sont vraiment trouvées : un essai trop tôt ne bloque rien.
+    manual = bool(os.environ.get('ODDSPAPI_MANUAL'))
+    early = paris_hour(now) < 7 and not manual
     before_used, before_last = ledger.get('used'), ledger.get('lastDay')
     api = Api(key, ledger)
     summary = {}
     # Football : une fois par jour, à partir de 7 h (Paris). Avant, Winamax n'a souvent pas encore publié les cotes
     # du jour : le relevé de 00:32 le 26/11 (lancé par le push « Scores du … ») n'a rien trouvé et a bloqué la journée.
     # Le jour n'est marqué « fait » que si des cotes ont vraiment été trouvées ; sinon la collecte suivante réessaie.
-    if paris_hour(now) < 7 and not force:
+    if early and not force:
         summary['football'] = 'avant 7 h (Paris) : relevé football reporté à la collecte du matin'
     elif ledger.get('lastFootballDay') != today and not force and not retry_allowed(ledger, today, now):
         summary['football'] = 'relevé football déjà tenté récemment : prochain essai dans moins d’une heure'
@@ -468,7 +473,7 @@ def main():
     last = ledger.get('lastDay')
     tries = ledger.get('sportTries') if (ledger.get('sportTries') or {}).get('day') == today else {'day': today, 'count': 0}
     due = force or last != today
-    if due and not force and paris_hour(now) < 7:
+    if due and not force and early:
         due = False
         print('OddsPapi : basket et tennis relevés à partir de 7 h (Paris).')
     elif due and not force and (tries['count'] >= SPORT_MAX_TRIES or tries.get('at') and
