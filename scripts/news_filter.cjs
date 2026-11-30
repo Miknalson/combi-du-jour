@@ -24,13 +24,19 @@ async function callOpenAI(body){
 
 async function ask(list){
   if(process.env.NEWS_FAKE_TEXT)return {verdicts:N.parse(process.env.NEWS_FAKE_TEXT,list),usage:{input:0,output:0,searches:0}}; // tests uniquement
-  const body={instructions:N.system,input:N.prompt(list,now),max_output_tokens:16000,reasoning:{effort:'medium'},
-    max_tool_calls:N.searches(list.length),
-    tools:[{type:'web_search',user_location:{type:'approximate',country:'FR',timezone:'Europe/Paris'}}]};
+  // Économie de tokens (30/11/2026) : la plupart des tokens consommés sont les pages web lues par la recherche.
+  // search_context_size 'low' en lit moins par recherche, et un raisonnement 'low' suffit pour lire une liste d'absents.
+  const tool={type:'web_search',search_context_size:'low',user_location:{type:'approximate',country:'FR',timezone:'Europe/Paris'}};
+  const body={instructions:N.system,input:N.prompt(list,now),max_output_tokens:16000,reasoning:{effort:'low'},
+    max_tool_calls:N.searches(list.length),tools:[tool]};
   let r,lastErr;
   for(const m of MODELS){
     try{r=await callOpenAI(Object.assign({model:m},body));MODEL=m;break;}
-    catch(e){lastErr=e;if(e.code==='model_not_found'||e.status===404||/model/i.test(e.message)&&e.status===400)continue;throw e;}
+    catch(e){
+      lastErr=e;
+      // Si le modèle refuse search_context_size, on réessaie sans (comme avant).
+      if(e.status===400&&/search_context_size/i.test(e.message)&&tool.search_context_size){delete tool.search_context_size;try{r=await callOpenAI(Object.assign({model:m},body));MODEL=m;break;}catch(e2){lastErr=e=e2;}}
+      if(e.code==='model_not_found'||e.status===404||/model/i.test(e.message)&&e.status===400)continue;throw e;}
   }
   if(!r)throw lastErr;
   const out=r.output||[],parts=out.filter(o=>o.type==='message').flatMap(o=>o.content||[]);
