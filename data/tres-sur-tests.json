@@ -388,6 +388,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-11-30|football",
+      "day": "2026-11-30",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-11-30T05:26:01.345Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5792000000000002,
+      "probability": 0.5777979378453594,
+      "legs": [
+        {
+          "id": "football|por-benfica-famalicao|2026-11-30T20:15Z|h2h||None|1",
+          "matchId": "por-benfica-famalicao",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "POR",
+          "home": "Benfica",
+          "away": "Famalicao",
+          "kickoff": "2026-11-30T20:15Z",
+          "date": "2026-11-30",
+          "code": "1",
+          "label": "Victoire Benfica",
+          "o": 1.12,
+          "p": 0.8635882477287,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-30T05:22:03Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|por-casa-pia-braga|2026-11-30T20:15Z|h2h||None|2",
+          "matchId": "por-casa-pia-braga",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "POR",
+          "home": "Casa Pia",
+          "away": "Braga",
+          "kickoff": "2026-11-30T20:15Z",
+          "date": "2026-11-30",
+          "code": "2",
+          "label": "Victoire Braga",
+          "o": 1.41,
+          "p": 0.6690664669939754,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-30T05:22:03Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-30T05:22:01.225995+00:00",
+          "partial": true,
+          "matches": 7
+        }
+      ]
     }
   ]
 }

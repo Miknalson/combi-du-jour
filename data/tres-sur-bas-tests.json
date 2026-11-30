@@ -130,6 +130,58 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-bas-v1|2026-11-30|football",
+      "day": "2026-11-30",
+      "method": "tres_sur_bas",
+      "sport": "football",
+      "version": "tres-sur-bas-v1",
+      "createdAt": "2026-11-30T05:26:01.427Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.2,
+      "maxOdds": 1.35,
+      "odds": 1.21,
+      "probability": 0.7909576103788392,
+      "legs": [
+        {
+          "id": "football|ukr-kudrivka-fc-kharkiv|2026-11-30T11:00Z|h2h||None|2",
+          "matchId": "ukr-kudrivka-fc-kharkiv",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UKR",
+          "home": "Kudrivka",
+          "away": "FC Kharkiv",
+          "kickoff": "2026-11-30T11:00Z",
+          "date": "2026-11-30",
+          "code": "2",
+          "label": "Victoire FC Kharkiv",
+          "o": 1.21,
+          "p": 0.7909576103788392,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-11-30T05:22:03Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-30T05:22:01.225995+00:00",
+          "partial": true,
+          "matches": 5
+        }
+      ]
     }
   ]
 }

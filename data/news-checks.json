@@ -1625,10 +1625,299 @@
       "updatedAt": "2026-11-29T19:55:02.694Z"
     },
     "2026-11-30": {
-      "checks": {},
-      "calls": [],
+      "checks": {
+        "football|2026-11-30|kudrivka|fc kharkiv": {
+          "sport": "football",
+          "league": "UKR",
+          "home": "Kudrivka",
+          "away": "FC Kharkiv",
+          "kickoff": "2026-11-30T11:00Z",
+          "pick": "Victoire FC Kharkiv",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Une seule absence signalée côté Kharkiv; pas de blessure majeure ni rotation B trouvée.",
+          "absents": [
+            "Artem Smoliakov (suspendu, source isolée)"
+          ],
+          "sources": [
+            "https://champslig.com/fixtures/kudrivka-vs-metalist-1925-kharkiv-28112026",
+            "https://stadiro.com/matches/ukraine/premier-league/2026-11-30/kudrivka-v-fc-kharkiv/",
+            "https://betora.app/team/kudrivka/injuries"
+          ]
+        },
+        "football|2026-11-30|shakhtar donetsk|bukovyna": {
+          "sport": "football",
+          "league": "UKR",
+          "home": "Shakhtar Donetsk",
+          "away": "Bukovyna",
+          "kickoff": "2026-11-30T16:00Z",
+          "pick": "Victoire Shakhtar Donetsk",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Kauã Elias, buteur clé, et plusieurs autres forfaits signalés: risque d'effectif supérieur.",
+          "absents": [
+            "Kauã Elias (blessure au pied)",
+            "Pedrinho (blessure musculaire)",
+            "Gleiker Mendoza (blessure à la cheville)",
+            "Marlon (blessure musculaire/jambe)"
+          ],
+          "sources": [
+            "https://kickoffscore.com/match/shakhtar-donetsk-vs-bukovyna/1565544",
+            "https://betora.app/team/shakhtar-donetsk/injuries",
+            "https://www.besoccer.com/team/injuries-suspensions/fc-shakhtar-donetsk"
+          ]
+        },
+        "football|2026-11-30|benfica|famalicao": {
+          "sport": "football",
+          "league": "POR",
+          "home": "Benfica",
+          "away": "Famalicao",
+          "kickoff": "2026-11-30T20:15Z",
+          "pick": "Victoire Benfica",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Barreiro seul forfait cadre; Aursnes incertain, Prestianni disponible; pas d'équipe B annoncée.",
+          "absents": [
+            "Leandro Barreiro (blessé)",
+            "Jaden Umeh (blessé)",
+            "Fredrik Aursnes (incertain)"
+          ],
+          "sources": [
+            "https://www.abola.pt/noticias/vote-qual-deve-ser-o-onze-do-benfica-contra-o-famalicao-2026112711411255227",
+            "https://match-ce-soir.fr/lineup/benfica-famalicao-compo-probable/",
+            "https://optimagoal.com/pt/liga-portugal/benfica-vs-famalicao-2026-11-30/"
+          ]
+        },
+        "football|2026-11-30|casa pia|braga": {
+          "sport": "football",
+          "league": "POR",
+          "home": "Casa Pia",
+          "away": "Braga",
+          "kickoff": "2026-11-30T20:15Z",
+          "pick": "Victoire Braga",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Un à deux absents signalés selon sources; impact faible, pas de rotation massive annoncée.",
+          "absents": [
+            "Sikou Niakaté (blessé)",
+            "Vitor Carvalho (incertain/blessure non précisée)"
+          ],
+          "sources": [
+            "https://zerozero.football/noticias/casa-pia-ac-x-sc-braga-antevisao-ausencias-e-onzes-provaveis/1273719",
+            "https://optimagoal.com/pt/liga-portugal/casa-pia-ac-vs-braga-2026-11-30/",
+            "https://m.dongqiudi.com/fr/injuries/50001450"
+          ]
+        },
+        "football|2026-11-30|cagliari|ac milan": {
+          "sport": "football",
+          "league": "SA",
+          "home": "Cagliari",
+          "away": "AC Milan",
+          "kickoff": "2026-11-30T19:45Z",
+          "pick": "Victoire AC Milan",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Milan arrive avec une longue liste d'absents et Modric incertain/forfait: effectif nettement diminué.",
+          "absents": [
+            "Ruben Loftus-Cheek (blessé)",
+            "Alexis Saelemaekers (blessé)",
+            "Matteo Gabbia (blessé)",
+            "Samuel Chukwueze (blessé)",
+            "Davide Bartesaghi (blessé)",
+            "Terracciano (blessé)",
+            "Luka Modric (incertain/forfait probable)"
+          ],
+          "sources": [
+            "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/cagliari-milan/formazioni",
+            "https://www.eurosport.it/calcio/serie-a/2026-2027/cagliari-milan-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23358996/story.shtml",
+            "https://www.eurosport.it/calcio/serie-a/2026-2027/probabili-formazioni-13a-giornata-serie-a-202627-titolari-indisponibili-squalificati-consigli-dubbi-ultime-sulle-scelte-in-ottica-fantacalcio_sto23358998/story.shtml"
+          ]
+        },
+        "football|2026-11-30|espanyol|getafe": {
+          "sport": "football",
+          "league": "LIGA",
+          "home": "Espanyol",
+          "away": "Getafe",
+          "kickoff": "2026-11-30T20:00Z",
+          "pick": "Victoire Espanyol",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Quatre absences, mais seul Riedel pèse sur le XI probable; Edu Expósito récupéré, pas de rotation B.",
+          "absents": [
+            "Álex Calatrava (blessé)",
+            "Kike García (blessé)",
+            "Urko González de Zárate (blessé)",
+            "Clemens Riedel (suspendu)"
+          ],
+          "sources": [
+            "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/espanyol---getafe-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-291126-1377.html",
+            "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-getafe-en-laliga-ea-sports-f202611-n/",
+            "https://as.com/futbol/primera/eder-sarabia-el-modelo-de-juego-no-puede-ser-limitante-ha-de-ser-potenciador-f202611-n/"
+          ]
+        },
+        "football|2026-11-30|lecce|atalanta": {
+          "sport": "football",
+          "league": "SA",
+          "home": "Lecce",
+          "away": "Atalanta",
+          "kickoff": "2026-11-30T17:30Z",
+          "pick": "Victoire Atalanta",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Atalanta sans gardien titulaire et plusieurs défenseurs; Raspadori forfait de dernière minute.",
+          "absents": [
+            "Marco Carnesecchi (blessé)",
+            "Isak Hien (blessé)",
+            "Odilon Kossounou (blessé)",
+            "Thomas Pompei (blessé)",
+            "Giacomo Raspadori (non convoqué/précaution)"
+          ],
+          "sources": [
+            "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/lecce-atalanta/formazioni",
+            "https://www.pianetatalanta.it/primo-piano/lecce-atalanta-convocati-sarri-assente-raspadori-motivo-5069",
+            "https://www.tuttoatalanta.com/serie-a/lecce-atalanta-probabili-formazioni-142689"
+          ]
+        },
+        "football|2026-11-30|odense bk|fc nordsjaelland": {
+          "sport": "football",
+          "league": "DEN",
+          "home": "Odense BK",
+          "away": "FC Nordsjaelland",
+          "kickoff": "2026-11-30T18:00Z",
+          "pick": "Victoire FC Nordsjaelland",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Absences limitées et pas de rotation majeure trouvée côté FC Nordsjaelland.",
+          "absents": [
+            "Souleymane Alio (blessé)",
+            "Araphat Mohammed (blessé/incertain)",
+            "Tobias Salquist (incertain)"
+          ],
+          "sources": [
+            "https://darbah.com/en/match/odense-vs-fc-nordsjaelland-1549066/",
+            "https://www.footballant.com/football-data/league/7/injuries",
+            "https://forepitch.com/football/match/ob-nordsjlland-2026-11-30/"
+          ]
+        },
+        "football|2026-11-30|besiktas jk|galatasaray": {
+          "sport": "football",
+          "league": "TUR",
+          "home": "Besiktas JK",
+          "away": "Galatasaray",
+          "kickoff": "2026-11-30T18:00Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "BTTS fragilisé par plusieurs absences offensives/majeures côté Galatasaray.",
+          "absents": [
+            "Rafael Leão (blessé)",
+            "Victor Osimhen (genou/incertain)",
+            "Lucas Torreira (blessé/incertain)",
+            "Roland Sallai (blessé/incertain)",
+            "Przemysław Frankowski (blessé)",
+            "Deniz Gül (blessé/incertain)",
+            "Emmanuel Agbadou (blessé)",
+            "Fabio Miretti (épaule)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-galatasaray-prediction-team-news-lineups_610079.html",
+            "https://starting11.com/super-lig",
+            "https://www.fotmob.com/matches/galatasaray-vs-besiktas/2xi6ui?player=530859"
+          ]
+        },
+        "football|2026-11-30|goztepe|trabzonspor": {
+          "sport": "football",
+          "league": "TUR",
+          "home": "Goztepe",
+          "away": "Trabzonspor",
+          "kickoff": "2026-11-30T16:00Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Nombreuses absences/doutes à Trabzonspor, dont attaquants clés; Goztepe aussi diminué.",
+          "absents": [
+            "Franculino (blessé/incertain)",
+            "Aral Şimşir (blessé)",
+            "Ruslan Malinovskyi (blessé)",
+            "Arseniy Batagov (blessé)",
+            "Tim Jabol-Folcarelli (mollet/incertain)",
+            "Ernest Muci (incertain)",
+            "Stefan Savić (hors groupe)",
+            "Okay Yokuşlu (blessé)",
+            "André Henrique (blessé/incertain)",
+            "Arda Okan Kurtulan (suspendu)",
+            "Ibrahim Sabra (cheville)"
+          ],
+          "sources": [
+            "https://matchchase.com/match/super-lig/season-26-27/week-13/2026-11-30/goztepe-vs-trabzonspor/injuries",
+            "https://starting11.com/super-lig",
+            "https://tipstop.co/fr/match/football/5904816/goztepe-vs-trabzonspor"
+          ]
+        },
+        "football|2026-11-30|korona kielce|cracovia krakow": {
+          "sport": "football",
+          "league": "POL",
+          "home": "Korona Kielce",
+          "away": "Cracovia Kraków",
+          "kickoff": "2026-11-30T18:00Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-11-30T05:22:20.318Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Over fragilisé: Korona diminuée offensivement et en panne de buts; Cracovia sans Klich.",
+          "absents": [
+            "Ondřej Lingr (Korona, blessé/mâchoire)",
+            "Wiktor Długosz (Korona, blessé/incertain)",
+            "Michael Ameyaw (Korona, blessé/incertain)",
+            "Morgan Faßbender (Korona, reprise/incertain)",
+            "Mateusz Klich (Cracovia, suspendu)",
+            "Filip Marchwiński (Cracovia, blessé/incertain)"
+          ],
+          "sources": [
+            "https://radiokielce.pl/1461056/oslabiona-korona-przed-meczem-z-cracovia/",
+            "https://www.goal.pl/artykuly/f59248d4-37f4-414c-bb84-9d8f9a58ad86-korona-kielce-cracovia-sk-ady-sytuacja-kadrowa-i-statystyki/",
+            "https://www.fotmob.com/matches/cracovia-vs-korona-kielce/webx1"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "at": "2026-11-30T05:22:20.318Z",
+          "model": "gpt-5.5",
+          "matches": 6,
+          "input": 99517,
+          "output": 4304,
+          "searches": 12
+        },
+        {
+          "at": "2026-11-30T05:22:20.318Z",
+          "model": "gpt-5.5",
+          "matches": 4,
+          "input": 61485,
+          "output": 3522,
+          "searches": 9
+        },
+        {
+          "at": "2026-11-30T05:22:20.318Z",
+          "model": "gpt-5.5",
+          "matches": 1,
+          "input": 33009,
+          "output": 1488,
+          "searches": 6
+        }
+      ],
       "status": "ok",
-      "updatedAt": "2026-11-30T05:12:49.037Z"
+      "updatedAt": "2026-11-30T05:22:20.318Z"
     }
   }
 }

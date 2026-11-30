@@ -183,6 +183,83 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "simu-v1|2026-11-30|football",
+      "day": "2026-11-30",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-11-30T05:26:01.656Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.0253,
+      "probability": 0.4487901450664348,
+      "legs": [
+        {
+          "matchId": "srb-zemun-radnicki-1923",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "SRB",
+          "home": "Zemun",
+          "away": "Radnicki 1923",
+          "kickoff": "2026-11-30T13:00Z",
+          "date": "2026-11-30",
+          "bookKey": "winamax_fr",
+          "id": "football|srb-zemun-radnicki-1923|2026-11-30T13:00Z|H1+1.5",
+          "code": "H1+1.5",
+          "label": "Handicap Zemun +1,5",
+          "o": 1.29,
+          "p": 0.7416144153953661,
+          "est": true,
+          "asOf": "2026-11-30T05:22:06Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        },
+        {
+          "matchId": "liga2-oviedo-celta-fortuna",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "LIGA2",
+          "home": "Oviedo",
+          "away": "Celta Fortuna",
+          "kickoff": "2026-11-30T19:30Z",
+          "date": "2026-11-30",
+          "bookKey": "winamax_fr",
+          "id": "football|liga2-oviedo-celta-fortuna|2026-11-30T19:30Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap Celta Fortuna +1,5",
+          "o": 1.57,
+          "p": 0.6051529416768117,
+          "est": true,
+          "asOf": "2026-11-30T05:22:06Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        }
+      ],
+      "oddsNote": "handicaps à cote estimée (≈), à vérifier chez Winamax",
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-30T05:22:01.225995+00:00",
+          "partial": true,
+          "matches": 2
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-11-30T05:22:01.225995+00:00",
+          "partial": false,
+          "matches": 2
+        }
+      ]
     }
   ]
 }
