@@ -5,8 +5,10 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# Groupe à part : dans le groupe « cotes-sports », le bouton attendait la fin de la collecte et GitHub l'annulait
+# dès qu'un autre relevé se mettait en file (30/11 à 5 h 37). Le push se fait avec rebase et réessais.
 concurrency:
-  group: cotes-sports
+  group: filtre-ia
   cancel-in-progress: false
 jobs:
   basculer:
@@ -21,5 +23,8 @@ jobs:
           git add data/ai-filter.json
           if git diff --cached --quiet; then echo "Déjà actif."; exit 0; fi
           git commit -m "Filtre IA actif"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for i in 1 2 3 4; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

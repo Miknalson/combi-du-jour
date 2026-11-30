@@ -165,6 +165,8 @@ jobs:
         continue-on-error: true
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          # Lancement à la main : relevé tout de suite, même avant 7 h (Paris).
+          ODDSPAPI_MANUAL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python scripts/collect_oddspapi.py
       - name: Actualiser les scores de football terminés
         id: scores
@@ -267,10 +269,20 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploiement.outputs.page_url }}
+      url: ${{ steps.deploiement.outputs.page_url || steps.deploiement2.outputs.page_url }}
     steps:
+      # Le 30/11 à 5 h 45, GitHub Pages est resté bloqué 10 min sur « purging_cdn » : la collecte avait marché, mais le
+      # relevé s'affichait en échec. Un deuxième essai de publication suit ; le site reste aussi publié par la branche main.
       - id: deploiement
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 300000
+      - id: deploiement2
+        if: steps.deploiement.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 600000
 
   signaler:
     needs: [actualiser, publier]
