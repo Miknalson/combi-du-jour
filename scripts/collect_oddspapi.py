@@ -1,8 +1,10 @@
 """Basket, tennis et buts du football : cotes Winamax France via OddsPapi (2e fournisseur gratuit, clé ODDSPAPI_KEY).
 
 The Odds API garde ses crédits pour les victoires du football. Ce script :
-- relève le basket et le tennis un jour sur deux, et les buts du football (plus/moins 2,5, les deux équipes marquent)
-  une fois par jour, pour l'Algo (choix de Nano le 23/11/2026). Il s'arrête à 230 requêtes par mois (offre gratuite ~250) ;
+- relève le basket et le tennis une fois par jour à partir de 7 h (Paris), pour les tickets Basket et Tennis
+  (29/11/2026 : avant, le relevé partait vers 0 h 30, ne voyait que des matchs déjà joués et bloquait 2 jours),
+  et les buts du football (plus/moins 2,5, les deux équipes marquent) une fois par jour, pour l'Algo (choix de Nano
+  le 23/11/2026). Il s'arrête à 230 requêtes par mois (offre gratuite ~250) ;
 - football : seulement les matchs du jour déjà présents dans data/sports/football.json (relevé The Odds API de moins
   d'une heure), repris avec leur identifiant et leurs noms d'équipe pour que les scores de l'appli règlent les tickets.
   Écrit data/sports/football-goals.json ;
@@ -22,6 +24,12 @@ BASE = 'https://api.oddspapi.io/v4/'
 BOOK_SLUG, BOOK = 'winamax.fr', 'winamax_fr'
 SPORTS = {'basket': (11, 'points'), 'tennis': (12, 'jeux')}
 MONTHLY_CAP, CHUNK = 230, 5
+SPORT_ODDS_CALLS = 1  # basket et tennis : 1 appel de cotes (5 compétitions) chacun, ~4 requêtes par jour en tout
+SPORT_HORIZON_HOURS = 30  # matchs des 30 prochaines heures : la soirée européenne et la nuit NBA
+SPORT_MAX_TRIES = 3
+# Compétitions prioritaires (scores automatiques pour régler les tickets Basket et Tennis), puis les plus fournies.
+PRIORITY = {'basket': re.compile(r'\bNBA\b', re.I), 'tennis': re.compile(r'\b(ATP|WTA)\b', re.I)}
+MINOR = re.compile(r'challenger|itf|utr|doubles|double', re.I)
 FOOT_ID, FOOT_ODDS_CALLS = 10, 2  # 2 appels de cotes au plus (10 championnats) : ~3 requêtes par jour pour le football
 FEMALE = re.compile(r'women|woman|female|wta|wnba|billie jean|lfb|feminin|féminin|frauen|ladies|\(w\)', re.I)
 
@@ -152,11 +160,34 @@ def collect(api, sport, now):
     sport_id, unit = SPORTS[sport]
     defs = {m['marketId']: {**m, 'names': {o['outcomeId']: o['outcomeName'] for o in m['outcomes']}} for m in markets(api, sport_id, now)}
     day = now.date()
-    fixtures = api.get('fixtures', sportId=sport_id, hasOdds='true', bookmakers=BOOK_SLUG,
-                       **{'from': day.isoformat(), 'to': (day + dt.timedelta(days=1)).isoformat()})
-    fixtures = [f for f in fixtures if isinstance(f, dict) and f.get('statusId') == 0]
+    fixtures = None
+    for span in (2, 1):  # 2 jours pour la nuit NBA ; 1 jour (ancien réglage) si le fournisseur refuse l'intervalle
+        try:
+            fixtures = api.get('fixtures', sportId=sport_id, hasOdds='true', bookmakers=BOOK_SLUG,
+                               **{'from': day.isoformat(), 'to': (day + dt.timedelta(days=span)).isoformat()})
+            break
+        except RuntimeError as e:
+            if 'FIXTURE_NOT_FOUND' in str(e) or 'No fixtures found' in str(e):
+                return [], 0  # aucun match programmé (trêve du tennis en décembre, par exemple) : pas une panne
+            if span == 1 or not re.search(r'HTTP 4(00|22)', str(e)):
+                raise
+    horizon = now + dt.timedelta(hours=SPORT_HORIZON_HOURS)
+
+    def upcoming(f):
+        try:
+            return now < iso(f['startTime'])[1] <= horizon
+        except (KeyError, ValueError):
+            return False
+    fixtures = [f for f in fixtures if isinstance(f, dict) and f.get('statusId') == 0 and upcoming(f)]
     by_id = {f['fixtureId']: f for f in fixtures}
-    tournaments = sorted({f['tournamentId'] for f in fixtures if f.get('tournamentId')})
+    counts, names = {}, {}
+    for f in fixtures:
+        if f.get('tournamentId'):
+            counts[f['tournamentId']] = counts.get(f['tournamentId'], 0) + 1
+            names[f['tournamentId']] = f"{f.get('categoryName') or ''} {f.get('tournamentName') or ''}"
+    prio = PRIORITY.get(sport)
+    tournaments = sorted(counts, key=lambda t: (not (prio and prio.search(names[t])), bool(MINOR.search(names[t])), -counts[t], t))
+    tournaments = tournaments[:CHUNK * SPORT_ODDS_CALLS]
     out = []
     for i in range(0, len(tournaments), CHUNK):
         ids = ','.join(str(x) for x in tournaments[i:i + CHUNK])
@@ -431,28 +462,42 @@ def main():
                 ledger['lastFootballDay'] = today
         elif 'football' not in summary:
             summary['football'] = 'en attente du relevé football du jour'
-    # Basket et tennis : un jour sur deux.
+    # Basket et tennis : une fois par jour, à partir de 7 h (Paris), comme le football. Avant le 29/11/2026, le relevé
+    # partait vers 0 h 30 (push « Scores du … »), ne trouvait que des matchs finis et bloquait la journée suivante :
+    # aucun match de basket ni de tennis depuis le 24/11. Le jour n'est marqué fait que si les deux sports ont répondu.
     last = ledger.get('lastDay')
-    due = force or not last or (dt.date.fromisoformat(today) - dt.date.fromisoformat(last)).days >= 2
-    if not due:
-        print('OddsPapi : basket et tennis relevés le ' + last + ', prochain relevé demain.')
+    tries = ledger.get('sportTries') if (ledger.get('sportTries') or {}).get('day') == today else {'day': today, 'count': 0}
+    due = force or last != today
+    if due and not force and paris_hour(now) < 7:
+        due = False
+        print('OddsPapi : basket et tennis relevés à partir de 7 h (Paris).')
+    elif due and not force and (tries['count'] >= SPORT_MAX_TRIES or tries.get('at') and
+                                (now - dt.datetime.fromisoformat(tries['at'])).total_seconds() < FOOT_RETRY_MINUTES * 60):
+        due = False
+        print('OddsPapi : relevé basket et tennis déjà tenté récemment.')
+    elif not due:
+        print('OddsPapi : basket et tennis déjà relevés aujourd’hui (' + last + ').')
+    if due:
+        ledger['sportTries'] = {'day': today, 'count': tries['count'] + 1, 'at': now.isoformat()}
+    ok = True
     for sport in (SPORTS if due else ()):
         try:
             matches, seen = collect(api, sport, now)
         except Exception as e:  # noqa: BLE001 - un sport en échec ne bloque pas l'autre
             summary[sport] = 'échec : ' + str(e)[:120]
+            ok = False
             continue
-        summary[sport] = f'{len(matches)} matchs avec cotes Winamax ({seen} programmés)'
+        summary[sport] = f'{len(matches)} matchs avec cotes Winamax ({seen} programmés dans les {SPORT_HORIZON_HOURS} h)'
         if matches:
             doc = {'sport': sport, 'bookKey': BOOK, 'updatedAt': now.isoformat(), 'status': 'ok',
                    'matches': sorted(matches, key=lambda m: m['kickoff']), 'source': 'OddsPapi (Winamax FR)',
                    'partial': False, 'femaleMatches': sum(m['gender'] == 'women' for m in matches)}
             (DATA / 'sports' / f'{sport}.json').write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n')
-    if due:
+    if due and ok:
         ledger['lastDay'] = today
     # Fichier réécrit seulement si une requête a été faite : les relevés de 15 min ne publient pas pour rien.
     if ledger.get('used') != before_used or ledger.get('lastDay') != before_last:
-        ledger.update({'updatedAt': now.isoformat(), 'summary': summary})
+        ledger.update({'updatedAt': now.isoformat(), 'summary': {**(ledger.get('summary') or {}), **summary}})
         LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + '\n')
     print('OddsPapi :', summary, '· requêtes ce mois-ci :', ledger['used'])
 

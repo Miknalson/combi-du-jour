@@ -40,6 +40,9 @@ on:
       - 'scripts/safe_but.cjs'
       - 'combi23-engine.js'
       - 'scripts/combi23.cjs'
+      - 'basket-tennis-engine.js'
+      - 'scripts/basket_tennis.cjs'
+      - 'tests/basket-tennis.test.cjs'
       - 'tests/combi23.test.cjs'
       - 'algo-mix-engine.js'
       - 'scripts/algo_mix.cjs'
@@ -115,6 +118,7 @@ jobs:
           node tests/news-filter.test.cjs
           node tests/algo-mix.test.cjs
           node tests/live-scores.test.cjs
+          node tests/basket-tennis.test.cjs
           python -m unittest discover -s tests -p 'test_football_markets.py'
           python -m unittest discover -s tests -p 'test_scores.py'
           python -m unittest discover -s tests -p 'test_oddspapi_football.py'
@@ -154,7 +158,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_ || secrets.ODDS_API || secrets.ODDS_API_KEY }}
         run: python scripts/collect_quotes.py --max-credits 18
-      - name: Relever via OddsPapi les buts Winamax du foot (chaque jour), basket et tennis (un jour sur deux)
+      - name: Relever via OddsPapi les buts Winamax du foot, le basket et le tennis (chaque jour à partir de 7 h)
         # Aussi pendant les relevés de 15 min : si la collecte du matin a échoué, le football est réessayé
         # (le script ne fait aucune requête quand le relevé du jour est déjà fait).
         if: github.event.schedule != '25 23 * * *'
@@ -200,6 +204,9 @@ jobs:
       - name: Consigner le ticket Simulation fictif (simulation personnelle, handicaps, cote 2 à 3)
         continue-on-error: true
         run: node scripts/simu.cjs
+      - name: Consigner les tickets Basket et Tennis fictifs (victoires Winamax, cote 1,50 à 2,20) et les régler (ESPN)
+        continue-on-error: true
+        run: node scripts/basket_tennis.cjs
       - name: Notifier les propositions sans passer de pari
         if: github.event.schedule != '25 23 * * *' && github.event.schedule != '7,22,37,52 11-22 * * *' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Scores du '))
         id: notifications
@@ -216,7 +223,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Relevé de 15 min : ne publier que s'il y a un nouveau score ou un ticket réglé (pas seulement des horodatages).
-          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/paper-tests-v2.json data/paper-tests-v1.json; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/basket-tennis-tests.json data/paper-tests-v2.json data/paper-tests-v1.json; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git add data/sports/ data/days/ data/index.json
           if [ -f data/football-market-coverage.json ]; then git add data/football-market-coverage.json; fi
           if [ -f data/quote-budget.json ]; then git add data/quote-budget.json; fi
@@ -234,6 +241,7 @@ jobs:
           if [ -f data/algo-mix-tests.json ]; then git add data/algo-mix-tests.json; fi
           if [ -f data/reel-tests.json ]; then git add data/reel-tests.json; fi
           if [ -f data/simu-tests.json ]; then git add data/simu-tests.json; fi
+          if [ -f data/basket-tennis-tests.json ]; then git add data/basket-tennis-tests.json; fi
           if [ -f data/oddspapi-budget.json ]; then git add data/oddspapi-budget.json; fi
           if [ -d data/oddspapi ]; then git add data/oddspapi; fi
           if [ -f data/news-checks.json ]; then git add data/news-checks.json; fi
