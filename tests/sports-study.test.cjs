@@ -1,0 +1,6 @@
+const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const source=fs.readFileSync('sports-study.js','utf8'),report=JSON.parse(fs.readFileSync('data/sports-model-report.json','utf8'));
+async function render(r,current){const el={innerHTML:'',textContent:''};vm.runInNewContext(source,{document:{getElementById:()=>el},fetch:async p=>({ok:true,json:async()=>p.includes('report')?r:current})});await new Promise(resolve=>setImmediate(resolve));return el;}
+test('étude distingue scores sportifs, marché, rendements historiques et absence de cote fraîche',async()=>{const el=await render(report,{historyMatches:200,observations:[]});assert.match(el.innerHTML,/Aucune cote Winamax admissible/);assert.match(el.innerHTML,/pas des cotes Winamax exécutées/);assert.doesNotMatch(el.innerHTML,/<form|winamax.fr/);});
+test('noms d’équipes échappés dans la comparaison',async()=>{const el=await render(report,{historyMatches:200,observations:[{home:'<img onerror=evil()>',away:'B',probabilities:[.5,.3,.2],marketProbabilities:[.6,.2,.2],prices:[1.7,4,6]}]});assert.doesNotMatch(el.innerHTML,/<img/);assert.match(el.innerHTML,/&lt;img/);});
+test('rapport absent : aucun conseil et repli explicite',async()=>{const el=await render({},{});assert.match(el.textContent,/aucun nouveau conseil ni pari réel/);});

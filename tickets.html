@@ -37,7 +37,8 @@
    get('https://raw.githubusercontent.com/Miknalson/combi-du-jour/main/data/ai-filter.json?t='+Date.now()).catch(function(){return get('data/ai-filter.json');})
     .then(function(d){show(d.enabled!==false,d.updatedAt);}).catch(function(){show(true,null);});})();
   </script>
-  <section class="today-tickets" id="todayTickets" aria-label="Tickets du jour" aria-live="polite"><div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Chargement des tickets…</p></section>
+  <section class="model-study" id="sportsStudy" aria-label="Safe et Algo sportifs en observation"></section>
+<section class="today-tickets" id="todayTickets" aria-label="Tickets du jour" aria-live="polite"><div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Chargement des tickets…</p></section>
   <section class="today-bilan" id="realBets" aria-label="Mes vrais paris"></section>
   <section class="today-bilan" id="todayBilan" aria-label="Bilan et rentabilité"></section>
   <section class="today-bilan" id="ticketsHistory" aria-label="Historique des tickets"></section>
@@ -50,5 +51,6 @@
 <script src="uefa.js?v=1"></script><script src="football-markets.js?v=2"></script><script src="simu-perso.js?v=1"></script>
 <script src="bet-results.js"></script>
 <script src="today-tickets.js?v=16"></script>
+<script src="sports-study.js?v=1"></script>
 </body>
 </html>

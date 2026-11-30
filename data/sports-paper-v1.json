@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "rules": {
+      "version": "sports-paper-v1",
+      "model": "sports-goals-v1",
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "haircut": 0.03,
+      "minimumEdge": 0.05,
+      "quoteMaxMinutes": 60,
+      "safe": {
+        "minOdds": 1.5,
+        "maxOdds": 2.0,
+        "minProbability": 0.6,
+        "legs": 1,
+        "stake": 100
+      },
+      "algo": {
+        "minOdds": 2.0,
+        "maxOdds": 3.0,
+        "minProbability": 0.5,
+        "legs": 2,
+        "stake": 50
+      }
+    },
+    "reportHash": "e31e01d7d716a0560576c5ee0474ff2bafc578e2baf14932804b2ab4f8b406b3",
+    "codeHashes": {
+      "sports_probability.py": "8e7393924346580be8812fa390baf509695452e67a986d5a900ea7853d315399",
+      "sports_paper.py": "9e459ebb7b22cb79dc7125f53f698b5dd9ae56e37fe475eb14a17bd3c210eb1c"
+    },
+    "startedAt": "2026-11-30T15:32:23.146259+00:00"
+  },
+  "records": []
+}

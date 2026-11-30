@@ -13,6 +13,8 @@ revealHash();window.addEventListener('hashchange',revealHash);
 var WINAMAX='https://www.winamax.fr/paris-sportifs';
 var SPORTS={football:'Foot',basket:'Basket',tennis:'Tennis',rugby_xv:'Rugby XV',rugby_xiii:'Rugby XIII',football_us:'Foot US',mixed:'Mix',hockey:'Hockey',volley:'Volley'};
 var KINDS={
+  safe_sport:{name:'Safe sportif (test)',range:'scores antérieurs · simple · cote 1,50 à 2 · fictif',tone:'k-safe'},
+  algo_sport:{name:'Algo sportif (test)',range:'scores antérieurs · 2 matchs · cote 2 à 3 · fictif',tone:'k-algo'},
   reel:{name:'Réel',range:'le plus sûr · cote Winamax 1,50 à 3 · 60 % mini',tone:'k-reel'},
   combi_sur:{name:'Combiné très sûr',range:'2 à 3 victoires à 70 % · cote 1,50 à 2,20 · à jouer à part du Réel',tone:'k-sur'},
   tres_sur_bas:{name:'Très sûr 1,20',range:'cote 1,20 à 1,35',tone:'k-sur'},
@@ -27,7 +29,7 @@ var KINDS={
   simu:{name:'Simulation',range:'ta simulation personnelle · tes réglages',tone:'k-simu'},
   algo:{name:'Algo victoires (ancien)',range:'victoires seules · cote 3 à 5',tone:'k-algo'}
 };
-var ORDER=['reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','basket','tennis','algo'];
+var ORDER=['safe_sport','algo_sport','reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','basket','tennis','algo'];
 // Tickets retirés : plus créés ni affichés (Algo victoires + buts, 0 gagné sur 4, retiré le 29/11/2026 à la demande de Nano ; Combiné 2 à 3, retiré le même jour).
 var RETIRED=['algo_mix','combi23'];
 var STATUS={won:['Gagné','st-won'],lost:['Perdu','st-lost'],pending:['En attente','st-wait'],void:['Annulé','st-void']};
@@ -99,11 +101,11 @@ function card(r,res,today){
   return '<article class="tt-card '+k.tone+'">'+
     '<header class="tt-head"><div><span class="tt-kind">'+esc(k.name+sport)+'</span><span class="tt-range">'+esc(k.range)+'</span></div><span class="tt-status '+st[1]+'">'+st[0]+'</span></header>'+
     '<div class="tt-figs"><div><span class="tt-lab">'+((r.method==='safe_but'||r.method==='simu')&&r.legs.some(function(l){return l.est;})?'Cote estimée':'Cote Winamax')+'</span><span class="tt-big mono">'+num(r.odds)+'</span></div>'+
-    '<div><span class="tt-lab">Chance estimée</span><span class="tt-mid mono">'+Math.round(100*r.probability)+' %</span></div>'+
+    '<div><span class="tt-lab">'+(r.modelId==='sports-goals-v1'?'Probabilité sportive':'Chance estimée')+'</span><span class="tt-mid mono">'+Math.round(100*r.probability)+' %</span></div>'+
     '<div><span class="tt-lab">Mise fictive</span><span class="tt-mid mono">'+esc(r.simulatedStake)+' €</span></div></div>'+
     '<ul class="tt-legs">'+legs+'</ul>'+
-    (r.method==='simu'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Les cotes avec ≈ sont estimées : notre source ne donne pas les handicaps Winamax. Vérifie la cote dans l’appli Winamax avant de jouer.</p>':r.method==='safe_but'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Cote moyenne du marché moins 5 % : notre source ne donne pas les cotes de buts Winamax. Vérifie la cote dans l’appli Winamax.</p>':asOf?'<p class="tt-foot">Cotes Winamax relevées à '+esc(hour(new Date(asOf).toISOString()))+'. Vérifie-les dans l’appli avant de jouer.</p>':'')+
-    (res.status==='pending'?playForm(r):'')+
+    (r.modelId==='sports-goals-v1'?'<p class="tt-foot">Observation sportive : mise fictive uniquement. Aucun pari réel.</p>':r.method==='simu'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Les cotes avec ≈ sont estimées : notre source ne donne pas les handicaps Winamax. Vérifie la cote dans l’appli Winamax avant de jouer.</p>':r.method==='safe_but'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Cote moyenne du marché moins 5 % : notre source ne donne pas les cotes de buts Winamax. Vérifie la cote dans l’appli Winamax.</p>':asOf?'<p class="tt-foot">Cotes Winamax relevées à '+esc(hour(new Date(asOf).toISOString()))+'. Vérifie-les dans l’appli avant de jouer.</p>':'')+
+    (res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'?playForm(r):'')+
     '</article>';
 }
 
@@ -230,9 +232,9 @@ function persoSimu(){if(!window.SimuPerso||!window.UefaCalendar)return Promise.r
 // Anciennes simulations enregistrées sans le nom des équipes : complété avec les matchs du jour.
 function fillNames(records){records.forEach(function(r){if(!r.perso)return;r.legs.forEach(function(l){if(l.home)return;var m=(SCORES[l.date]||[]).concat(SCORES[r.day]||[]).find(function(x){return x.id===l.matchId;});if(m){l.home=m.home;l.away=m.away;l.league=m.league;}else{l.home='?';l.away='?';}});});}
 
-Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json'),load('data/basket-tennis-tests.json')]).then(function(v){
+Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json'),load('data/basket-tennis-tests.json'),load('data/sports-paper-v1.json')]).then(function(v){
   var perso=v.shift();NEWS=v[3];
-  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[],v[10]&&v[10].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
+  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[],v[10]&&v[10].records||[],v[11]&&v[11].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
   if(perso.length)records=records.filter(function(r){return r.method!=='simu';}).concat(perso);
   var m=manual();
   if(!records.length){box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.hidden=true;return;}
