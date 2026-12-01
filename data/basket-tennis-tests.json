@@ -42,7 +42,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.52,
@@ -68,7 +68,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -80,6 +81,60 @@
           "updatedAt": "2026-11-30T05:22:01.225995+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 10
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-01T06:13:25.374Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-01|basket",
+      "day": "2026-12-01",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-01T06:13:25.374Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.5919477155089775,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719824|2026-12-02T04:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273719824",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Portland Trail Blazers",
+          "away": "Minnesota Timberwolves",
+          "kickoff": "2026-12-02T04:00:00Z",
+          "date": "2026-12-02",
+          "code": "1",
+          "label": "Victoire Portland Trail Blazers",
+          "o": 1.5,
+          "p": 0.5919477155089775,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-01T06:13:18Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 8,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-01T06:13:11.729862+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 8
         }
       ]
     }

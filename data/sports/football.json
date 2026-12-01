@@ -1,9 +1,145 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-11-30T20:29:37.737623+00:00",
-  "status": "quota",
-  "matches": [],
+  "updatedAt": "2026-12-01T06:13:11.729862+00:00",
+  "status": "ok",
+  "matches": [
+    {
+      "id": "football-c7aff6bfea3ca1c4b177694977831b85",
+      "eventId": "c7aff6bfea3ca1c4b177694977831b85",
+      "sport": "football",
+      "sportKey": "soccer_epl",
+      "leagueCode": "PL",
+      "league": "PL",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoff": "2026-12-01T20:00:00Z",
+      "asOf": "2026-12-01T06:12:54Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-01T06:12:54Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Coventry City",
+              "odds": 2.2,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Ipswich Town",
+              "odds": 2.75,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.25,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 2.2,
+      "o2": 2.75,
+      "oX": 3.25
+    },
+    {
+      "id": "pl-coventry-city-ipswich",
+      "league": "PL",
+      "leagueCode": "PL",
+      "kickoff": "2026-12-01T20:00Z",
+      "home": "Coventry City",
+      "away": "Ipswich",
+      "gender": "unspecified",
+      "eventId": "id1000001772221444",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-01T06:13:13Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-01T06:13:13Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.54,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.94,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-01T06:13:13Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Coventry City",
+              "odds": 2.2,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Ipswich",
+              "odds": 2.75,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.3,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.2,
+      "oX": 3.3,
+      "o2": 2.75
+    }
+  ],
   "leaguesQueried": 0,
   "leaguesAvailable": 19,
   "partial": true,
@@ -908,5 +1044,7 @@
     }
   ],
   "calendarStatus": "ok",
-  "horizonDays": 14
+  "horizonDays": 14,
+  "ingestionVersion": "football-paired-markets-v1",
+  "winnersSource": "The Odds API + OddsPapi (Winamax FR)"
 }
