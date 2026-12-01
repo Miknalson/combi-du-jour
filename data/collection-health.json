@@ -1,69 +1,72 @@
 {
-  "updatedAt": "2026-12-01T06:13:11.289928+00:00",
+  "updatedAt": "2026-12-01T07:50:29.354510+00:00",
   "stage": "collection",
   "sports": [
     {
       "sport": "football",
       "status": "ok",
-      "matches": 1,
-      "partial": true,
-      "updatedAt": "2026-12-01T06:13:11.289928+00:00"
+      "matches": 96,
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
+      "partial": true
     },
     {
       "sport": "basket",
       "status": "ok",
-      "matches": 10,
-      "updatedAt": "2026-11-30T05:22:01.225995+00:00",
+      "matches": 12,
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": true
     },
     {
       "sport": "tennis",
       "status": "inactive",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": false
     },
     {
       "sport": "rugby_xv",
       "status": "ok",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": false
     },
     {
       "sport": "rugby_xiii",
       "status": "ok",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": false
     },
     {
       "sport": "football_us",
-      "status": "quota",
+      "status": "no_winamax",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
-      "partial": true
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
+      "partial": false
     },
     {
       "sport": "hockey",
-      "status": "quota",
+      "status": "ok",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": true
     },
     {
       "sport": "volley",
       "status": "unsupported",
       "matches": 0,
-      "updatedAt": "2026-11-30T20:29:37.737623+00:00",
+      "updatedAt": "2026-12-01T07:50:21.766448+00:00",
       "partial": false
     }
   ],
   "requestCredits": {
-    "football_markets": 2
+    "catalog": 0,
+    "calendar": 0,
+    "market_inventory": 12,
+    "prices": 10
   },
   "deferredMarketInventories": 0,
-  "creditsRemaining": 498,
+  "creditsRemaining": 459,
   "status": "partial",
-  "message": "Collecte football prioritaire : victoires et totaux demandés à Winamax ; les marchés réellement transmis sont affichés."
+  "message": "Collecte partielle : certains sports ou compétitions n’ont pas de cotes disponibles dans le budget de requêtes."
 }
