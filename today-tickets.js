@@ -94,7 +94,7 @@ function card(r,res,today){
   var legs=r.legs.map(function(l){
     var d=parisDay(new Date(Date.parse(l.kickoff)));
     return '<li><span class="tt-time"><b>'+esc(hour(l.kickoff))+'</b>'+(d!==today?'<small>'+esc(shortDay(l.kickoff))+'</small>':'')+'</span>'+
-      '<span class="tt-match"><span class="tt-teams">'+esc(l.home)+' – '+esc(l.away)+'</span><span class="tt-pick">'+esc(l.label)+' '+scoreBadge(l)+'</span></span>'+
+      '<span class="tt-match"><span class="tt-teams">'+esc(l.home)+' – '+esc(l.away)+'</span><span class="tt-pick">'+esc(l.label)+' '+scoreBadge(l)+'</span>'+(window.MatchContext?MatchContext.forLeg(l):'')+'</span>'+
       '<span class="tt-odd mono">'+(l.est?'≈':'')+num(l.o)+'</span></li>';
   }).join('');
   var asOf=r.legs.map(function(l){return Date.parse(l.asOf);}).filter(Number.isFinite).sort()[0];
@@ -240,7 +240,7 @@ Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests
   if(!records.length){box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.hidden=true;return;}
   var days={};records.forEach(function(r){if(r.status!=='no_pick')(r.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;days[r.day]=1;});});
   bets().forEach(function(b){(b.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;});});
-  Promise.all(Object.keys(days).map(function(d){return load('data/days/'+d+'.json').then(function(doc){SCORES[d]=doc&&doc.matches||[];});})).then(function(){fillNames(records);renderToday(records,m);renderBilan(records,m);renderReal();
+  Promise.all(Object.keys(days).map(function(d){return load('data/days/'+d+'.json').then(function(doc){SCORES[d]=doc&&doc.matches||[];});})).then(function(){fillNames(records);document.addEventListener('matchcontextready',function(){renderToday(records,m);});renderToday(records,m);renderBilan(records,m);renderReal();
     // Scores en direct : les cartes et le bilan se mettent à jour pendant les matchs, sans recharger.
     if(window.LiveScores)LiveScores.watch(function(){return Object.keys(SCORES).reduce(function(a,k){return a.concat(SCORES[k]);},[]);},function(){renderToday(records,m);renderBilan(records,m);renderReal();});});
 });

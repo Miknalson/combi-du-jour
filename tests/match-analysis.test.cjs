@@ -1,0 +1,5 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),C=require('../match-analysis');
+const data=JSON.parse(fs.readFileSync('data/match-analyses.json','utf8')),fixture=Object.values(data.entries)[0];
+test('fiche sourcée, chronologie explicite et aucune action réelle',()=>{const c=structuredClone(fixture);c.prospective=false;c.probabilityNote='Aucun ajustement';const s=C.render(c);assert.match(s,/Analyse après coup/);assert.match(s,/Composition officielle non confirmée/);assert.match(s,/Mises fictives uniquement/);assert.doesNotMatch(s,/<form|data-play/);});
+test('échappe les équipes et neutralise les liens non HTTP',()=>{const c=structuredClone(fixture);c.home='<img onerror=bad()>';c.news.sources=['javascript:alert(1)'];c.homeAnalysis.lastFive[0].sourceUrl='javascript:alert(1)';const s=C.render(c);assert.doesNotMatch(s,/<img|href="javascript:/);assert.match(s,/&lt;img/);});
+test('pas de données : fiche manquante plutôt que conseil inventé',()=>{assert.equal(C.forLeg({matchId:'missing'}),'');new vm.Script(fs.readFileSync('today-tickets.js','utf8'));});
