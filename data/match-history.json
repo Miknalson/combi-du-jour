@@ -1212,6 +1212,156 @@
         }
       ],
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/teams?limit=100"
+    },
+    "SWE": {
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
+      "teams": [
+        {
+          "id": "994",
+          "names": [
+            "AIK",
+            "AIK",
+            "AIK",
+            "AIK"
+          ]
+        },
+        {
+          "id": "7834",
+          "names": [
+            "BK Häcken",
+            "BK Häcken",
+            "BK Häcken",
+            "BK Häcken"
+          ]
+        },
+        {
+          "id": "20856",
+          "names": [
+            "Degerfors IF",
+            "Degerfors",
+            "Degerfors IF",
+            "Degerfors IF"
+          ]
+        },
+        {
+          "id": "2339",
+          "names": [
+            "Djurgården",
+            "Djurgården",
+            "Djurgården",
+            "Djurgården"
+          ]
+        },
+        {
+          "id": "8222",
+          "names": [
+            "GAIS",
+            "GAIS",
+            "GAIS",
+            "GAIS"
+          ]
+        },
+        {
+          "id": "3017",
+          "names": [
+            "Halmstads BK",
+            "Halmstads",
+            "Halmstads BK",
+            "Halmstads BK"
+          ]
+        },
+        {
+          "id": "2495",
+          "names": [
+            "Hammarby IF",
+            "Hammarby",
+            "Hammarby IF",
+            "Hammarby IF"
+          ]
+        },
+        {
+          "id": "8221",
+          "names": [
+            "IF Brommapojkarna",
+            "Brommapojkar",
+            "IF Brommapojkarna",
+            "IF Brommapojkarna"
+          ]
+        },
+        {
+          "id": "529",
+          "names": [
+            "IF Elfsborg",
+            "Elfsborg",
+            "IF Elfsborg",
+            "IF Elfsborg"
+          ]
+        },
+        {
+          "id": "2556",
+          "names": [
+            "IFK Göteborg",
+            "Göteborg",
+            "IFK Göteborg",
+            "IFK Göteborg"
+          ]
+        },
+        {
+          "id": "8547",
+          "names": [
+            "IK Sirius",
+            "Sirius",
+            "IK Sirius",
+            "IK Sirius"
+          ]
+        },
+        {
+          "id": "3052",
+          "names": [
+            "Kalmar FF",
+            "Kalmar FF",
+            "Kalmar FF",
+            "Kalmar FF"
+          ]
+        },
+        {
+          "id": "2720",
+          "names": [
+            "Malmö FF",
+            "Malmö",
+            "Malmö FF",
+            "Malmö FF"
+          ]
+        },
+        {
+          "id": "20301",
+          "names": [
+            "Mjällby AIF",
+            "Mjällby",
+            "Mjällby AIF",
+            "Mjällby AIF"
+          ]
+        },
+        {
+          "id": "22163",
+          "names": [
+            "Västerås SK",
+            "Västerås",
+            "Västerås SK",
+            "Västerås SK"
+          ]
+        },
+        {
+          "id": "131552",
+          "names": [
+            "Örgryte IS",
+            "Örgryte",
+            "Örgryte IS",
+            "Örgryte IS"
+          ]
+        }
+      ],
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/swe.1/teams?limit=100"
     }
   },
   "teams": {
@@ -12041,11 +12191,36 @@
       ]
     },
     "2026|364": {
-      "fetchedAt": "2026-12-01T23:32:35.277610+00:00",
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
       "name": "Liverpool",
       "league": "PL",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/364/schedule?season=2026",
       "records": [
+        {
+          "id": "401879219",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "aliases": {
+            "home": [
+              "Liverpool",
+              "Liverpool",
+              ""
+            ],
+            "away": [
+              "Sunderland",
+              "Sunderland",
+              ""
+            ]
+          },
+          "kickoff": "2026-12-02T19:30Z",
+          "league": "PL",
+          "score": "2-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879219",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
         {
           "id": "401879229",
           "home": "Everton",
@@ -12068,7 +12243,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879229",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12093,7 +12268,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915292",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12118,7 +12293,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878755",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12143,7 +12318,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879243",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12168,7 +12343,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915382",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12193,7 +12368,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879246",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12218,7 +12393,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878765",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12243,7 +12418,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915397",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12268,7 +12443,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879262",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12293,7 +12468,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915415",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12318,7 +12493,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879264",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12343,7 +12518,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879276",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12368,7 +12543,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914257",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12393,7 +12568,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879279",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12418,7 +12593,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915446",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12443,7 +12618,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879288",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12468,7 +12643,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879314",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12493,17 +12668,42 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879319",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         }
       ]
     },
     "2026|366": {
-      "fetchedAt": "2026-12-01T23:32:35.277610+00:00",
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
       "name": "Sunderland",
       "league": "PL",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/366/schedule?season=2026",
       "records": [
+        {
+          "id": "401879219",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "aliases": {
+            "home": [
+              "Liverpool",
+              "Liverpool",
+              ""
+            ],
+            "away": [
+              "Sunderland",
+              "Sunderland",
+              ""
+            ]
+          },
+          "kickoff": "2026-12-02T19:30Z",
+          "league": "PL",
+          "score": "2-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879219",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
         {
           "id": "401879224",
           "home": "Sunderland",
@@ -12526,7 +12726,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879224",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12551,7 +12751,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915513",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12576,7 +12776,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878756",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12601,7 +12801,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879239",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12626,7 +12826,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915523",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12651,7 +12851,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879247",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12676,7 +12876,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921843",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12701,7 +12901,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878764",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12726,7 +12926,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915546",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12751,7 +12951,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879263",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12776,7 +12976,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915575",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12801,7 +13001,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878772",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12826,7 +13026,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879272",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12851,7 +13051,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915592",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12876,7 +13076,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878779",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12901,7 +13101,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914259",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12926,7 +13126,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879311",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12951,7 +13151,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879313",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -12976,17 +13176,42 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879299",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         }
       ]
     },
     "2026|337": {
-      "fetchedAt": "2026-12-01T23:32:35.277610+00:00",
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
       "name": "Brentford",
       "league": "PL",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/337/schedule?season=2026",
       "records": [
+        {
+          "id": "401878750",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "aliases": {
+            "home": [
+              "Brentford",
+              "Brentford",
+              ""
+            ],
+            "away": [
+              "Arsenal",
+              "Arsenal",
+              ""
+            ]
+          },
+          "kickoff": "2026-12-02T20:15Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878750",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
         {
           "id": "401879226",
           "home": "Manchester United",
@@ -13009,7 +13234,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879226",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13034,7 +13259,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879237",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13059,7 +13284,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879244",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13084,7 +13309,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879249",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13109,7 +13334,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921843",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13134,7 +13359,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878766",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13159,7 +13384,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879262",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13184,7 +13409,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878776",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13209,7 +13434,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879275",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13234,7 +13459,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914285",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13259,7 +13484,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879285",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13284,7 +13509,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879311",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13309,7 +13534,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879315",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13334,7 +13559,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401907951",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -13359,7 +13584,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879321",
-          "observedAt": "2026-12-01T23:32:35.277610+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         }
       ]
@@ -15097,11 +15322,36 @@
       ]
     },
     "2026|359": {
-      "fetchedAt": "2026-12-02T02:05:01.291033+00:00",
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
       "name": "Arsenal",
       "league": "PL",
       "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/359/schedule?season=2026",
       "records": [
+        {
+          "id": "401878750",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "aliases": {
+            "home": [
+              "Brentford",
+              "Brentford",
+              ""
+            ],
+            "away": [
+              "Arsenal",
+              "Arsenal",
+              ""
+            ]
+          },
+          "kickoff": "2026-12-02T20:15Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878750",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
         {
           "id": "401878753",
           "home": "Arsenal",
@@ -15124,7 +15374,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878753",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15149,7 +15399,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915295",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15174,7 +15424,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879232",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15199,7 +15449,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878760",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15224,7 +15474,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915381",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15249,7 +15499,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879246",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15274,7 +15524,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878768",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15299,7 +15549,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915312",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15324,7 +15574,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878769",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15349,7 +15599,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915417",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15374,7 +15624,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879268",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15399,7 +15649,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879274",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15424,7 +15674,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914268",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15449,7 +15699,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878779",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15474,7 +15724,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915423",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15499,7 +15749,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879292",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15524,7 +15774,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879295",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15549,7 +15799,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879301",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         },
         {
@@ -15574,7 +15824,7 @@
           "neutral": false,
           "source": "ESPN",
           "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875219",
-          "observedAt": "2026-12-02T02:05:01.291033+00:00",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
           "availabilityKnown": true
         }
       ]
@@ -17052,11 +17302,1510 @@
           "availabilityKnown": true
         }
       ]
+    },
+    "2026|131552": {
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
+      "name": "Örgryte IS",
+      "league": "SWE",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/131552/schedule?season=2026",
+      "records": [
+        {
+          "id": "401842890",
+          "home": "Degerfors IF",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Degerfors IF",
+              "Degerfors",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-29T14:00Z",
+          "league": "SWE",
+          "score": "0-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842890",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842884",
+          "home": "Örgryte IS",
+          "away": "Kalmar FF",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Kalmar FF",
+              "Kalmar FF",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-23T18:00Z",
+          "league": "SWE",
+          "score": "3-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842884",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842881",
+          "home": "Örgryte IS",
+          "away": "Västerås SK",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Västerås SK",
+              "Västerås",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-07T16:30Z",
+          "league": "SWE",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842881",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842871",
+          "home": "IF Elfsborg",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "IF Elfsborg",
+              "Elfsborg",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-01T15:30Z",
+          "league": "SWE",
+          "score": "2-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842871",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842865",
+          "home": "Örgryte IS",
+          "away": "Mjällby AIF",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Mjällby AIF",
+              "Mjällby",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-29T18:00Z",
+          "league": "SWE",
+          "score": "1-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842865",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842850",
+          "home": "Djurgården",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Djurgården",
+              "Djurgården",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-24T15:30Z",
+          "league": "SWE",
+          "score": "2-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842850",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842849",
+          "home": "Örgryte IS",
+          "away": "GAIS",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "GAIS",
+              "GAIS",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-18T14:30Z",
+          "league": "SWE",
+          "score": "4-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842849",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842836",
+          "home": "BK Häcken",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "BK Häcken",
+              "BK Häcken",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-11T14:30Z",
+          "league": "SWE",
+          "score": "3-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842836",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401874085",
+          "home": "Örgryte IS",
+          "away": "IK Sirius",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "IK Sirius",
+              "Sirius",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-19T15:30Z",
+          "league": "SWE",
+          "score": "1-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874085",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842823",
+          "home": "Malmö FF",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Malmö FF",
+              "Malmö",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-13T14:30Z",
+          "league": "SWE",
+          "score": "4-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842823",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842817",
+          "home": "Örgryte IS",
+          "away": "Hammarby IF",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Hammarby IF",
+              "Hammarby",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-06T12:00Z",
+          "league": "SWE",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842817",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842805",
+          "home": "IFK Göteborg",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "IFK Göteborg",
+              "Göteborg",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-30T14:30Z",
+          "league": "SWE",
+          "score": "1-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842805",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401874017",
+          "home": "Örgryte IS",
+          "away": "Halmstads BK",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Halmstads BK",
+              "Halmstads",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-22T13:00Z",
+          "league": "SWE",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874017",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842788",
+          "home": "IF Brommapojkarna",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "IF Brommapojkarna",
+              "Brommapojkar",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-16T12:00Z",
+          "league": "SWE",
+          "score": "3-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842788",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842785",
+          "home": "Örgryte IS",
+          "away": "AIK",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "AIK",
+              "AIK",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-08T13:00Z",
+          "league": "SWE",
+          "score": "3-4",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842785",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842770",
+          "home": "AIK",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "AIK",
+              "AIK",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-02T14:30Z",
+          "league": "SWE",
+          "score": "0-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842770",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842769",
+          "home": "Västerås SK",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Västerås SK",
+              "Västerås",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-07-24T17:00Z",
+          "league": "SWE",
+          "score": "2-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842769",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842756",
+          "home": "Örgryte IS",
+          "away": "Djurgården",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Djurgården",
+              "Djurgården",
+              ""
+            ]
+          },
+          "kickoff": "2026-07-20T17:00Z",
+          "league": "SWE",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842756",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842753",
+          "home": "Örgryte IS",
+          "away": "BK Häcken",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "BK Häcken",
+              "BK Häcken",
+              ""
+            ]
+          },
+          "kickoff": "2026-07-11T15:30Z",
+          "league": "SWE",
+          "score": "4-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842753",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842738",
+          "home": "Kalmar FF",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Kalmar FF",
+              "Kalmar FF",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-07-05T12:00Z",
+          "league": "SWE",
+          "score": "3-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842738",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842737",
+          "home": "Örgryte IS",
+          "away": "IF Elfsborg",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "IF Elfsborg",
+              "Elfsborg",
+              ""
+            ]
+          },
+          "kickoff": "2026-05-29T17:00Z",
+          "league": "SWE",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842737",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842729",
+          "home": "Halmstads BK",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Halmstads BK",
+              "Halmstads",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-05-23T13:00Z",
+          "league": "SWE",
+          "score": "2-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842729",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842718",
+          "home": "Örgryte IS",
+          "away": "IFK Göteborg",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "IFK Göteborg",
+              "Göteborg",
+              ""
+            ]
+          },
+          "kickoff": "2026-05-19T13:00Z",
+          "league": "SWE",
+          "score": "2-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842718",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842707",
+          "home": "IK Sirius",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "IK Sirius",
+              "Sirius",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-05-11T17:00Z",
+          "league": "SWE",
+          "score": "2-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842707",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842704",
+          "home": "GAIS",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "GAIS",
+              "GAIS",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-05-03T14:30Z",
+          "league": "SWE",
+          "score": "4-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842704",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842697",
+          "home": "Örgryte IS",
+          "away": "Degerfors IF",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Degerfors IF",
+              "Degerfors",
+              ""
+            ]
+          },
+          "kickoff": "2026-04-27T17:00Z",
+          "league": "SWE",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842697",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842682",
+          "home": "Örgryte IS",
+          "away": "IF Brommapojkarna",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "IF Brommapojkarna",
+              "Brommapojkar",
+              ""
+            ]
+          },
+          "kickoff": "2026-04-22T17:00Z",
+          "league": "SWE",
+          "score": "1-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842682",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842676",
+          "home": "Hammarby IF",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Hammarby IF",
+              "Hammarby",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-04-18T13:00Z",
+          "league": "SWE",
+          "score": "8-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842676",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842669",
+          "home": "Mjällby AIF",
+          "away": "Örgryte IS",
+          "aliases": {
+            "home": [
+              "Mjällby AIF",
+              "Mjällby",
+              ""
+            ],
+            "away": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ]
+          },
+          "kickoff": "2026-04-11T13:00Z",
+          "league": "SWE",
+          "score": "0-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842669",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401842664",
+          "home": "Örgryte IS",
+          "away": "Malmö FF",
+          "aliases": {
+            "home": [
+              "Örgryte IS",
+              "Örgryte",
+              ""
+            ],
+            "away": [
+              "Malmö FF",
+              "Malmö",
+              ""
+            ]
+          },
+          "kickoff": "2026-04-05T14:30Z",
+          "league": "SWE",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401842664",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        }
+      ]
+    },
+    "2026|367": {
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
+      "name": "Tottenham Hotspur",
+      "league": "PL",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/367/schedule?season=2026",
+      "records": [
+        {
+          "id": "401879224",
+          "home": "Sunderland",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Sunderland",
+              "Sunderland",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-29T14:05Z",
+          "league": "PL",
+          "score": "0-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879224",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878754",
+          "home": "Tottenham Hotspur",
+          "away": "Ipswich Town",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Ipswich Town",
+              "Ipswich",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-21T15:00Z",
+          "league": "PL",
+          "score": "2-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878754",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878758",
+          "home": "Leeds United",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Leeds United",
+              "Leeds",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-07T12:30Z",
+          "league": "PL",
+          "score": "1-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878758",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878761",
+          "home": "Tottenham Hotspur",
+          "away": "Crystal Palace",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Crystal Palace",
+              "C Palace",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-31T17:30Z",
+          "league": "PL",
+          "score": "2-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878761",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878767",
+          "home": "Chelsea",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Chelsea",
+              "Chelsea",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-24T16:30Z",
+          "league": "PL",
+          "score": "0-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878767",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879257",
+          "home": "Tottenham Hotspur",
+          "away": "Coventry City",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Coventry City",
+              "Coventry",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-19T19:00Z",
+          "league": "PL",
+          "score": "3-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879257",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878773",
+          "home": "Manchester United",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Manchester United",
+              "Man Utd",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-10T16:30Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878773",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879269",
+          "home": "Tottenham Hotspur",
+          "away": "Aston Villa",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Aston Villa",
+              "Aston Villa",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-19T11:30Z",
+          "league": "PL",
+          "score": "2-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879269",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401914257",
+          "home": "Liverpool",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Liverpool",
+              "Liverpool",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-15T19:00Z",
+          "league": "eng.league_cup",
+          "score": "3-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914257",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879277",
+          "home": "Tottenham Hotspur",
+          "away": "Everton",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Everton",
+              "Everton",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-12T16:30Z",
+          "league": "PL",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879277",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878780",
+          "home": "Nottingham Forest",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Nottingham Forest",
+              "Nottm Forest",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-05T14:00Z",
+          "league": "PL",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878780",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879312",
+          "home": "Tottenham Hotspur",
+          "away": "Newcastle United",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Newcastle United",
+              "Newcastle",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-29T16:30Z",
+          "league": "PL",
+          "score": "0-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879312",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401908140",
+          "home": "Tottenham Hotspur",
+          "away": "Charlton Athletic",
+          "aliases": {
+            "home": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ],
+            "away": [
+              "Charlton Athletic",
+              "Charlton",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-26T18:45Z",
+          "league": "eng.league_cup",
+          "score": "5-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401908140",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879321",
+          "home": "Brentford",
+          "away": "Tottenham Hotspur",
+          "aliases": {
+            "home": [
+              "Brentford",
+              "Brentford",
+              ""
+            ],
+            "away": [
+              "Tottenham Hotspur",
+              "Spurs",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-22T16:30Z",
+          "league": "PL",
+          "score": "3-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879321",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        }
+      ]
+    },
+    "2026|370": {
+      "fetchedAt": "2026-12-02T23:33:01.487560+00:00",
+      "name": "Fulham",
+      "league": "PL",
+      "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/370/schedule?season=2026",
+      "records": [
+        {
+          "id": "401879228",
+          "home": "Fulham",
+          "away": "AFC Bournemouth",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "AFC Bournemouth",
+              "Bournemouth",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-29T14:05Z",
+          "league": "PL",
+          "score": "1-2",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879228",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879233",
+          "home": "Manchester City",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Manchester City",
+              "Man City",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-21T12:30Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879233",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879241",
+          "home": "Fulham",
+          "away": "Newcastle United",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Newcastle United",
+              "Newcastle",
+              ""
+            ]
+          },
+          "kickoff": "2026-11-07T15:00Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879241",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879250",
+          "home": "Aston Villa",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Aston Villa",
+              "Aston Villa",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-31T20:00Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879250",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401921841",
+          "home": "Fulham",
+          "away": "Crystal Palace",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Crystal Palace",
+              "C Palace",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-28T19:45Z",
+          "league": "eng.league_cup",
+          "score": "0-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921841",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879255",
+          "home": "Coventry City",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Coventry City",
+              "Coventry",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-24T14:00Z",
+          "league": "PL",
+          "score": "0-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879255",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878770",
+          "home": "Fulham",
+          "away": "Hull City",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Hull City",
+              "Hull",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-17T14:00Z",
+          "league": "PL",
+          "score": "1-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878770",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879265",
+          "home": "Ipswich Town",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Ipswich Town",
+              "Ipswich",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-10-10T14:00Z",
+          "league": "PL",
+          "score": "2-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879265",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401878777",
+          "home": "Fulham",
+          "away": "Manchester United",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Manchester United",
+              "Man Utd",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-20T15:30Z",
+          "league": "PL",
+          "score": "1-1",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878777",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401914283",
+          "home": "West Ham United",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "West Ham United",
+              "West Ham",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-15T18:45Z",
+          "league": "eng.league_cup",
+          "score": "2-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914283",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879279",
+          "home": "Liverpool",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Liverpool",
+              "Liverpool",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-12T14:00Z",
+          "league": "PL",
+          "score": "0-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879279",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879289",
+          "home": "Fulham",
+          "away": "Crystal Palace",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Crystal Palace",
+              "C Palace",
+              ""
+            ]
+          },
+          "kickoff": "2026-09-05T14:00Z",
+          "league": "PL",
+          "score": "2-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879289",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879313",
+          "home": "Sunderland",
+          "away": "Fulham",
+          "aliases": {
+            "home": [
+              "Sunderland",
+              "Sunderland",
+              ""
+            ],
+            "away": [
+              "Fulham",
+              "Fulham",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-30T13:00Z",
+          "league": "PL",
+          "score": "1-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879313",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401907948",
+          "home": "Fulham",
+          "away": "AFC Wimbledon",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "AFC Wimbledon",
+              "Wimbledon",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-27T19:00Z",
+          "league": "eng.league_cup",
+          "score": "3-0",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401907948",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        },
+        {
+          "id": "401879318",
+          "home": "Fulham",
+          "away": "Chelsea",
+          "aliases": {
+            "home": [
+              "Fulham",
+              "Fulham",
+              ""
+            ],
+            "away": [
+              "Chelsea",
+              "Chelsea",
+              ""
+            ]
+          },
+          "kickoff": "2026-08-24T19:00Z",
+          "league": "PL",
+          "score": "2-3",
+          "neutral": false,
+          "source": "ESPN",
+          "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879318",
+          "observedAt": "2026-12-02T23:33:01.487560+00:00",
+          "availabilityKnown": true
+        }
+      ]
     }
   },
   "budget": {
-    "day": "2026-12-02",
-    "requests": 35
+    "day": "2026-12-03",
+    "requests": 8
   },
   "failures": {
     "https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/teams?limit=100": {
@@ -17065,16 +18814,10 @@
       "error": "HTTPError"
     }
   },
-  "updatedAt": "2026-12-02T18:18:20.039328+00:00",
+  "updatedAt": "2026-12-02T23:33:01.487560+00:00",
   "lastRun": {
-    "requests": 12,
-    "failures": [
-      {
-        "at": "2026-12-02T18:18:20.039328+00:00",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/teams?limit=100",
-        "error": "HTTPError"
-      }
-    ],
+    "requests": 8,
+    "failures": [],
     "networkEnabled": true
   }
 }
