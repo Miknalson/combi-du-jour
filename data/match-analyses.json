@@ -16919,7 +16919,7 @@
       "away": "Crystal Palace",
       "kickoff": "2026-12-02T19:30Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -17456,7 +17456,7 @@
           "label": "Victoire Chelsea",
           "odds": 1.45,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -17464,7 +17464,7 @@
           "label": "Match nul",
           "odds": 4.5,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -17472,7 +17472,7 @@
           "label": "Victoire Crystal Palace",
           "odds": 4.75,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -18038,6 +18038,575 @@
               "book": "Winamax France"
             }
           ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-54d176fab3f96c29",
+          "matchId": "pl-chelsea-crystal-palace",
+          "matchIds": [
+            "pl-chelsea-crystal-palace"
+          ],
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-02T19:30Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "incomplète",
+          "refs": [
+            {
+              "id": "simu-v1|2026-12-02|football",
+              "method": "simu",
+              "createdAt": "2026-12-02T02:05:01.058Z",
+              "label": "Handicap Crystal Palace +1,5"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Chelsea",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-27T20:00Z",
+                "league": "PL",
+                "opponent": "Nottingham Forest",
+                "opponentAliases": [
+                  "Nottingham Forest",
+                  "Nottm Forest",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879225",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 2,
+                  "draws": 3,
+                  "losses": 6,
+                  "goalsFor": 9,
+                  "goalsAgainst": 15,
+                  "ppg": 0.8181818181818182
+                }
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Leeds United",
+                "opponentAliases": [
+                  "Leeds United",
+                  "Leeds",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879236",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 3,
+                  "draws": 5,
+                  "losses": 2,
+                  "goalsFor": 10,
+                  "goalsAgainst": 8,
+                  "ppg": 1.4
+                }
+              },
+              {
+                "kickoff": "2026-11-18T20:00Z",
+                "league": "UWCL",
+                "opponent": "PSG W",
+                "opponentAliases": [
+                  "PSG W"
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-08T14:00Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879239",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 1,
+                  "draws": 2,
+                  "losses": 6,
+                  "goalsFor": 7,
+                  "goalsAgainst": 17,
+                  "ppg": 0.5555555555555556
+                }
+              },
+              {
+                "kickoff": "2026-10-31T12:30Z",
+                "league": "PL",
+                "opponent": "Manchester United",
+                "opponentAliases": [
+                  "Manchester United",
+                  "Man Utd",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879248",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 1,
+                  "draws": 4,
+                  "losses": 3,
+                  "goalsFor": 10,
+                  "goalsAgainst": 13,
+                  "ppg": 0.875
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 0,
+              "losses": 3,
+              "goalsFor": 6,
+              "goalsAgainst": 8,
+              "ppg": 1.2
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 7,
+              "ppg": 1.8
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Leeds United",
+                "opponentAliases": [
+                  "Leeds United",
+                  "Leeds",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879236",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-18T20:00Z",
+                "league": "UWCL",
+                "opponent": "PSG W",
+                "opponentAliases": [
+                  "PSG W"
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-31T12:30Z",
+                "league": "PL",
+                "opponent": "Manchester United",
+                "opponentAliases": [
+                  "Manchester United",
+                  "Man Utd",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879248",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-24T16:30Z",
+                "league": "PL",
+                "opponent": "Tottenham Hotspur",
+                "opponentAliases": [
+                  "Tottenham Hotspur",
+                  "Spurs",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878767",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-10T14:00Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 5,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878775",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 5,
+              "draws": 1,
+              "losses": 6,
+              "goalsFor": 22,
+              "goalsAgainst": 23,
+              "ppg": 1.3333333333333333
+            },
+            "restHours": 119.5,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Crystal Palace",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T14:05Z",
+                "league": "PL",
+                "opponent": "Hull City",
+                "opponentAliases": [
+                  "Hull City",
+                  "Hull",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879230",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 2,
+                  "draws": 5,
+                  "losses": 3,
+                  "goalsFor": 11,
+                  "goalsAgainst": 11,
+                  "ppg": 1.1
+                }
+              },
+              {
+                "kickoff": "2026-11-26T20:00Z",
+                "league": "UEL",
+                "opponent": "Real Sociedad",
+                "opponentAliases": [
+                  "Real Sociedad",
+                  "Real Sociedad",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915504",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Coventry City",
+                "opponentAliases": [
+                  "Coventry City",
+                  "Coventry",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879235",
+                "observedAt": "2026-12-01T05:57:52.150507+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 3,
+                  "draws": 0,
+                  "losses": 7,
+                  "goalsFor": 10,
+                  "goalsAgainst": 19,
+                  "ppg": 0.9
+                }
+              },
+              {
+                "kickoff": "2026-11-08T14:00Z",
+                "league": "PL",
+                "opponent": "Liverpool",
+                "opponentAliases": [
+                  "Liverpool",
+                  "Liverpool",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879243",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 3,
+                  "draws": 3,
+                  "losses": 2,
+                  "goalsFor": 9,
+                  "goalsAgainst": 9,
+                  "ppg": 1.5
+                }
+              },
+              {
+                "kickoff": "2026-11-05T17:45Z",
+                "league": "UEL",
+                "opponent": "TSG Hoffenheim",
+                "opponentAliases": [
+                  "TSG Hoffenheim",
+                  "Hoffenheim",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915526",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 8,
+              "goalsAgainst": 11,
+              "ppg": 0.8
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 5,
+              "goalsAgainst": 12,
+              "ppg": 0.8
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Coventry City",
+                "opponentAliases": [
+                  "Coventry City",
+                  "Coventry",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879235",
+                "observedAt": "2026-12-01T05:57:52.150507+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T17:30Z",
+                "league": "PL",
+                "opponent": "Tottenham Hotspur",
+                "opponentAliases": [
+                  "Tottenham Hotspur",
+                  "Spurs",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878761",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-28T19:45Z",
+                "league": "eng.league_cup",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921841",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-22T19:00Z",
+                "league": "UEL",
+                "opponent": "Besiktas",
+                "opponentAliases": [
+                  "Besiktas",
+                  "Besiktas",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915553",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-18T13:00Z",
+                "league": "PL",
+                "opponent": "Brighton & Hove Albion",
+                "opponentAliases": [
+                  "Brighton & Hove Albion",
+                  "Brighton",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 5,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879261",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 2,
+              "draws": 1,
+              "losses": 9,
+              "goalsFor": 14,
+              "goalsAgainst": 30,
+              "ppg": 0.5833333333333334
+            },
+            "restHours": 77.41666666666667,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          },
+          "warnings": [
+            "Chelsea : 3 défaites sur les cinq dernières rencontres connues.",
+            "Crystal Palace : 3 défaites sur les cinq dernières rencontres connues.",
+            "Crystal Palace : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+          ],
+          "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Chelsea",
+              "odds": 1.45,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 4.5,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Crystal Palace",
+              "odds": 4.75,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -18052,7 +18621,7 @@
       "away": "Nottingham Forest",
       "kickoff": "2026-12-02T19:30Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -18624,7 +19193,7 @@
           "label": "Victoire Hull City",
           "odds": 3.55,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -18632,7 +19201,7 @@
           "label": "Match nul",
           "odds": 3.45,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -18640,7 +19209,7 @@
           "label": "Victoire Nottingham Forest",
           "odds": 1.84,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -19234,6 +19803,610 @@
               "book": "Winamax France"
             }
           ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-15ab56c4e6aeb142",
+          "matchId": "pl-hull-city-nottingham-forest",
+          "matchIds": [
+            "pl-hull-city-nottingham-forest"
+          ],
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "kickoff": "2026-12-02T19:30Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "documentée",
+          "refs": [
+            {
+              "id": "paper-multisport-v4|2026-12-02|algo|football",
+              "method": "algo",
+              "createdAt": "2026-12-02T02:05:00.907Z",
+              "label": "Victoire Nottingham Forest"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Hull City",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T14:05Z",
+                "league": "PL",
+                "opponent": "Crystal Palace",
+                "opponentAliases": [
+                  "Crystal Palace",
+                  "C Palace",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879230",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 2,
+                  "draws": 1,
+                  "losses": 8,
+                  "goalsFor": 12,
+                  "goalsAgainst": 27,
+                  "ppg": 0.6363636363636364
+                }
+              },
+              {
+                "kickoff": "2026-11-07T15:00Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878760",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 8,
+                  "draws": 0,
+                  "losses": 1,
+                  "goalsFor": 14,
+                  "goalsAgainst": 5,
+                  "ppg": 2.6666666666666665
+                }
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878763",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 3,
+                  "draws": 1,
+                  "losses": 4,
+                  "goalsFor": 12,
+                  "goalsAgainst": 16,
+                  "ppg": 1.25
+                }
+              },
+              {
+                "kickoff": "2026-10-25T14:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878766",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 7,
+                  "wins": 2,
+                  "draws": 4,
+                  "losses": 1,
+                  "goalsFor": 13,
+                  "goalsAgainst": 8,
+                  "ppg": 1.4285714285714286
+                }
+              },
+              {
+                "kickoff": "2026-10-17T14:00Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878770",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 6,
+                  "wins": 0,
+                  "draws": 2,
+                  "losses": 4,
+                  "goalsFor": 6,
+                  "goalsAgainst": 10,
+                  "ppg": 0.3333333333333333
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 7,
+              "ppg": 1.0
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 4,
+              "losses": 0,
+              "goalsFor": 7,
+              "goalsAgainst": 5,
+              "ppg": 1.4
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878763",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-25T14:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878766",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-11T13:00Z",
+                "league": "PL",
+                "opponent": "Everton",
+                "opponentAliases": [
+                  "Everton",
+                  "Everton",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878774",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-05T16:30Z",
+                "league": "PL",
+                "opponent": "Aston Villa",
+                "opponentAliases": [
+                  "Aston Villa",
+                  "Aston Villa",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878781",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-08-22T11:30Z",
+                "league": "PL",
+                "opponent": "Manchester United",
+                "opponentAliases": [
+                  "Manchester United",
+                  "Man Utd",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879322",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 11,
+              "wins": 3,
+              "draws": 5,
+              "losses": 3,
+              "goalsFor": 14,
+              "goalsAgainst": 13,
+              "ppg": 1.2727272727272727
+            },
+            "restHours": 77.41666666666667,
+            "conflictingMatches": 1,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Nottingham Forest",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-27T20:00Z",
+                "league": "PL",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879225",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 5,
+                  "draws": 1,
+                  "losses": 5,
+                  "goalsFor": 20,
+                  "goalsAgainst": 20,
+                  "ppg": 1.4545454545454546
+                }
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879238",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 4,
+                  "draws": 3,
+                  "losses": 3,
+                  "goalsFor": 16,
+                  "goalsAgainst": 14,
+                  "ppg": 1.5
+                }
+              },
+              {
+                "kickoff": "2026-11-07T17:30Z",
+                "league": "PL",
+                "opponent": "Manchester City",
+                "opponentAliases": [
+                  "Manchester City",
+                  "Man City",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878757",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 7,
+                  "draws": 0,
+                  "losses": 1,
+                  "goalsFor": 20,
+                  "goalsAgainst": 9,
+                  "ppg": 2.625
+                }
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879249",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 2,
+                  "draws": 5,
+                  "losses": 1,
+                  "goalsFor": 14,
+                  "goalsAgainst": 9,
+                  "ppg": 1.375
+                }
+              },
+              {
+                "kickoff": "2026-10-23T19:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879253",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 7,
+                  "wins": 3,
+                  "draws": 0,
+                  "losses": 4,
+                  "goalsFor": 11,
+                  "goalsAgainst": 15,
+                  "ppg": 1.2857142857142858
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.4
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 4,
+              "goalsAgainst": 9,
+              "ppg": 0.8
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879238",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879249",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-23T19:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879253",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-11T13:00Z",
+                "league": "PL",
+                "opponent": "Crystal Palace",
+                "opponentAliases": [
+                  "Crystal Palace",
+                  "C Palace",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879266",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-12T14:00Z",
+                "league": "PL",
+                "opponent": "Aston Villa",
+                "opponentAliases": [
+                  "Aston Villa",
+                  "Aston Villa",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879284",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 3,
+              "draws": 3,
+              "losses": 6,
+              "goalsFor": 12,
+              "goalsAgainst": 17,
+              "ppg": 1.0
+            },
+            "restHours": 119.5,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "ok",
+            "reason": "Forest n’a que deux absents listés et aucune nouvelle alerte signalée avant Hull.",
+            "absents": [
+              "Nicolás Domínguez (muscle)",
+              "Nicolò Savona (genou)"
+            ],
+            "sources": [
+              "https://www.nottinghamforest.co.uk/news/2026/december/01/forest-preview---to-hull-and-back/",
+              "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-city-vs-nottm-forest-injury-suspension-list-predicted-xis_610197.html",
+              "https://www.rotascore.com/en/match/hull-city-nottingham-forest/n54qllhny68xqvy"
+            ],
+            "checkedAt": "2026-12-02T02:04:21.830Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Victoire Nottingham Forest"
+          },
+          "warnings": [
+            "Hull City : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Hull City : résultats contradictoires ou identités ambiguës exclus.",
+            "Nottingham Forest : a encaissé dans au moins quatre des cinq dernières rencontres connues."
+          ],
+          "conclusion": "Contexte documenté, sans garantie ni validation de rentabilité.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Hull City",
+              "odds": 3.55,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.45,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Nottingham Forest",
+              "odds": 1.84,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -19248,7 +20421,7 @@
       "away": "Leeds United",
       "kickoff": "2026-12-02T19:30Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -19800,7 +20973,7 @@
           "label": "Victoire Manchester City",
           "odds": 1.55,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -19808,7 +20981,7 @@
           "label": "Match nul",
           "odds": 4.25,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -19816,7 +20989,7 @@
           "label": "Victoire Leeds United",
           "odds": 4.5,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -20388,6 +21561,590 @@
               "odds": 4.5,
               "asOf": "2026-12-01T07:49:28Z",
               "fresh": false,
+              "book": "Winamax France"
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-cbca2b8f27f0f5ac",
+          "matchId": "pl-manchester-city-leeds-united",
+          "matchIds": [
+            "pl-manchester-city-leeds-united"
+          ],
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "kickoff": "2026-12-02T19:30Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "documentée",
+          "refs": [
+            {
+              "id": "reel-v3|2026-12-02|football",
+              "method": "reel",
+              "createdAt": "2026-12-02T02:05:00.639Z",
+              "label": "Victoire Manchester City"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Manchester City",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T16:30Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878753",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 9,
+                  "draws": 1,
+                  "losses": 1,
+                  "goalsFor": 17,
+                  "goalsAgainst": 7,
+                  "ppg": 2.5454545454545454
+                }
+              },
+              {
+                "kickoff": "2026-11-24T20:00Z",
+                "league": "UCL",
+                "opponent": "Napoli",
+                "opponentAliases": [
+                  "Napoli",
+                  "Napoli",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915379",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T12:30Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879233",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 2,
+                  "draws": 4,
+                  "losses": 4,
+                  "goalsFor": 10,
+                  "goalsAgainst": 12,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-18T17:45Z",
+                "league": "UWCL",
+                "opponent": "Hacken W",
+                "opponentAliases": [
+                  "Hacken W"
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-07T17:30Z",
+                "league": "PL",
+                "opponent": "Nottingham Forest",
+                "opponentAliases": [
+                  "Nottingham Forest",
+                  "Nottm Forest",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878757",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 1,
+                  "draws": 3,
+                  "losses": 5,
+                  "goalsFor": 6,
+                  "goalsAgainst": 12,
+                  "ppg": 0.6666666666666666
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 8,
+              "ppg": 1.2
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 13,
+              "goalsAgainst": 10,
+              "ppg": 1.6
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-24T20:00Z",
+                "league": "UCL",
+                "opponent": "Napoli",
+                "opponentAliases": [
+                  "Napoli",
+                  "Napoli",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915379",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-21T12:30Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879233",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-20T19:00Z",
+                "league": "UCL",
+                "opponent": "AEK Athens",
+                "opponentAliases": [
+                  "AEK Athens",
+                  "AEK Athens",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 5,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915401",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-17T14:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879259",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-14T19:00Z",
+                "league": "UCL",
+                "opponent": "Paris Saint-Germain",
+                "opponentAliases": [
+                  "Paris Saint-Germain",
+                  "PSG",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915407",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 11,
+              "wins": 7,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 24,
+              "goalsAgainst": 15,
+              "ppg": 2.090909090909091
+            },
+            "restHours": 75.0,
+            "conflictingMatches": 1,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Leeds United",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T15:00Z",
+                "league": "PL",
+                "opponent": "Coventry City",
+                "opponentAliases": [
+                  "Coventry City",
+                  "Coventry",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879227",
+                "observedAt": "2026-12-01T05:57:52.150507+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 4,
+                  "draws": 0,
+                  "losses": 7,
+                  "goalsFor": 13,
+                  "goalsAgainst": 21,
+                  "ppg": 1.0909090909090908
+                }
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 4,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879236",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 5,
+                  "draws": 1,
+                  "losses": 4,
+                  "goalsFor": 19,
+                  "goalsAgainst": 16,
+                  "ppg": 1.6
+                }
+              },
+              {
+                "kickoff": "2026-11-07T12:30Z",
+                "league": "PL",
+                "opponent": "Tottenham Hotspur",
+                "opponentAliases": [
+                  "Tottenham Hotspur",
+                  "Spurs",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878758",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 3,
+                  "losses": 3,
+                  "goalsFor": 10,
+                  "goalsAgainst": 10,
+                  "ppg": 1.3333333333333333
+                }
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879251",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 2,
+                  "draws": 3,
+                  "losses": 3,
+                  "goalsFor": 12,
+                  "goalsAgainst": 13,
+                  "ppg": 1.125
+                }
+              },
+              {
+                "kickoff": "2026-10-25T16:30Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878764",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 7,
+                  "wins": 1,
+                  "draws": 1,
+                  "losses": 5,
+                  "goalsFor": 6,
+                  "goalsAgainst": 14,
+                  "ppg": 0.5714285714285714
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 8,
+              "goalsAgainst": 11,
+              "ppg": 0.8
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 4,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879236",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879251",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-25T16:30Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878764",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-10T11:30Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879268",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-09T19:15Z",
+                "league": "eng.league_cup",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 6,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401914256",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 5,
+              "draws": 5,
+              "losses": 2,
+              "goalsFor": 17,
+              "goalsAgainst": 9,
+              "ppg": 1.6666666666666667
+            },
+            "restHours": 100.5,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "ok",
+            "reason": "Un seul absent/incertain côté City; onze probable fort, pas de rotation majeure signalée.",
+            "absents": [
+              "Antoine Semenyo (genou/incertain)"
+            ],
+            "sources": [
+              "https://uktouchline.com/teams/manchester-city/injuries",
+              "https://news.bet365.com/en-gb/article/manchester-city-v-leeds-team-news-and-predicted-lineups/2026120112480425285",
+              "https://www.futbolhawk.com/leagues/premier-league/fixtures/manchester-city-vs-leeds-united-2026-12-02"
+            ],
+            "checkedAt": "2026-12-02T02:04:21.830Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Victoire Manchester City"
+          },
+          "warnings": [
+            "Manchester City : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Manchester City : résultats contradictoires ou identités ambiguës exclus."
+          ],
+          "conclusion": "Contexte documenté, sans garantie ni validation de rentabilité.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Manchester City",
+              "odds": 1.55,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 4.25,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Leeds United",
+              "odds": 4.5,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
               "book": "Winamax France"
             }
           ]
@@ -22897,7 +24654,7 @@
       "away": "Everton",
       "kickoff": "2026-12-02T20:15Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -23444,7 +25201,7 @@
           "label": "Victoire Aston Villa",
           "odds": 1.84,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -23452,7 +25209,7 @@
           "label": "Match nul",
           "odds": 3.55,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -23460,7 +25217,7 @@
           "label": "Victoire Everton",
           "odds": 3.4,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -24005,6 +25762,585 @@
               "book": "Winamax France"
             }
           ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-08e6ed3c9cf3bb13",
+          "matchId": "pl-aston-villa-everton",
+          "matchIds": [
+            "pl-aston-villa-everton"
+          ],
+          "home": "Aston Villa",
+          "away": "Everton",
+          "kickoff": "2026-12-02T20:15Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "documentée",
+          "refs": [
+            {
+              "id": "paper-multisport-v4|2026-12-02|algo|football",
+              "method": "algo",
+              "createdAt": "2026-12-02T02:05:00.907Z",
+              "label": "Victoire Aston Villa"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Aston Villa",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T17:30Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878752",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 3,
+                  "draws": 2,
+                  "losses": 6,
+                  "goalsFor": 15,
+                  "goalsAgainst": 22,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-24T17:45Z",
+                "league": "UCL",
+                "opponent": "Galatasaray",
+                "opponentAliases": [
+                  "Galatasaray",
+                  "Galatasaray",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915300",
+                "observedAt": "2026-12-01T06:00:19.175503+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878756",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 2,
+                  "draws": 2,
+                  "losses": 6,
+                  "goalsFor": 8,
+                  "goalsAgainst": 17,
+                  "ppg": 0.8
+                }
+              },
+              {
+                "kickoff": "2026-11-08T16:30Z",
+                "league": "PL",
+                "opponent": "Manchester United",
+                "opponentAliases": [
+                  "Manchester United",
+                  "Man Utd",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 4,
+                "conceded": 4,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879240",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 1,
+                  "draws": 4,
+                  "losses": 4,
+                  "goalsFor": 10,
+                  "goalsAgainst": 15,
+                  "ppg": 0.7777777777777778
+                }
+              },
+              {
+                "kickoff": "2026-11-03T20:00Z",
+                "league": "UCL",
+                "opponent": "Barcelona",
+                "opponentAliases": [
+                  "Barcelona",
+                  "Barcelona",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915387",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 3,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 10,
+              "ppg": 0.6
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 12,
+              "goalsAgainst": 3,
+              "ppg": 2.2
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878756",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T20:00Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879250",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-24T11:30Z",
+                "league": "PL",
+                "opponent": "Manchester City",
+                "opponentAliases": [
+                  "Manchester City",
+                  "Man City",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879256",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-21T19:00Z",
+                "league": "UCL",
+                "opponent": "Viking FK",
+                "opponentAliases": [
+                  "Viking FK",
+                  "Viking FK",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915394",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-14T19:00Z",
+                "league": "UCL",
+                "opponent": "Fenerbahce",
+                "opponentAliases": [
+                  "Fenerbahce",
+                  "Fenerbahce",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 6,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915409",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 3,
+              "draws": 6,
+              "losses": 3,
+              "goalsFor": 16,
+              "goalsAgainst": 19,
+              "ppg": 1.25
+            },
+            "restHours": 98.75,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Everton",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T12:00Z",
+                "league": "PL",
+                "opponent": "Liverpool",
+                "opponentAliases": [
+                  "Liverpool",
+                  "Liverpool",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879229",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 5,
+                  "draws": 3,
+                  "losses": 2,
+                  "goalsFor": 16,
+                  "goalsAgainst": 10,
+                  "ppg": 1.8
+                }
+              },
+              {
+                "kickoff": "2026-11-23T20:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879237",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 5,
+                  "losses": 1,
+                  "goalsFor": 16,
+                  "goalsAgainst": 9,
+                  "ppg": 1.5555555555555556
+                }
+              },
+              {
+                "kickoff": "2026-11-06T20:00Z",
+                "league": "PL",
+                "opponent": "Coventry City",
+                "opponentAliases": [
+                  "Coventry City",
+                  "Coventry",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879242",
+                "observedAt": "2026-12-01T05:57:52.150507+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 0,
+                  "losses": 6,
+                  "goalsFor": 9,
+                  "goalsAgainst": 16,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-02T20:00Z",
+                "league": "PL",
+                "opponent": "Newcastle United",
+                "opponentAliases": [
+                  "Newcastle United",
+                  "Newcastle",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878762",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 3,
+                  "draws": 2,
+                  "losses": 3,
+                  "goalsFor": 12,
+                  "goalsAgainst": 14,
+                  "ppg": 1.375
+                }
+              },
+              {
+                "kickoff": "2026-10-29T19:45Z",
+                "league": "eng.league_cup",
+                "opponent": "Newcastle United",
+                "opponentAliases": [
+                  "Newcastle United",
+                  "Newcastle",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921844",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 7,
+              "ppg": 2.0
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 3,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-23T20:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879237",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-02T20:00Z",
+                "league": "PL",
+                "opponent": "Newcastle United",
+                "opponentAliases": [
+                  "Newcastle United",
+                  "Newcastle",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878762",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-24T14:00Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878768",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-11T13:00Z",
+                "league": "PL",
+                "opponent": "Hull City",
+                "opponentAliases": [
+                  "Hull City",
+                  "Hull",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878774",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-12T16:30Z",
+                "league": "PL",
+                "opponent": "Tottenham Hotspur",
+                "opponentAliases": [
+                  "Tottenham Hotspur",
+                  "Spurs",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879277",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 4,
+              "draws": 5,
+              "losses": 3,
+              "goalsFor": 13,
+              "goalsAgainst": 15,
+              "ppg": 1.4166666666666667
+            },
+            "restHours": 80.25,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "ok",
+            "reason": "Deux absents signalés seulement, pas de rotation majeure ni perte du buteur/gardien titulaire.",
+            "absents": [
+              "Amadou Onana (genou/ligament croisé)",
+              "Matteo Ruggeri (ischio-jambier)"
+            ],
+            "sources": [
+              "https://www.premierleague.com/en/news/4778096/team-news-for-everton-encounter",
+              "https://news.bet365.com/en-gb/article/aston-villa-v-everton-team-news-and-predicted-lineups/2026120115170565344",
+              "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-everton-injury-suspension-list-predicted-xis_610182.html"
+            ],
+            "checkedAt": "2026-12-02T02:04:21.830Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Victoire Aston Villa"
+          },
+          "warnings": [
+            "Aston Villa : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Everton : a encaissé dans au moins quatre des cinq dernières rencontres connues."
+          ],
+          "conclusion": "Contexte documenté, sans garantie ni validation de rentabilité.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Aston Villa",
+              "odds": 1.84,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.55,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Everton",
+              "odds": 3.4,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -24019,7 +26355,7 @@
       "away": "Brighton and Hove Albion",
       "kickoff": "2026-12-02T20:15Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -24507,7 +26843,7 @@
           "label": "Victoire Bournemouth",
           "odds": 2.05,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -24515,7 +26851,7 @@
           "label": "Match nul",
           "odds": 3.45,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -24523,7 +26859,7 @@
           "label": "Victoire Brighton and Hove Albion",
           "odds": 2.95,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -25041,6 +27377,526 @@
               "book": "Winamax France"
             }
           ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-5dbbfd3381d98e6b",
+          "matchId": "pl-bournemouth-brighton-and-hove-albion",
+          "matchIds": [
+            "pl-bournemouth-brighton-and-hove-albion"
+          ],
+          "home": "Bournemouth",
+          "away": "Brighton and Hove Albion",
+          "kickoff": "2026-12-02T20:15Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "incomplète",
+          "refs": [],
+          "homeAnalysis": {
+            "name": "Bournemouth",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T14:05Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879228",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 2,
+                  "draws": 5,
+                  "losses": 4,
+                  "goalsFor": 11,
+                  "goalsAgainst": 13,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-26T17:45Z",
+                "league": "UEL",
+                "opponent": "Celta Vigo",
+                "opponentAliases": [
+                  "Celta Vigo",
+                  "Celta Vigo",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915519",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Nottingham Forest",
+                "opponentAliases": [
+                  "Nottingham Forest",
+                  "Nottm Forest",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879238",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 2,
+                  "draws": 3,
+                  "losses": 5,
+                  "goalsFor": 9,
+                  "goalsAgainst": 13,
+                  "ppg": 0.9
+                }
+              },
+              {
+                "kickoff": "2026-11-08T14:00Z",
+                "league": "PL",
+                "opponent": "Ipswich Town",
+                "opponentAliases": [
+                  "Ipswich Town",
+                  "Ipswich",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878759",
+                "observedAt": "2026-12-01T07:50:30.599059+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 2,
+                  "losses": 4,
+                  "goalsFor": 14,
+                  "goalsAgainst": 18,
+                  "ppg": 1.2222222222222223
+                }
+              },
+              {
+                "kickoff": "2026-11-05T17:45Z",
+                "league": "UEL",
+                "opponent": "Sparta Prague",
+                "opponentAliases": [
+                  "Sparta Prague",
+                  "Sparta",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915528",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 5,
+              "draws": 0,
+              "losses": 0,
+              "goalsFor": 11,
+              "goalsAgainst": 4,
+              "ppg": 3.0
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 5,
+              "draws": 0,
+              "losses": 0,
+              "goalsFor": 12,
+              "goalsAgainst": 0,
+              "ppg": 3.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T15:00Z",
+                "league": "PL",
+                "opponent": "Nottingham Forest",
+                "opponentAliases": [
+                  "Nottingham Forest",
+                  "Nottm Forest",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879238",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Leeds United",
+                "opponentAliases": [
+                  "Leeds United",
+                  "Leeds",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879251",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-28T19:45Z",
+                "league": "eng.league_cup",
+                "opponent": "Aston Villa",
+                "opponentAliases": [
+                  "Aston Villa",
+                  "Aston Villa",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921840",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-22T19:00Z",
+                "league": "UEL",
+                "opponent": "AC Milan",
+                "opponentAliases": [
+                  "AC Milan",
+                  "Milan",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915552",
+                "observedAt": "2026-12-01T06:00:19.175503+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-18T13:00Z",
+                "league": "PL",
+                "opponent": "Sunderland",
+                "opponentAliases": [
+                  "Sunderland",
+                  "Sunderland",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879263",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 6,
+              "draws": 3,
+              "losses": 3,
+              "goalsFor": 20,
+              "goalsAgainst": 15,
+              "ppg": 1.75
+            },
+            "restHours": 78.16666666666667,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Brighton and Hove Albion",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T14:05Z",
+                "league": "PL",
+                "opponent": "Newcastle United",
+                "opponentAliases": [
+                  "Newcastle United"
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": {
+                  "matches": 11,
+                  "wins": 3,
+                  "draws": 4,
+                  "losses": 4,
+                  "goalsFor": 15,
+                  "goalsAgainst": 18,
+                  "ppg": 1.1818181818181819
+                }
+              },
+              {
+                "kickoff": "2026-11-26T17:45Z",
+                "league": "UECL",
+                "opponent": "Universitatea Craiova",
+                "opponentAliases": [
+                  "Universitatea Craiova"
+                ],
+                "venue": "home",
+                "scored": 4,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-26.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-22T14:00Z",
+                "league": "PL",
+                "opponent": "Hull City",
+                "opponentAliases": [
+                  "Hull City"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 2,
+                  "draws": 5,
+                  "losses": 3,
+                  "goalsFor": 11,
+                  "goalsAgainst": 11,
+                  "ppg": 1.1
+                }
+              },
+              {
+                "kickoff": "2026-11-08T14:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford"
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 5,
+                  "losses": 1,
+                  "goalsFor": 16,
+                  "goalsAgainst": 9,
+                  "ppg": 1.5555555555555556
+                }
+              },
+              {
+                "kickoff": "2026-11-05T20:00Z",
+                "league": "UECL",
+                "opponent": "Getafe",
+                "opponentAliases": [
+                  "Getafe"
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-05.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 3,
+              "ppg": 1.8
+            },
+            "venueForm": {
+              "matches": 4,
+              "wins": 2,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 2,
+              "goalsAgainst": 4,
+              "ppg": 1.5
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-22T14:00Z",
+                "league": "PL",
+                "opponent": "Hull City",
+                "opponentAliases": [
+                  "Hull City"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-11-05T20:00Z",
+                "league": "UECL",
+                "opponent": "Getafe",
+                "opponentAliases": [
+                  "Getafe"
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-05.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-31T15:00Z",
+                "league": "PL",
+                "opponent": "Manchester City",
+                "opponentAliases": [
+                  "Manchester City"
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-25T14:00Z",
+                "league": "PL",
+                "opponent": "Liverpool",
+                "opponentAliases": [
+                  "Liverpool"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-25.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              }
+            ],
+            "competitionForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 0,
+              "losses": 3,
+              "goalsFor": 3,
+              "goalsAgainst": 5,
+              "ppg": 1.2
+            },
+            "restHours": 78.16666666666667,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          },
+          "warnings": [
+            "Bournemouth : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+          ],
+          "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Bournemouth",
+              "odds": 2.05,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.45,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Brighton and Hove Albion",
+              "odds": 2.95,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -25055,7 +27911,7 @@
       "away": "Manchester United",
       "kickoff": "2026-12-02T20:15Z",
       "league": "PL",
-      "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+      "generatedAt": "2026-12-02T04:57:35.940472+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -25606,7 +28462,7 @@
           "label": "Victoire Newcastle United",
           "odds": 2.15,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -25614,7 +28470,7 @@
           "label": "Match nul",
           "odds": 3.7,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         },
         {
@@ -25622,7 +28478,7 @@
           "label": "Victoire Manchester United",
           "odds": 2.6,
           "asOf": "2026-12-02T02:03:26Z",
-          "fresh": true,
+          "fresh": false,
           "book": "Winamax France"
         }
       ],
@@ -26149,6 +29005,589 @@
               "odds": 2.6,
               "asOf": "2026-12-01T07:48:19Z",
               "fresh": false,
+              "book": "Winamax France"
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-d9f352c63af11235",
+          "matchId": "pl-newcastle-united-manchester-united",
+          "matchIds": [
+            "pl-newcastle-united-manchester-united"
+          ],
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "kickoff": "2026-12-02T20:15Z",
+          "league": "PL",
+          "generatedAt": "2026-12-02T02:05:01.291033+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "incomplète",
+          "refs": [
+            {
+              "id": "simu-v1|2026-12-02|football",
+              "method": "simu",
+              "createdAt": "2026-12-02T02:05:01.058Z",
+              "label": "Handicap Manchester United +1,5"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Newcastle United",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-21T17:30Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879232",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 9,
+                  "draws": 0,
+                  "losses": 1,
+                  "goalsFor": 15,
+                  "goalsAgainst": 5,
+                  "ppg": 2.7
+                }
+              },
+              {
+                "kickoff": "2026-11-07T15:00Z",
+                "league": "PL",
+                "opponent": "Fulham",
+                "opponentAliases": [
+                  "Fulham",
+                  "Fulham",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879241",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 2,
+                  "draws": 3,
+                  "losses": 4,
+                  "goalsFor": 9,
+                  "goalsAgainst": 11,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-02T20:00Z",
+                "league": "PL",
+                "opponent": "Everton",
+                "opponentAliases": [
+                  "Everton",
+                  "Everton",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878762",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 2,
+                  "draws": 4,
+                  "losses": 2,
+                  "goalsFor": 8,
+                  "goalsAgainst": 9,
+                  "ppg": 1.25
+                }
+              },
+              {
+                "kickoff": "2026-10-29T19:45Z",
+                "league": "eng.league_cup",
+                "opponent": "Everton",
+                "opponentAliases": [
+                  "Everton",
+                  "Everton",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401921844",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-25T14:00Z",
+                "league": "PL",
+                "opponent": "Crystal Palace",
+                "opponentAliases": [
+                  "Crystal Palace",
+                  "C Palace",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879254",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 7,
+                  "wins": 2,
+                  "draws": 1,
+                  "losses": 4,
+                  "goalsFor": 9,
+                  "goalsAgainst": 17,
+                  "ppg": 1.0
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 7,
+              "ppg": 1.0
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 7,
+              "ppg": 1.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T17:30Z",
+                "league": "PL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879232",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-02T20:00Z",
+                "league": "PL",
+                "opponent": "Everton",
+                "opponentAliases": [
+                  "Everton",
+                  "Everton",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878762",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-17T16:30Z",
+                "league": "PL",
+                "opponent": "Aston Villa",
+                "opponentAliases": [
+                  "Aston Villa",
+                  "Aston Villa",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879258",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-19T14:00Z",
+                "league": "PL",
+                "opponent": "Hull City",
+                "opponentAliases": [
+                  "Hull City",
+                  "Hull",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879271",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-05T11:30Z",
+                "league": "PL",
+                "opponent": "AFC Bournemouth",
+                "opponentAliases": [
+                  "AFC Bournemouth",
+                  "Bournemouth",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879286",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 11,
+              "wins": 3,
+              "draws": 4,
+              "losses": 4,
+              "goalsFor": 15,
+              "goalsAgainst": 18,
+              "ppg": 1.1818181818181819
+            },
+            "restHours": 266.75,
+            "conflictingMatches": 1,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Manchester United",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T15:00Z",
+                "league": "PL",
+                "opponent": "Brentford",
+                "opponentAliases": [
+                  "Brentford",
+                  "Brentford",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879226",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 10,
+                  "wins": 4,
+                  "draws": 5,
+                  "losses": 1,
+                  "goalsFor": 20,
+                  "goalsAgainst": 9,
+                  "ppg": 1.7
+                }
+              },
+              {
+                "kickoff": "2026-11-22T16:30Z",
+                "league": "PL",
+                "opponent": "Liverpool",
+                "opponentAliases": [
+                  "Liverpool",
+                  "Liverpool",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878755",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 4,
+                  "draws": 3,
+                  "losses": 2,
+                  "goalsFor": 12,
+                  "goalsAgainst": 10,
+                  "ppg": 1.6666666666666667
+                }
+              },
+              {
+                "kickoff": "2026-11-08T16:30Z",
+                "league": "PL",
+                "opponent": "Aston Villa",
+                "opponentAliases": [
+                  "Aston Villa",
+                  "Aston Villa",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 4,
+                "conceded": 4,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879240",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 9,
+                  "wins": 3,
+                  "draws": 3,
+                  "losses": 3,
+                  "goalsFor": 10,
+                  "goalsAgainst": 13,
+                  "ppg": 1.3333333333333333
+                }
+              },
+              {
+                "kickoff": "2026-11-03T20:00Z",
+                "league": "UCL",
+                "opponent": "AS Roma",
+                "opponentAliases": [
+                  "AS Roma",
+                  "AS Roma",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915308",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-31T12:30Z",
+                "league": "PL",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879248",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 4,
+                  "draws": 1,
+                  "losses": 3,
+                  "goalsFor": 17,
+                  "goalsAgainst": 15,
+                  "ppg": 1.625
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 7,
+              "goalsAgainst": 16,
+              "ppg": 0.8
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 2,
+              "goalsAgainst": 13,
+              "ppg": 0.2
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-22T16:30Z",
+                "league": "PL",
+                "opponent": "Liverpool",
+                "opponentAliases": [
+                  "Liverpool",
+                  "Liverpool",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401878755",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T12:30Z",
+                "league": "PL",
+                "opponent": "Chelsea",
+                "opponentAliases": [
+                  "Chelsea",
+                  "Chelsea",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879248",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-21T16:45Z",
+                "league": "UCL",
+                "opponent": "Como",
+                "opponentAliases": [
+                  "Como",
+                  "Como",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915395",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-18T13:00Z",
+                "league": "PL",
+                "opponent": "Leeds United",
+                "opponentAliases": [
+                  "Leeds United",
+                  "Leeds",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401879260",
+                "observedAt": "2026-12-01T23:32:35.277610+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-13T19:00Z",
+                "league": "UCL",
+                "opponent": "Atlético Madrid",
+                "opponentAliases": [
+                  "Atlético Madrid",
+                  "Atlético",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915412",
+                "observedAt": "2026-12-02T02:05:01.291033+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 12,
+              "wins": 1,
+              "draws": 5,
+              "losses": 6,
+              "goalsFor": 14,
+              "goalsAgainst": 27,
+              "ppg": 0.6666666666666666
+            },
+            "restHours": 101.25,
+            "conflictingMatches": 1,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          },
+          "warnings": [
+            "Newcastle United : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Newcastle United : résultats contradictoires ou identités ambiguës exclus.",
+            "Manchester United : 3 défaites sur les cinq dernières rencontres connues.",
+            "Manchester United : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Manchester United : résultats contradictoires ou identités ambiguës exclus.",
+            "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+          ],
+          "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Newcastle United",
+              "odds": 2.15,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.7,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Manchester United",
+              "odds": 2.6,
+              "asOf": "2026-12-02T02:03:26Z",
+              "fresh": true,
               "book": "Winamax France"
             }
           ]
@@ -27205,5 +30644,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02T02:05:01.291033+00:00"
+  "updatedAt": "2026-12-02T04:57:35.940472+00:00"
 }
