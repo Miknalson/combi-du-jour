@@ -292,6 +292,77 @@
           "matches": 1
         }
       ]
+    },
+    {
+      "id": "simu-v1|2026-12-02|football",
+      "day": "2026-12-02",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-12-02T02:05:01.058Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.0664,
+      "probability": 0.4372664700235655,
+      "legs": [
+        {
+          "matchId": "pl-chelsea-crystal-palace",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-02T19:30Z",
+          "date": "2026-12-02",
+          "bookKey": "winamax_fr",
+          "id": "football|pl-chelsea-crystal-palace|2026-12-02T19:30Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap Crystal Palace +1,5",
+          "o": 1.68,
+          "p": 0.5615530098270356,
+          "est": true,
+          "asOf": "2026-12-02T02:03:26Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        },
+        {
+          "matchId": "pl-newcastle-united-manchester-united",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "kickoff": "2026-12-02T20:15Z",
+          "date": "2026-12-02",
+          "bookKey": "winamax_fr",
+          "id": "football|pl-newcastle-united-manchester-united|2026-12-02T20:15Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap Manchester United +1,5",
+          "o": 1.23,
+          "p": 0.7786735399357013,
+          "est": true,
+          "asOf": "2026-12-02T02:03:26Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        }
+      ],
+      "oddsNote": "handicaps à cote estimée (≈), à vérifier chez Winamax",
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-02T02:04:10.268128+00:00",
+          "partial": true,
+          "matches": 82
+        }
+      ]
     }
   ]
 }

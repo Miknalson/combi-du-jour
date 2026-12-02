@@ -226,6 +226,58 @@
           "source": "OddsPapi (Winamax FR)"
         }
       ]
+    },
+    {
+      "id": "reel-v3|2026-12-02|football",
+      "day": "2026-12-02",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-02T02:05:00.639Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.55,
+      "probability": 0.6135787531382044,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|pl-manchester-city-leeds-united|2026-12-02T19:30Z|h2h|archive|1",
+          "matchId": "pl-manchester-city-leeds-united",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "kickoff": "2026-12-02T19:30Z",
+          "date": "2026-12-02",
+          "code": "1",
+          "label": "Victoire Manchester City",
+          "o": 1.55,
+          "p": 0.6135787531382044,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T02:03:26Z",
+          "marketId": "h2h|archive",
+          "marketFamily": "h2h",
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-02T02:04:10.268128+00:00",
+          "matches": 93,
+          "source": null
+        }
+      ]
     }
   ]
 }

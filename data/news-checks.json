@@ -1926,10 +1926,137 @@
       "updatedAt": "2026-12-01T11:55:52.608Z"
     },
     "2026-12-02": {
-      "checks": {},
-      "calls": [],
+      "checks": {
+        "football|2026-12-02|manchester city|leeds united": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "kickoff": "2026-12-02T19:30Z",
+          "pick": "Victoire Manchester City",
+          "checkedAt": "2026-12-02T02:04:21.830Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Un seul absent/incertain côté City; onze probable fort, pas de rotation majeure signalée.",
+          "absents": [
+            "Antoine Semenyo (genou/incertain)"
+          ],
+          "sources": [
+            "https://uktouchline.com/teams/manchester-city/injuries",
+            "https://news.bet365.com/en-gb/article/manchester-city-v-leeds-team-news-and-predicted-lineups/2026120112480425285",
+            "https://www.futbolhawk.com/leagues/premier-league/fixtures/manchester-city-vs-leeds-united-2026-12-02"
+          ]
+        },
+        "football|2026-12-02|liverpool|sunderland": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "kickoff": "2026-12-02T19:30Z",
+          "pick": "Victoire Liverpool",
+          "checkedAt": "2026-12-02T02:04:21.830Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Liverpool a 5 forfaits et Gravenberch incertain; Gakpo et Ekitiké notamment absents.",
+          "absents": [
+            "Conor Bradley (genou)",
+            "Giovanni Leoni (genou)",
+            "Hugo Ekitiké (Achille)",
+            "Cody Gakpo (mollet)",
+            "A. Nallo (jambe)",
+            "Ryan Gravenberch (talon/incertain)"
+          ],
+          "sources": [
+            "https://lfcbeta.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league",
+            "https://uktouchline.com/teams/liverpool/injuries",
+            "https://legalbet.com/game-center/liverpool-sunderland-02-12-2026/"
+          ]
+        },
+        "football|2026-12-02|hull city|nottingham forest": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "kickoff": "2026-12-02T19:30Z",
+          "pick": "Victoire Nottingham Forest",
+          "checkedAt": "2026-12-02T02:04:21.830Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Forest n’a que deux absents listés et aucune nouvelle alerte signalée avant Hull.",
+          "absents": [
+            "Nicolás Domínguez (muscle)",
+            "Nicolò Savona (genou)"
+          ],
+          "sources": [
+            "https://www.nottinghamforest.co.uk/news/2026/december/01/forest-preview---to-hull-and-back/",
+            "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-city-vs-nottm-forest-injury-suspension-list-predicted-xis_610197.html",
+            "https://www.rotascore.com/en/match/hull-city-nottingham-forest/n54qllhny68xqvy"
+          ]
+        },
+        "football|2026-12-02|brentford|arsenal": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "kickoff": "2026-12-02T20:15Z",
+          "pick": "Victoire Arsenal",
+          "checkedAt": "2026-12-02T02:04:21.830Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Saka, joueur clé, est forfait; Zubimendi absent et Rice reste incertain.",
+          "absents": [
+            "Bukayo Saka (quadriceps/cuisse)",
+            "Martin Zubimendi (ischio/muscle)",
+            "Declan Rice (quadriceps/coup/incertain)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/brentford-vs-arsenal-injury-suspension-list-predicted-xis_610219.html",
+            "https://www.nowarsenal.com/fixtures/brentford-vs-arsenal-preview-team-news-injury-latest-and-key-stats-ahead-of-london-derby/",
+            "https://arseblog.news/2026/12/arteta-provides-injury-update-ahead-of-brentford-visit/"
+          ]
+        },
+        "football|2026-12-02|aston villa|everton": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "kickoff": "2026-12-02T20:15Z",
+          "pick": "Victoire Aston Villa",
+          "checkedAt": "2026-12-02T02:04:21.830Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Deux absents signalés seulement, pas de rotation majeure ni perte du buteur/gardien titulaire.",
+          "absents": [
+            "Amadou Onana (genou/ligament croisé)",
+            "Matteo Ruggeri (ischio-jambier)"
+          ],
+          "sources": [
+            "https://www.premierleague.com/en/news/4778096/team-news-for-everton-encounter",
+            "https://news.bet365.com/en-gb/article/aston-villa-v-everton-team-news-and-predicted-lineups/2026120115170565344",
+            "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-everton-injury-suspension-list-predicted-xis_610182.html"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "at": "2026-12-02T02:04:21.830Z",
+          "model": "gpt-5.5",
+          "matches": 4,
+          "input": 23748,
+          "output": 1187,
+          "searches": 3
+        },
+        {
+          "at": "2026-12-02T02:04:21.830Z",
+          "model": "gpt-5.5",
+          "matches": 1,
+          "input": 17732,
+          "output": 726,
+          "searches": 2
+        }
+      ],
       "status": "ok",
-      "updatedAt": "2026-12-01T23:32:34.451Z"
+      "updatedAt": "2026-12-02T02:04:21.830Z"
     }
   }
 }
