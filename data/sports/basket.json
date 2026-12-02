@@ -1,22 +1,22 @@
 {
   "sport": "basket",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-02T02:04:10.268128+00:00",
+  "updatedAt": "2026-12-02T07:52:08.808738+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "basket-2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "id": "basket-oddspapi-id1100152472016910",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-02T02:10:00Z",
-      "home": "Phoenix Suns",
-      "away": "Los Angeles Clippers",
+      "league": "Australia · NBL",
+      "kickoff": "2026-12-02T08:30:00Z",
+      "home": "Adelaide 36ers",
+      "away": "SE Melbourne Phoenix",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
       "o1": 1.31,
-      "o2": 2.9,
+      "o2": 2.6,
       "markets": [
         {
           "id": "h2h||None",
@@ -26,46 +26,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Phoenix Suns",
+              "label": "Victoire Adelaide 36ers",
               "odds": 1.31,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Los Angeles Clippers",
-              "odds": 2.9,
+              "label": "Victoire SE Melbourne Phoenix",
+              "odds": 2.6,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||195.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 195.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||195.5|over",
+              "side": "over",
+              "label": "Plus de 195,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||195.5|under",
+              "side": "under",
+              "label": "Moins de 195,5 points",
+              "odds": 1.76,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "sportKey": "oddspapi_1524",
+      "eventId": "id1100152472016910",
       "gender": "unspecified",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-91ed2dba95756398ec7febd3bf857aab",
+      "id": "basket-oddspapi-id1100116775181624",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-02T03:10:00Z",
-      "home": "Golden State Warriors",
-      "away": "Utah Jazz",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T16:00:00Z",
+      "home": "Emlak Konut SK",
+      "away": "ZVVZ USK Prague",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
-      "o1": 1.49,
-      "o2": 2.3,
+      "o1": 2.1,
+      "o2": 1.5,
       "markets": [
         {
           "id": "h2h||None",
@@ -75,45 +102,528 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Golden State Warriors",
-              "odds": 1.49,
+              "label": "Victoire Emlak Konut SK",
+              "odds": 2.1,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Utah Jazz",
-              "odds": 2.3,
+              "label": "Victoire ZVVZ USK Prague",
+              "odds": 1.5,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||149.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 149.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||149.5|over",
+              "side": "over",
+              "label": "Plus de 149,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||149.5|under",
+              "side": "under",
+              "label": "Moins de 149,5 points",
+              "odds": 1.76,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "91ed2dba95756398ec7febd3bf857aab",
-      "gender": "unspecified",
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775181624",
+      "gender": "women",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-88fb69b40d4a7179985fb13ef4952d2e",
+      "id": "basket-oddspapi-id1101503775214582",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-02T04:10:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Minnesota Timberwolves",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T16:00:00Z",
+      "home": "Mgs Panseraikos",
+      "away": "Ensino Lugo",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
-      "o1": 1.64,
+      "o1": 6.0,
+      "o2": 1.02,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Mgs Panseraikos",
+              "odds": 6.0,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Ensino Lugo",
+              "odds": 1.02,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||150.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 150.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||150.5|over",
+              "side": "over",
+              "label": "Plus de 150,5 points",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||150.5|under",
+              "side": "under",
+              "label": "Moins de 150,5 points",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214582",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100116775180918",
+      "sport": "basket",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T17:00:00Z",
+      "home": "Vilniaus Kibirkstis",
+      "away": "Basket Zaragoza 2002",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 2.15,
+      "o2": 1.46,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Vilniaus Kibirkstis",
+              "odds": 2.15,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Basket Zaragoza 2002",
+              "odds": 1.46,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||147.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 147.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||147.5|over",
+              "side": "over",
+              "label": "Plus de 147,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||147.5|under",
+              "side": "under",
+              "label": "Moins de 147,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775180918",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100116775181080",
+      "sport": "basket",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T17:00:00Z",
+      "home": "ZKK Crvena Zvezda",
+      "away": "Galatasaray",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 3.0,
+      "o2": 1.23,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire ZKK Crvena Zvezda",
+              "odds": 3.0,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Galatasaray",
+              "odds": 1.23,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||144.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 144.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||144.5|over",
+              "side": "over",
+              "label": "Plus de 144,5 points",
+              "odds": 1.76,
+              "participant": ""
+            },
+            {
+              "code": "totals||144.5|under",
+              "side": "under",
+              "label": "Moins de 144,5 points",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775181080",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214388",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T17:00:00Z",
+      "home": "DVTK Miskolc",
+      "away": "Cb Jairis",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 5.0,
+      "o2": 1.06,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire DVTK Miskolc",
+              "odds": 5.0,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Cb Jairis",
+              "odds": 1.06,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||138.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 138.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||138.5|over",
+              "side": "over",
+              "label": "Plus de 138,5 points",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||138.5|under",
+              "side": "under",
+              "label": "Moins de 138,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214388",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214900",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T17:00:00Z",
+      "home": "Sopron Basket",
+      "away": "SL Benfica",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.03,
+      "o2": 5.6,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Sopron Basket",
+              "odds": 1.03,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire SL Benfica",
+              "odds": 5.6,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||140.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 140.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||140.5|over",
+              "side": "over",
+              "label": "Plus de 140,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||140.5|under",
+              "side": "under",
+              "label": "Moins de 140,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214900",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100116775181504",
+      "sport": "basket",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "home": "Flammes Carolo Basket",
+      "away": "Fenerbahce SK",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 4.5,
+      "o2": 1.08,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Flammes Carolo Basket",
+              "odds": 4.5,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Fenerbahce SK",
+              "odds": 1.08,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||150.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 150.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||150.5|over",
+              "side": "over",
+              "label": "Plus de 150,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||150.5|under",
+              "side": "under",
+              "label": "Moins de 150,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775181504",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214522",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "home": "Derthona Basket",
+      "away": "Landerneau Bretagne Basket",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.52,
       "o2": 2.0,
       "markets": [
         {
@@ -124,43 +634,906 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Portland Trail Blazers",
-              "odds": 1.64,
+              "label": "Victoire Derthona Basket",
+              "odds": 1.52,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Minnesota Timberwolves",
+              "label": "Victoire Landerneau Bretagne Basket",
               "odds": 2.0,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||141.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 141.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||141.5|over",
+              "side": "over",
+              "label": "Plus de 141,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||141.5|under",
+              "side": "under",
+              "label": "Moins de 141,5 points",
+              "odds": 1.76,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "88fb69b40d4a7179985fb13ef4952d2e",
-      "gender": "unspecified",
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214522",
+      "gender": "women",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-5facc89070f97fbf6de9a946d1560265",
+      "id": "basket-oddspapi-id1101503775214902",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-03T00:40:00Z",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T18:00:00Z",
+      "home": "Saarlouis Royals",
+      "away": "ZKK Student",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.14,
+      "o2": 3.7,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Saarlouis Royals",
+              "odds": 1.14,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire ZKK Student",
+              "odds": 3.7,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||152.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 152.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||152.5|over",
+              "side": "over",
+              "label": "Plus de 152,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||152.5|under",
+              "side": "under",
+              "label": "Moins de 152,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214902",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100116775003904",
+      "sport": "basket",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T18:30:00Z",
+      "home": "Basket Landes",
+      "away": "Athinaikos",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.48,
+      "o2": 2.1,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Basket Landes",
+              "odds": 1.48,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Athinaikos",
+              "odds": 2.1,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||146.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 146.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||146.5|over",
+              "side": "over",
+              "label": "Plus de 146,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||146.5|under",
+              "side": "under",
+              "label": "Moins de 146,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775003904",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100166676505154",
+      "sport": "basket",
+      "league": "Coupe de France",
+      "kickoff": "2026-12-02T18:30:00Z",
+      "home": "SIG Strasbourg",
+      "away": "Elan Bearnais Pau-Lacq-Orthez",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.09,
+      "o2": 4.4,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire SIG Strasbourg",
+              "odds": 1.09,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Elan Bearnais Pau-Lacq-Orthez",
+              "odds": 4.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||163.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 163.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||163.5|over",
+              "side": "over",
+              "label": "Plus de 163,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||163.5|under",
+              "side": "under",
+              "label": "Moins de 163,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1666",
+      "eventId": "id1100166676505154",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214446",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T18:30:00Z",
+      "home": "Umana Venezia",
+      "away": "TTT Riga",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.01,
+      "o2": 6.5,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Umana Venezia",
+              "odds": 1.01,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire TTT Riga",
+              "odds": 6.5,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||150.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 150.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||150.5|over",
+              "side": "over",
+              "label": "Plus de 150,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||150.5|under",
+              "side": "under",
+              "label": "Moins de 150,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214446",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775912864",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T18:30:00Z",
+      "home": "Alba Berlin",
+      "away": "Geas San Sesto Giovanni",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 3.15,
+      "o2": 1.21,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Alba Berlin",
+              "odds": 3.15,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Geas San Sesto Giovanni",
+              "odds": 1.21,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||139.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 139.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||139.5|over",
+              "side": "over",
+              "label": "Plus de 139,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||139.5|under",
+              "side": "under",
+              "label": "Moins de 139,5 points",
+              "odds": 1.76,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775912864",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100116775003944",
+      "sport": "basket",
+      "league": "International · Euroleague Women",
+      "kickoff": "2026-12-02T19:00:00Z",
+      "home": "Tango Bourges Basket",
+      "away": "AZS UMCS Lublin",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.01,
+      "o2": 6.25,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Tango Bourges Basket",
+              "odds": 1.01,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire AZS UMCS Lublin",
+              "odds": 6.25,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||148.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 148.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||148.5|over",
+              "side": "over",
+              "label": "Plus de 148,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||148.5|under",
+              "side": "under",
+              "label": "Moins de 148,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_1167",
+      "eventId": "id1100116775003944",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214208",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T19:00:00Z",
+      "home": "ESB Villeneuve d´Ascq",
+      "away": "Besiktas JK",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 2.25,
+      "o2": 1.42,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire ESB Villeneuve d´Ascq",
+              "odds": 2.25,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Besiktas JK",
+              "odds": 1.42,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||141.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 141.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||141.5|over",
+              "side": "over",
+              "label": "Plus de 141,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||141.5|under",
+              "side": "under",
+              "label": "Moins de 141,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214208",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214416",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T19:15:00Z",
+      "home": "Univ. de Ferrol",
+      "away": "Sleza Wroclaw",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.16,
+      "o2": 3.5,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Univ. de Ferrol",
+              "odds": 1.16,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Sleza Wroclaw",
+              "odds": 3.5,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||146.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 146.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||146.5|over",
+              "side": "over",
+              "label": "Plus de 146,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||146.5|under",
+              "side": "under",
+              "label": "Moins de 146,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214416",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1101503775214862",
+      "sport": "basket",
+      "league": "International · Eurocup, Women",
+      "kickoff": "2026-12-02T19:30:00Z",
+      "home": "CB Avenida Salamanca",
+      "away": "BC Namur Capitale",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.01,
+      "o2": 6.25,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire CB Avenida Salamanca",
+              "odds": 1.01,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire BC Namur Capitale",
+              "odds": 6.25,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||142.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 142.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||142.5|over",
+              "side": "over",
+              "label": "Plus de 142,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||142.5|under",
+              "side": "under",
+              "label": "Moins de 142,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_15037",
+      "eventId": "id1101503775214862",
+      "gender": "women",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719828",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T00:00:00Z",
+      "home": "Detroit Pistons",
+      "away": "Memphis Grizzlies",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.27,
+      "o2": 2.7,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Detroit Pistons",
+              "odds": 1.27,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Memphis Grizzlies",
+              "odds": 2.7,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||216.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 216.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||216.5|over",
+              "side": "over",
+              "label": "Plus de 216,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||216.5|under",
+              "side": "under",
+              "label": "Moins de 216,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719828",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719830",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T00:00:00Z",
+      "home": "Philadelphia 76ers",
+      "away": "Denver Nuggets",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 2.4,
+      "o2": 1.35,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Philadelphia 76ers",
+              "odds": 2.4,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Denver Nuggets",
+              "odds": 1.35,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||225.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 225.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||225.5|over",
+              "side": "over",
+              "label": "Plus de 225,5 points",
+              "odds": 1.76,
+              "participant": ""
+            },
+            {
+              "code": "totals||225.5|under",
+              "side": "under",
+              "label": "Moins de 225,5 points",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719830",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719832",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T00:30:00Z",
       "home": "Boston Celtics",
       "away": "Charlotte Hornets",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
       "o1": 1.11,
       "o2": 3.95,
@@ -173,7 +1546,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
@@ -190,71 +1563,53 @@
               "participant": ""
             }
           ]
-        }
-      ],
-      "sportKey": "basketball_nba",
-      "eventId": "5facc89070f97fbf6de9a946d1560265",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "basket-08eea00093454e2dd82966653810392e",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-03T01:10:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Brooklyn Nets",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
-      "market": "h2h",
-      "o1": 1.13,
-      "o2": 3.7,
-      "markets": [
+        },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
+          "id": "totals||204.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 204.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Oklahoma City Thunder",
-              "odds": 1.13,
+              "code": "totals||204.5|over",
+              "side": "over",
+              "label": "Plus de 204,5 points",
+              "odds": 1.72,
               "participant": ""
             },
             {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Brooklyn Nets",
-              "odds": 3.7,
+              "code": "totals||204.5|under",
+              "side": "under",
+              "label": "Moins de 204,5 points",
+              "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "08eea00093454e2dd82966653810392e",
-      "gender": "unspecified"
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719832",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "id": "basket-f329f72e7960849140f1eff6f520faec",
+      "id": "basket-oddspapi-id1100013273719834",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-03T01:10:00Z",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
       "home": "Dallas Mavericks",
       "away": "Orlando Magic",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
       "o1": 1.66,
       "o2": 1.76,
@@ -267,7 +1622,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
@@ -284,25 +1639,56 @@
               "participant": ""
             }
           ]
+        },
+        {
+          "id": "totals||220.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 220.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||220.5|over",
+              "side": "over",
+              "label": "Plus de 220,5 points",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||220.5|under",
+              "side": "under",
+              "label": "Moins de 220,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "f329f72e7960849140f1eff6f520faec",
-      "gender": "unspecified"
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719834",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "id": "basket-9a5909940102f54ed4492ad19236373b",
+      "id": "basket-oddspapi-id1100013273719836",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-05T00:10:00Z",
-      "home": "Atlanta Hawks",
-      "away": "Philadelphia 76ers",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
+      "home": "Milwaukee Bucks",
+      "away": "New York Knicks",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
+      "asOf": "2026-12-02T07:52:15Z",
       "market": "h2h",
-      "o1": 1.84,
-      "o2": 1.6,
+      "o1": 2.95,
+      "o2": 1.23,
       "markets": [
         {
           "id": "h2h||None",
@@ -312,236 +1698,594 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Milwaukee Bucks",
+              "odds": 2.95,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire New York Knicks",
+              "odds": 1.23,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||220.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 220.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||220.5|over",
+              "side": "over",
+              "label": "Plus de 220,5 points",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||220.5|under",
+              "side": "under",
+              "label": "Moins de 220,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719836",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719838",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
+      "home": "New Orleans Pelicans",
+      "away": "Los Angeles Lakers",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 3.2,
+      "o2": 1.18,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire New Orleans Pelicans",
+              "odds": 3.2,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Los Angeles Lakers",
+              "odds": 1.18,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||230.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 230.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||230.5|over",
+              "side": "over",
+              "label": "Plus de 230,5 points",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||230.5|under",
+              "side": "under",
+              "label": "Moins de 230,5 points",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719838",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719840",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
+      "home": "Oklahoma City Thunder",
+      "away": "Brooklyn Nets",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.14,
+      "o2": 3.65,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Oklahoma City Thunder",
+              "odds": 1.14,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Brooklyn Nets",
+              "odds": 3.65,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||221.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 221.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||221.5|over",
+              "side": "over",
+              "label": "Plus de 221,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||221.5|under",
+              "side": "under",
+              "label": "Moins de 221,5 points",
+              "odds": 1.76,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719840",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719846",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
+      "home": "Atlanta Hawks",
+      "away": "Indiana Pacers",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.33,
+      "o2": 2.45,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
               "label": "Victoire Atlanta Hawks",
+              "odds": 1.33,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Indiana Pacers",
+              "odds": 2.45,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||229.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 229.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||229.5|over",
+              "side": "over",
+              "label": "Plus de 229,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||229.5|under",
+              "side": "under",
+              "label": "Moins de 229,5 points",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719846",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719852",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T01:00:00Z",
+      "home": "San Antonio Spurs",
+      "away": "Toronto Raptors",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.11,
+      "o2": 3.9,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire San Antonio Spurs",
+              "odds": 1.11,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Toronto Raptors",
+              "odds": 3.9,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||216.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 216.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||216.5|over",
+              "side": "over",
+              "label": "Plus de 216,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||216.5|under",
+              "side": "under",
+              "label": "Moins de 216,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719852",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719842",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T02:00:00Z",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.17,
+      "o2": 3.3,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Phoenix Suns",
+              "odds": 1.17,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Sacramento Kings",
+              "odds": 3.3,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||224.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 224.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||224.5|over",
+              "side": "over",
+              "label": "Plus de 224,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||224.5|under",
+              "side": "under",
+              "label": "Moins de 224,5 points",
+              "odds": 1.76,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719842",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100013273719844",
+      "sport": "basket",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-03T03:30:00Z",
+      "home": "LA Clippers",
+      "away": "Minnesota Timberwolves",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 2.25,
+      "o2": 1.39,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire LA Clippers",
+              "odds": 2.25,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Minnesota Timberwolves",
+              "odds": 1.39,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||216.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 216.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "totals||216.5|over",
+              "side": "over",
+              "label": "Plus de 216,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||216.5|under",
+              "side": "under",
+              "label": "Moins de 216,5 points",
+              "odds": 1.76,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013273719844",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100152472016912",
+      "sport": "basket",
+      "league": "Australia · NBL",
+      "kickoff": "2026-12-03T09:00:00Z",
+      "home": "Brisbane Bullets",
+      "away": "Perth Wildcats",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-02T07:52:15Z",
+      "market": "h2h",
+      "o1": 1.66,
+      "o2": 1.84,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Brisbane Bullets",
+              "odds": 1.66,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Perth Wildcats",
               "odds": 1.84,
               "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Philadelphia 76ers",
-              "odds": 1.6,
-              "participant": ""
             }
           ]
-        }
-      ],
-      "sportKey": "basketball_nba",
-      "eventId": "9a5909940102f54ed4492ad19236373b",
-      "gender": "unspecified"
-    },
-    {
-      "id": "basket-efc7c7c4a8de1f77ebb8ecd5d7282038",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-05T02:40:00Z",
-      "home": "Dallas Mavericks",
-      "away": "San Antonio Spurs",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
-      "market": "h2h",
-      "o1": 2.9,
-      "o2": 1.22,
-      "markets": [
+        },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
+          "id": "totals||194.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 194.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
+          "asOf": "2026-12-02T07:52:15Z",
           "outcomes": [
             {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Dallas Mavericks",
-              "odds": 2.9,
+              "code": "totals||194.5|over",
+              "side": "over",
+              "label": "Plus de 194,5 points",
+              "odds": 1.72,
               "participant": ""
             },
             {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire San Antonio Spurs",
-              "odds": 1.22,
+              "code": "totals||194.5|under",
+              "side": "under",
+              "label": "Moins de 194,5 points",
+              "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "efc7c7c4a8de1f77ebb8ecd5d7282038",
-      "gender": "unspecified"
-    },
-    {
-      "id": "basket-660e53501179ad96e6e960f9b259529e",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T00:40:00Z",
-      "home": "Detroit Pistons",
-      "away": "Boston Celtics",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
-      "market": "h2h",
-      "o1": 1.86,
-      "o2": 1.6,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Detroit Pistons",
-              "odds": 1.86,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Boston Celtics",
-              "odds": 1.6,
-              "participant": ""
-            }
-          ]
-        }
+      "sportKey": "oddspapi_1524",
+      "eventId": "id1100152472016912",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "660e53501179ad96e6e960f9b259529e",
-      "gender": "unspecified"
-    },
-    {
-      "id": "basket-c831f17ecf92e2899770e70dd077daad",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T03:10:00Z",
-      "home": "Portland Trail Blazers",
-      "away": "Memphis Grizzlies",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-02T02:04:07Z",
-      "market": "h2h",
-      "o1": 1.36,
-      "o2": 2.3,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-02T02:04:07Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Portland Trail Blazers",
-              "odds": 1.36,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Memphis Grizzlies",
-              "odds": 2.3,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "basketball_nba",
-      "eventId": "c831f17ecf92e2899770e70dd077daad",
-      "gender": "unspecified"
+      "uncollectedMarkets": []
     }
   ],
-  "leaguesQueried": 1,
-  "leaguesAvailable": 4,
-  "partial": true,
-  "competitions": [
-    {
-      "key": "basketball_euroleague",
-      "title": "Basketball Euroleague",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba",
-      "title": "NBA",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_all_stars",
-      "title": "NBA All Star",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_championship_winner",
-      "title": "NBA Championship Winner",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_preseason",
-      "title": "NBA Preseason",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_summer_league",
-      "title": "NBA Summer League",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nbl",
-      "title": "NBL",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_ncaab",
-      "title": "NCAAB",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_ncaab_championship_winner",
-      "title": "NCAAB Championship Winner",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_wnba",
-      "title": "WNBA",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "basketball_wncaab",
-      "title": "WNCAAB",
-      "active": true,
-      "gender": "women"
-    }
-  ],
-  "winamaxUnavailableLeagues": 2,
-  "femaleMatches": 0
+  "source": "OddsPapi (Winamax FR)",
+  "partial": false,
+  "femaleMatches": 16
 }

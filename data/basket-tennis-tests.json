@@ -97,7 +97,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5,
@@ -123,7 +123,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -135,6 +136,82 @@
           "updatedAt": "2026-12-01T06:13:11.729862+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 8
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-02T07:52:20.646Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-02|basket",
+      "day": "2026-12-02",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-02T07:52:20.646Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5162,
+      "probability": 0.5748184715322625,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719840|2026-12-03T01:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273719840",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Oklahoma City Thunder",
+          "away": "Brooklyn Nets",
+          "kickoff": "2026-12-03T01:00:00Z",
+          "date": "2026-12-03",
+          "code": "1",
+          "label": "Victoire Oklahoma City Thunder",
+          "o": 1.14,
+          "p": 0.8338825631016522,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013273719846|2026-12-03T01:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273719846",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Atlanta Hawks",
+          "away": "Indiana Pacers",
+          "kickoff": "2026-12-03T01:00:00Z",
+          "date": "2026-12-03",
+          "code": "1",
+          "label": "Victoire Atlanta Hawks",
+          "o": 1.33,
+          "p": 0.6893278465905406,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-02T07:52:15Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 10,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-02T07:52:08.808738+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 30
         }
       ]
     }
