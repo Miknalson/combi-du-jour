@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "updatedAt": "2026-12-02T02:04:10.268128+00:00",
- "source": "Winamax France et archives des marchés",
+ "updatedAt": "2026-12-02T07:49:13Z",
+ "source": "The Odds API (moyenne des bookmakers européens)",
  "matches": [
   {
    "id": "tur-konyaspor-gaziantep",
@@ -140,38 +140,42 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "o1": 3.083,
-   "oX": 3.767,
-   "o2": 2.104,
+   "oX": 3.763,
+   "o2": 2.114,
    "best": {
     "1": {
      "odds": 3.33,
      "book": "1xBet"
     },
     "2": {
-     "odds": 2.18,
-     "book": "Unibet (NL)"
+     "odds": 2.19,
+     "book": "Betsson"
     },
     "X": {
      "odds": 3.95,
      "book": "Unibet (NL)"
     }
    },
-   "books": 16,
-   "referenceAt": "2026-12-01T07:46:29Z",
+   "books": 18,
+   "referenceAt": "2026-12-02T07:45:20Z",
    "ou": {
     "3.0": {
      "o": 1.765,
      "u": 2.08
     },
     "3.5": {
-     "o": 2.187,
-     "u": 1.649
+     "o": 2.163,
+     "u": 1.661
+    },
+    "2.5": {
+     "o": 1.477,
+     "u": 2.627
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
+    "asOf": "2026-12-02T07:49:07Z",
     "o1": 3.1,
     "oX": 3.79,
     "o2": 2.17,
@@ -183,16 +187,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
+    "asOf": "2026-12-02T07:49:05Z",
     "o1": 2.85,
-    "oX": 3.7,
+    "oX": 3.65,
     "o2": 2.0,
     "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "l2-montpellier-nantes",
@@ -215,71 +217,6 @@
    "o2": 2.4
   },
   {
-   "id": "liga-real-racing-club-de-santander-deportivo-la-coruna",
-   "league": "LIGA",
-   "kickoff": "2026-12-05T13:00Z",
-   "home": "Real Racing Club de Santander",
-   "away": "Deportivo La Coruña",
-   "o1": 2.291,
-   "oX": 3.605,
-   "o2": 2.861,
-   "best": {
-    "2": {
-     "odds": 3.0,
-     "book": "Unibet (SE)"
-    },
-    "1": {
-     "odds": 2.44,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 3.82,
-     "book": "1xBet"
-    }
-   },
-   "books": 16,
-   "referenceAt": "2026-12-01T07:40:19Z",
-   "ou": {
-    "2.5": {
-     "o": 1.561,
-     "u": 2.37
-    },
-    "3.5": {
-     "o": 2.27,
-     "u": 1.555
-    },
-    "3.0": {
-     "o": 1.875,
-     "u": 1.985
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 2.35,
-    "oX": 3.8,
-    "o2": 2.93,
-    "ou": {
-     "3.0": {
-      "o": 1.88,
-      "u": 2.01
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 2.15,
-    "oX": 3.55,
-    "o2": 2.65,
-    "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
-  },
-  {
    "id": "liga2-real-sociedad-b-leganes",
    "league": "LIGA2",
    "kickoff": "2026-12-05T13:00Z",
@@ -300,6 +237,69 @@
    "o2": 5.75
   },
   {
+   "id": "liga-real-racing-club-de-santander-deportivo-la-coruna",
+   "league": "LIGA",
+   "kickoff": "2026-12-05T13:00Z",
+   "home": "Real Racing Club de Santander",
+   "away": "Deportivo La Coruña",
+   "o1": 2.279,
+   "oX": 3.66,
+   "o2": 2.861,
+   "best": {
+    "2": {
+     "odds": 3.0,
+     "book": "Unibet (SE)"
+    },
+    "1": {
+     "odds": 2.4,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 3.88,
+     "book": "1xBet"
+    }
+   },
+   "books": 17,
+   "referenceAt": "2026-12-02T07:47:45Z",
+   "ou": {
+    "3.5": {
+     "o": 2.28,
+     "u": 1.617
+    },
+    "2.5": {
+     "o": 1.499,
+     "u": 2.481
+    },
+    "3.0": {
+     "o": 1.775,
+     "u": 2.045
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:48:53Z",
+    "o1": 2.34,
+    "oX": 3.85,
+    "o2": 2.91,
+    "ou": {
+     "3.25": {
+      "o": 2.1,
+      "u": 1.81
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:38Z",
+    "o1": 2.15,
+    "oX": 3.6,
+    "o2": 2.65,
+    "ou": {}
+   }
+  },
+  {
    "id": "pol-cracovia-krakow-widzew-lodz",
    "league": "POL",
    "kickoff": "2026-12-05T13:45Z",
@@ -315,9 +315,9 @@
    "kickoff": "2026-12-05T14:00Z",
    "home": "Monza",
    "away": "Como",
-   "o1": 7.084,
-   "oX": 4.667,
-   "o2": 1.416,
+   "o1": 7.229,
+   "oX": 4.738,
+   "o2": 1.404,
    "best": {
     "2": {
      "odds": 1.49,
@@ -325,23 +325,23 @@
     },
     "1": {
      "odds": 8.0,
-     "book": "BetOnline.ag"
+     "book": "Pinnacle"
     },
     "X": {
-     "odds": 4.9,
-     "book": "MyBookie.ag"
+     "odds": 5.1,
+     "book": "Winamax (DE)"
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-01T07:47:24Z",
+   "referenceAt": "2026-12-02T07:45:41Z",
    "ou": {
     "3.0": {
-     "o": 1.78,
-     "u": 2.09
+     "o": 1.785,
+     "u": 2.083
     },
     "3.5": {
-     "o": 2.204,
-     "u": 1.63
+     "o": 2.195,
+     "u": 1.634
     },
     "2.5": {
      "o": 1.47,
@@ -351,28 +351,26 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:22Z",
-    "o1": 7.91,
+    "asOf": "2026-12-02T07:49:10Z",
+    "o1": 8.0,
     "oX": 4.73,
     "o2": 1.43,
     "ou": {
      "3.0": {
-      "o": 1.79,
-      "u": 2.12
+      "o": 1.81,
+      "u": 2.09
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:28Z",
+    "asOf": "2026-12-02T07:48:50Z",
     "o1": 6.5,
-    "oX": 4.7,
-    "o2": 1.34,
+    "oX": 4.8,
+    "o2": 1.32,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-augsburg-1-fc-koln",
@@ -380,9 +378,9 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "Augsburg",
    "away": "1. FC Köln",
-   "o1": 2.043,
-   "oX": 3.866,
-   "o2": 3.171,
+   "o1": 2.034,
+   "oX": 3.882,
+   "o2": 3.191,
    "best": {
     "2": {
      "odds": 3.37,
@@ -398,11 +396,11 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
+   "referenceAt": "2026-12-02T07:46:14Z",
    "ou": {
     "3.5": {
-     "o": 2.04,
-     "u": 1.746
+     "o": 2.041,
+     "u": 1.745
     },
     "2.5": {
      "o": 1.41,
@@ -412,7 +410,7 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
+    "asOf": "2026-12-02T07:48:46Z",
     "o1": 2.06,
     "oX": 4.04,
     "o2": 3.36,
@@ -424,16 +422,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
-    "o1": 1.98,
+    "asOf": "2026-12-02T07:48:49Z",
+    "o1": 1.96,
     "oX": 3.75,
     "o2": 2.9,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-bayer-leverkusen-borussia-monchengladbach",
@@ -441,60 +437,58 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "Bayer Leverkusen",
    "away": "Borussia Monchengladbach",
-   "o1": 1.269,
-   "oX": 6.226,
-   "o2": 8.769,
+   "o1": 1.268,
+   "oX": 6.238,
+   "o2": 8.865,
    "best": {
     "1": {
      "odds": 1.32,
      "book": "1xBet"
     },
     "2": {
-     "odds": 11.0,
-     "book": "Unibet (SE)"
+     "odds": 10.5,
+     "book": "Unibet (NL)"
     },
     "X": {
-     "odds": 7.0,
-     "book": "Unibet (SE)"
+     "odds": 6.76,
+     "book": "Pinnacle"
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
+   "referenceAt": "2026-12-02T07:46:14Z",
    "ou": {
     "3.5": {
-     "o": 1.745,
-     "u": 2.041
+     "o": 1.749,
+     "u": 2.036
     },
     "2.5": {
-     "o": 1.273,
-     "u": 3.67
+     "o": 1.28,
+     "u": 3.607
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 1.29,
-    "oX": 6.58,
-    "o2": 8.72,
+    "asOf": "2026-12-02T07:48:46Z",
+    "o1": 1.27,
+    "oX": 6.76,
+    "o2": 9.2,
     "ou": {
      "3.75": {
-      "o": 1.98,
-      "u": 1.89
+      "o": 1.96,
+      "u": 1.91
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
+    "asOf": "2026-12-02T07:48:49Z",
     "o1": 1.22,
     "oX": 6.25,
     "o2": 7.5,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-rb-leipzig-fsv-mainz-05",
@@ -502,9 +496,9 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "RB Leipzig",
    "away": "FSV Mainz 05",
-   "o1": 1.521,
-   "oX": 4.776,
-   "o2": 5.051,
+   "o1": 1.517,
+   "oX": 4.794,
+   "o2": 5.083,
    "best": {
     "2": {
      "odds": 5.5,
@@ -520,11 +514,11 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
+   "referenceAt": "2026-12-02T07:46:14Z",
    "ou": {
     "3.5": {
-     "o": 1.788,
-     "u": 2.002
+     "o": 1.79,
+     "u": 1.996
     },
     "2.5": {
      "o": 1.307,
@@ -534,7 +528,7 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
+    "asOf": "2026-12-02T07:48:46Z",
     "o1": 1.56,
     "oX": 4.99,
     "o2": 5.15,
@@ -546,16 +540,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
+    "asOf": "2026-12-02T07:48:49Z",
     "o1": 1.45,
     "oX": 4.75,
-    "o2": 4.5,
+    "o2": 4.6,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-union-berlin-hamburger-sv",
@@ -563,56 +555,54 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "Union Berlin",
    "away": "Hamburger SV",
-   "o1": 2.409,
-   "oX": 3.404,
-   "o2": 2.822,
+   "o1": 2.384,
+   "oX": 3.4,
+   "o2": 2.856,
    "best": {
     "2": {
-     "odds": 2.95,
-     "book": "Pinnacle"
+     "odds": 3.04,
+     "book": "1xBet"
     },
     "1": {
-     "odds": 2.6,
-     "book": "1xBet"
+     "odds": 2.53,
+     "book": "Pinnacle"
     },
     "X": {
-     "odds": 3.58,
-     "book": "1xBet"
+     "odds": 3.6,
+     "book": "Unibet (SE)"
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
+   "referenceAt": "2026-12-02T07:46:14Z",
    "ou": {
     "2.5": {
-     "o": 1.75,
-     "u": 2.043
+     "o": 1.76,
+     "u": 2.025
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 2.49,
-    "oX": 3.46,
-    "o2": 2.95,
+    "asOf": "2026-12-02T07:48:46Z",
+    "o1": 2.53,
+    "oX": 3.45,
+    "o2": 2.89,
     "ou": {
      "2.75": {
-      "o": 2.04,
-      "u": 1.85
+      "o": 2.07,
+      "u": 1.83
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
+    "asOf": "2026-12-02T07:48:49Z",
     "o1": 2.25,
     "oX": 3.35,
     "o2": 2.65,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-sc-freiburg-tsg-hoffenheim",
@@ -620,33 +610,33 @@
    "kickoff": "2026-12-05T14:30Z",
    "home": "SC Freiburg",
    "away": "TSG Hoffenheim",
-   "o1": 1.843,
-   "oX": 3.927,
-   "o2": 3.731,
+   "o1": 1.839,
+   "oX": 3.999,
+   "o2": 3.723,
    "best": {
     "1": {
-     "odds": 1.95,
-     "book": "1xBet"
+     "odds": 1.9,
+     "book": "Pinnacle"
     },
     "2": {
-     "odds": 3.95,
-     "book": "Nordic Bet"
+     "odds": 4.02,
+     "book": "1xBet"
     },
     "X": {
-     "odds": 4.27,
-     "book": "Pinnacle"
+     "odds": 4.25,
+     "book": "1xBet"
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
+   "referenceAt": "2026-12-02T07:46:14Z",
    "ou": {
     "3.5": {
-     "o": 2.21,
-     "u": 1.632
+     "o": 2.194,
+     "u": 1.65
     },
     "2.5": {
-     "o": 1.49,
-     "u": 2.547
+     "o": 1.487,
+     "u": 2.567
     },
     "3.0": {
      "o": 1.8,
@@ -656,28 +646,26 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 1.85,
-    "oX": 4.27,
-    "o2": 3.9,
+    "asOf": "2026-12-02T07:48:46Z",
+    "o1": 1.9,
+    "oX": 4.23,
+    "o2": 3.71,
     "ou": {
      "3.25": {
-      "o": 2.1,
-      "u": 1.81
+      "o": 2.08,
+      "u": 1.82
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
-    "o1": 1.74,
-    "oX": 3.85,
-    "o2": 3.55,
+    "asOf": "2026-12-02T07:48:49Z",
+    "o1": 1.8,
+    "oX": 3.8,
+    "o2": 3.4,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "cha-cardiff-lincoln",
@@ -740,250 +728,6 @@
    "o2": 4.6
   },
   {
-   "id": "pl-aston-villa-crystal-palace",
-   "league": "PL",
-   "kickoff": "2026-12-05T15:00Z",
-   "home": "Aston Villa",
-   "away": "Crystal Palace",
-   "o1": 1.613,
-   "oX": 4.174,
-   "o2": 4.877,
-   "best": {
-    "1": {
-     "odds": 1.68,
-     "book": "1xBet"
-    },
-    "2": {
-     "odds": 5.2,
-     "book": "Unibet (SE)"
-    },
-    "X": {
-     "odds": 4.42,
-     "book": "1xBet"
-    }
-   },
-   "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
-   "ou": {
-    "3.0": {
-     "o": 1.93,
-     "u": 1.895
-    },
-    "3.5": {
-     "o": 2.367,
-     "u": 1.59
-    },
-    "2.5": {
-     "o": 1.546,
-     "u": 2.384
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
-    "o1": 1.63,
-    "oX": 4.27,
-    "o2": 4.88,
-    "ou": {
-     "3.0": {
-      "o": 1.93,
-      "u": 1.9
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.54,
-    "oX": 4.1,
-    "o2": 4.4,
-    "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
-  },
-  {
-   "id": "pl-bournemouth-hull-city",
-   "league": "PL",
-   "kickoff": "2026-12-05T15:00Z",
-   "home": "Bournemouth",
-   "away": "Hull City",
-   "o1": 1.373,
-   "oX": 4.923,
-   "o2": 7.462,
-   "best": {
-    "1": {
-     "odds": 1.44,
-     "book": "1xBet"
-    },
-    "2": {
-     "odds": 8.0,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 5.2,
-     "book": "Tipico"
-    }
-   },
-   "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
-   "ou": {
-    "3.0": {
-     "o": 1.945,
-     "u": 1.875
-    },
-    "2.5": {
-     "o": 1.589,
-     "u": 2.32
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
-    "o1": 1.37,
-    "oX": 5.14,
-    "o2": 7.6,
-    "ou": {
-     "3.0": {
-      "o": 1.94,
-      "u": 1.89
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.34,
-    "oX": 4.8,
-    "o2": 6.25,
-    "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
-  },
-  {
-   "id": "pl-manchester-united-coventry-city",
-   "league": "PL",
-   "kickoff": "2026-12-05T15:00Z",
-   "home": "Manchester United",
-   "away": "Coventry City",
-   "o1": 1.458,
-   "oX": 4.817,
-   "o2": 5.852,
-   "best": {
-    "2": {
-     "odds": 6.57,
-     "book": "1xBet"
-    },
-    "1": {
-     "odds": 1.5,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 5.1,
-     "book": "Unibet (NL)"
-    }
-   },
-   "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
-   "ou": {
-    "3.5": {
-     "o": 2.152,
-     "u": 1.664
-    },
-    "2.5": {
-     "o": 1.443,
-     "u": 2.727
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
-    "o1": 1.46,
-    "oX": 4.91,
-    "o2": 5.99,
-    "ou": {
-     "3.25": {
-      "o": 1.95,
-      "u": 1.88
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.4,
-    "oX": 4.8,
-    "o2": 5.2,
-    "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
-  },
-  {
-   "id": "pl-leeds-united-ipswich-town",
-   "league": "PL",
-   "kickoff": "2026-12-05T15:00Z",
-   "home": "Leeds United",
-   "away": "Ipswich Town",
-   "o1": 1.496,
-   "oX": 4.302,
-   "o2": 6.029,
-   "best": {
-    "2": {
-     "odds": 6.68,
-     "book": "1xBet"
-    },
-    "1": {
-     "odds": 1.55,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 4.52,
-     "book": "1xBet"
-    }
-   },
-   "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
-   "ou": {
-    "2.5": {
-     "o": 1.68,
-     "u": 2.148
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
-    "o1": 1.51,
-    "oX": 4.41,
-    "o2": 6.05,
-    "ou": {
-     "2.75": {
-      "o": 1.89,
-      "u": 1.94
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.45,
-    "oX": 4.1,
-    "o2": 5.3,
-    "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
-  },
-  {
    "id": "rou-csikszereda-m-ciuc-fc-arges",
    "league": "ROU",
    "kickoff": "2026-12-05T15:00Z",
@@ -1004,17 +748,263 @@
    "o2": 8.0
   },
   {
+   "id": "pl-aston-villa-crystal-palace",
+   "league": "PL",
+   "kickoff": "2026-12-05T15:00Z",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "o1": 1.609,
+   "oX": 4.216,
+   "o2": 4.86,
+   "best": {
+    "1": {
+     "odds": 1.68,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 5.15,
+     "book": "Nordic Bet"
+    },
+    "X": {
+     "odds": 4.42,
+     "book": "1xBet"
+    }
+   },
+   "books": 18,
+   "referenceAt": "2026-12-02T07:45:20Z",
+   "ou": {
+    "3.0": {
+     "o": 1.93,
+     "u": 1.895
+    },
+    "3.5": {
+     "o": 2.326,
+     "u": 1.569
+    },
+    "2.5": {
+     "o": 1.557,
+     "u": 2.427
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:07Z",
+    "o1": 1.63,
+    "oX": 4.27,
+    "o2": 4.88,
+    "ou": {
+     "3.0": {
+      "o": 1.93,
+      "u": 1.9
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:49:05Z",
+    "o1": 1.54,
+    "oX": 4.2,
+    "o2": 4.3,
+    "ou": {}
+   }
+  },
+  {
+   "id": "pl-bournemouth-hull-city",
+   "league": "PL",
+   "kickoff": "2026-12-05T15:00Z",
+   "home": "Bournemouth",
+   "away": "Hull City",
+   "o1": 1.373,
+   "oX": 4.942,
+   "o2": 7.466,
+   "best": {
+    "1": {
+     "odds": 1.44,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 8.0,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 5.2,
+     "book": "Tipico"
+    }
+   },
+   "books": 18,
+   "referenceAt": "2026-12-02T07:45:20Z",
+   "ou": {
+    "3.0": {
+     "o": 1.945,
+     "u": 1.875
+    },
+    "2.5": {
+     "o": 1.586,
+     "u": 2.325
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:07Z",
+    "o1": 1.37,
+    "oX": 5.14,
+    "o2": 7.6,
+    "ou": {
+     "3.0": {
+      "o": 1.94,
+      "u": 1.89
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:49:05Z",
+    "o1": 1.34,
+    "oX": 4.8,
+    "o2": 6.25,
+    "ou": {}
+   }
+  },
+  {
+   "id": "pl-manchester-united-coventry-city",
+   "league": "PL",
+   "kickoff": "2026-12-05T15:00Z",
+   "home": "Manchester United",
+   "away": "Coventry City",
+   "o1": 1.449,
+   "oX": 4.845,
+   "o2": 5.968,
+   "best": {
+    "2": {
+     "odds": 6.57,
+     "book": "1xBet"
+    },
+    "1": {
+     "odds": 1.5,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 5.2,
+     "book": "Unibet (NL)"
+    }
+   },
+   "books": 18,
+   "referenceAt": "2026-12-02T07:45:20Z",
+   "ou": {
+    "3.5": {
+     "o": 2.14,
+     "u": 1.671
+    },
+    "2.5": {
+     "o": 1.443,
+     "u": 2.727
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:07Z",
+    "o1": 1.46,
+    "oX": 4.91,
+    "o2": 5.99,
+    "ou": {
+     "3.25": {
+      "o": 1.95,
+      "u": 1.88
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:49:05Z",
+    "o1": 1.4,
+    "oX": 4.7,
+    "o2": 5.2,
+    "ou": {}
+   }
+  },
+  {
+   "id": "pl-leeds-united-ipswich-town",
+   "league": "PL",
+   "kickoff": "2026-12-05T15:00Z",
+   "home": "Leeds United",
+   "away": "Ipswich Town",
+   "o1": 1.488,
+   "oX": 4.349,
+   "o2": 6.103,
+   "best": {
+    "2": {
+     "odds": 6.68,
+     "book": "1xBet"
+    },
+    "1": {
+     "odds": 1.55,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 4.6,
+     "book": "Tipico"
+    }
+   },
+   "books": 18,
+   "referenceAt": "2026-12-02T07:45:20Z",
+   "ou": {
+    "2.5": {
+     "o": 1.663,
+     "u": 2.179
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:07Z",
+    "o1": 1.51,
+    "oX": 4.43,
+    "o2": 6.13,
+    "ou": {
+     "2.75": {
+      "o": 1.89,
+      "u": 1.94
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:49:05Z",
+    "o1": 1.44,
+    "oX": 4.3,
+    "o2": 5.3,
+    "ou": {}
+   }
+  },
+  {
+   "id": "liga2-sabadell-eibar",
+   "league": "LIGA2",
+   "kickoff": "2026-12-05T15:15Z",
+   "home": "Sabadell",
+   "away": "Eibar",
+   "o1": 2.4,
+   "oX": 3.2,
+   "o2": 3.0
+  },
+  {
    "id": "liga-rayo-vallecano-levante",
    "league": "LIGA",
    "kickoff": "2026-12-05T15:15Z",
    "home": "Rayo Vallecano",
    "away": "Levante",
-   "o1": 1.784,
-   "oX": 3.805,
-   "o2": 4.161,
+   "o1": 1.757,
+   "oX": 3.841,
+   "o2": 4.303,
    "best": {
     "2": {
-     "odds": 4.37,
+     "odds": 4.56,
      "book": "Pinnacle"
     },
     "1": {
@@ -1026,49 +1016,37 @@
      "book": "1xBet"
     }
    },
-   "books": 16,
-   "referenceAt": "2026-12-01T07:40:19Z",
+   "books": 17,
+   "referenceAt": "2026-12-02T07:47:45Z",
    "ou": {
     "2.5": {
-     "o": 1.685,
-     "u": 2.135
+     "o": 1.686,
+     "u": 2.134
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.82,
-    "oX": 3.93,
-    "o2": 4.37,
+    "asOf": "2026-12-02T07:48:53Z",
+    "o1": 1.78,
+    "oX": 3.99,
+    "o2": 4.56,
     "ou": {
      "2.75": {
-      "o": 1.97,
-      "u": 1.92
+      "o": 1.96,
+      "u": 1.93
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 1.72,
+    "asOf": "2026-12-02T07:48:38Z",
+    "o1": 1.68,
     "oX": 3.7,
-    "o2": 3.75,
+    "o2": 3.95,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
-  },
-  {
-   "id": "liga2-sabadell-eibar",
-   "league": "LIGA2",
-   "kickoff": "2026-12-05T15:15Z",
-   "home": "Sabadell",
-   "away": "Eibar",
-   "o1": 2.4,
-   "oX": 3.2,
-   "o2": 3.0
+   }
   },
   {
    "id": "ere-willem-ii-feyenoord",
@@ -1116,9 +1094,9 @@
    "kickoff": "2026-12-05T16:15Z",
    "home": "Lille",
    "away": "Auxerre",
-   "o1": 1.518,
-   "oX": 4.178,
-   "o2": 6.027,
+   "o1": 1.512,
+   "oX": 4.184,
+   "o2": 6.104,
    "best": {
     "2": {
      "odds": 6.5,
@@ -1134,38 +1112,36 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-01T07:46:11Z",
+   "referenceAt": "2026-12-02T07:47:18Z",
    "ou": {
     "2.5": {
-     "o": 1.801,
-     "u": 1.971
+     "o": 1.815,
+     "u": 1.961
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:14Z",
-    "o1": 1.54,
-    "oX": 4.39,
-    "o2": 6.29,
+    "asOf": "2026-12-02T07:49:13Z",
+    "o1": 1.55,
+    "oX": 4.32,
+    "o2": 6.28,
     "ou": {
-     "2.75": {
-      "o": 2.1,
-      "u": 1.81
+     "2.5": {
+      "o": 1.91,
+      "u": 1.98
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:36Z",
+    "asOf": "2026-12-02T07:48:34Z",
     "o1": 1.45,
     "oX": 4.25,
-    "o2": 5.25,
+    "o2": 5.5,
     "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "pol-motor-lublin-lech-poznan",
@@ -1176,71 +1152,6 @@
    "o1": 2.65,
    "oX": 3.8,
    "o2": 2.35
-  },
-  {
-   "id": "sa-frosinone-inter-milan",
-   "league": "SA",
-   "kickoff": "2026-12-05T17:00Z",
-   "home": "Frosinone",
-   "away": "Inter Milan",
-   "o1": 5.222,
-   "oX": 5.091,
-   "o2": 1.484,
-   "best": {
-    "1": {
-     "odds": 6.0,
-     "book": "Unibet (SE)"
-    },
-    "2": {
-     "odds": 1.55,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 5.51,
-     "book": "Pinnacle"
-    }
-   },
-   "books": 20,
-   "referenceAt": "2026-12-01T07:47:24Z",
-   "ou": {
-    "4.0": {
-     "o": 2.007,
-     "u": 1.843
-    },
-    "3.5": {
-     "o": 1.641,
-     "u": 2.18
-    },
-    "2.5": {
-     "o": 1.237,
-     "u": 4.017
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:22Z",
-    "o1": 5.26,
-    "oX": 5.51,
-    "o2": 1.51,
-    "ou": {
-     "4.0": {
-      "o": 2.03,
-      "u": 1.86
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:28Z",
-    "o1": 4.5,
-    "oX": 4.9,
-    "o2": 1.44,
-    "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
   },
   {
    "id": "sui-thun-luzern",
@@ -1263,126 +1174,67 @@
    "o2": 1.63
   },
   {
-   "id": "bl-eintracht-frankfurt-werder-bremen",
-   "league": "BL",
-   "kickoff": "2026-12-05T17:30Z",
-   "home": "Eintracht Frankfurt",
-   "away": "Werder Bremen",
-   "o1": 2.07,
-   "oX": 3.879,
-   "o2": 3.078,
+   "id": "sa-frosinone-inter-milan",
+   "league": "SA",
+   "kickoff": "2026-12-05T17:00Z",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "o1": 5.214,
+   "oX": 5.092,
+   "o2": 1.483,
    "best": {
     "1": {
-     "odds": 2.16,
-     "book": "1xBet"
-    },
-    "2": {
-     "odds": 3.25,
+     "odds": 5.75,
      "book": "Unibet (SE)"
     },
-    "X": {
-     "odds": 4.15,
-     "book": "1xBet"
-    }
-   },
-   "books": 19,
-   "referenceAt": "2026-12-01T07:46:18Z",
-   "ou": {
-    "3.5": {
-     "o": 2.035,
-     "u": 1.753
-    },
-    "2.5": {
-     "o": 1.397,
-     "u": 2.92
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 2.14,
-    "oX": 4.03,
-    "o2": 3.17,
-    "ou": {
-     "3.25": {
-      "o": 1.85,
-      "u": 2.05
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:21Z",
-    "o1": 2.0,
-    "oX": 3.75,
-    "o2": 2.8,
-    "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
-  },
-  {
-   "id": "liga-villarreal-real-sociedad",
-   "league": "LIGA",
-   "kickoff": "2026-12-05T17:30Z",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "o1": 1.718,
-   "oX": 4.248,
-   "o2": 4.044,
-   "best": {
     "2": {
-     "odds": 4.36,
+     "odds": 1.55,
      "book": "1xBet"
-    },
-    "1": {
-     "odds": 1.8,
-     "book": "Pinnacle"
     },
     "X": {
-     "odds": 4.51,
-     "book": "1xBet"
+     "odds": 5.5,
+     "book": "Pinnacle"
     }
    },
-   "books": 16,
-   "referenceAt": "2026-12-01T07:40:19Z",
+   "books": 20,
+   "referenceAt": "2026-12-02T07:45:41Z",
    "ou": {
-    "3.5": {
+    "4.0": {
      "o": 1.998,
-     "u": 1.77
+     "u": 1.85
+    },
+    "3.5": {
+     "o": 1.641,
+     "u": 2.18
     },
     "2.5": {
-     "o": 1.397,
-     "u": 2.92
+     "o": 1.237,
+     "u": 4.017
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.8,
-    "oX": 4.42,
-    "o2": 3.99,
+    "asOf": "2026-12-02T07:49:10Z",
+    "o1": 5.25,
+    "oX": 5.5,
+    "o2": 1.51,
     "ou": {
-     "3.25": {
-      "o": 1.88,
-      "u": 2.01
+     "4.0": {
+      "o": 2.02,
+      "u": 1.87
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 1.68,
-    "oX": 4.0,
-    "o2": 3.6,
+    "asOf": "2026-12-02T07:48:50Z",
+    "o1": 4.7,
+    "oX": 5.4,
+    "o2": 1.4,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "liga2-andorra-oviedo",
@@ -1400,9 +1252,9 @@
    "kickoff": "2026-12-05T17:30Z",
    "home": "Nottingham Forest",
    "away": "Brighton and Hove Albion",
-   "o1": 2.778,
-   "oX": 3.436,
-   "o2": 2.422,
+   "o1": 2.779,
+   "oX": 3.439,
+   "o2": 2.419,
    "best": {
     "2": {
      "odds": 2.55,
@@ -1418,17 +1270,17 @@
     }
    },
    "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
+   "referenceAt": "2026-12-02T07:45:20Z",
    "ou": {
     "2.5": {
-     "o": 1.778,
-     "u": 2.009
+     "o": 1.772,
+     "u": 2.016
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
+    "asOf": "2026-12-02T07:49:07Z",
     "o1": 2.82,
     "oX": 3.43,
     "o2": 2.49,
@@ -1440,16 +1292,132 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
+    "asOf": "2026-12-02T07:49:05Z",
     "o1": 2.55,
     "oX": 3.35,
     "o2": 2.3,
     "ou": {}
+   }
+  },
+  {
+   "id": "liga-villarreal-real-sociedad",
+   "league": "LIGA",
+   "kickoff": "2026-12-05T17:30Z",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "o1": 1.718,
+   "oX": 4.276,
+   "o2": 4.021,
+   "best": {
+    "2": {
+     "odds": 4.36,
+     "book": "1xBet"
+    },
+    "1": {
+     "odds": 1.8,
+     "book": "BetOnline.ag"
+    },
+    "X": {
+     "odds": 4.51,
+     "book": "1xBet"
+    }
    },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   "books": 17,
+   "referenceAt": "2026-12-02T07:47:45Z",
+   "ou": {
+    "3.5": {
+     "o": 1.972,
+     "u": 1.794
+    },
+    "2.5": {
+     "o": 1.383,
+     "u": 2.98
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:48:53Z",
+    "o1": 1.79,
+    "oX": 4.49,
+    "o2": 3.99,
+    "ou": {
+     "3.25": {
+      "o": 1.83,
+      "u": 2.08
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:38Z",
+    "o1": 1.68,
+    "oX": 4.1,
+    "o2": 3.6,
+    "ou": {}
+   }
+  },
+  {
+   "id": "bl-eintracht-frankfurt-werder-bremen",
+   "league": "BL",
+   "kickoff": "2026-12-05T17:30Z",
+   "home": "Eintracht Frankfurt",
+   "away": "Werder Bremen",
+   "o1": 2.063,
+   "oX": 3.884,
+   "o2": 3.099,
+   "best": {
+    "1": {
+     "odds": 2.16,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 3.25,
+     "book": "Unibet (SE)"
+    },
+    "X": {
+     "odds": 4.15,
+     "book": "1xBet"
+    }
+   },
+   "books": 19,
+   "referenceAt": "2026-12-02T07:46:14Z",
+   "ou": {
+    "3.5": {
+     "o": 2.041,
+     "u": 1.747
+    },
+    "2.5": {
+     "o": 1.397,
+     "u": 2.92
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:48:46Z",
+    "o1": 2.14,
+    "oX": 4.01,
+    "o2": 3.19,
+    "ou": {
+     "3.25": {
+      "o": 1.88,
+      "u": 2.01
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:49Z",
+    "o1": 2.0,
+    "oX": 3.75,
+    "o2": 2.85,
+    "ou": {}
+   }
   },
   {
    "id": "ere-sparta-rotterdam-nec-nijmegen",
@@ -1522,254 +1490,6 @@
    "o2": 1.88
   },
   {
-   "id": "l1-as-monaco-angers",
-   "league": "L1",
-   "kickoff": "2026-12-05T19:45Z",
-   "home": "AS Monaco",
-   "away": "Angers",
-   "o1": 1.266,
-   "oX": 5.846,
-   "o2": 10.086,
-   "best": {
-    "2": {
-     "odds": 11.7,
-     "book": "1xBet"
-    },
-    "1": {
-     "odds": 1.34,
-     "book": "LeoVegas (SE)"
-    },
-    "X": {
-     "odds": 6.5,
-     "book": "Tipico"
-    }
-   },
-   "books": 19,
-   "referenceAt": "2026-12-01T07:46:11Z",
-   "ou": {
-    "3.0": {
-     "o": 1.773,
-     "u": 2.067
-    },
-    "2.5": {
-     "o": 1.477,
-     "u": 2.607
-    },
-    "3.5": {
-     "o": 2.231,
-     "u": 1.622
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:14Z",
-    "o1": 1.27,
-    "oX": 6.41,
-    "o2": 10.65,
-    "ou": {
-     "3.0": {
-      "o": 1.78,
-      "u": 2.13
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:36Z",
-    "o1": 1.22,
-    "oX": 6.0,
-    "o2": 8.5,
-    "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
-  },
-  {
-   "id": "l1-rc-lens-le-havre",
-   "league": "L1",
-   "kickoff": "2026-12-05T19:45Z",
-   "home": "RC Lens",
-   "away": "Le Havre",
-   "o1": 1.364,
-   "oX": 5.064,
-   "o2": 7.548,
-   "best": {
-    "2": {
-     "odds": 8.5,
-     "book": "1xBet"
-    },
-    "1": {
-     "odds": 1.43,
-     "book": "Unibet (SE)"
-    },
-    "X": {
-     "odds": 5.5,
-     "book": "Pinnacle"
-    }
-   },
-   "books": 19,
-   "referenceAt": "2026-12-01T07:46:11Z",
-   "ou": {
-    "3.0": {
-     "o": 1.833,
-     "u": 2.003
-    },
-    "2.5": {
-     "o": 1.48,
-     "u": 2.603
-    },
-    "3.5": {
-     "o": 2.291,
-     "u": 1.589
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:14Z",
-    "o1": 1.36,
-    "oX": 5.5,
-    "o2": 8.27,
-    "ou": {
-     "3.0": {
-      "o": 1.83,
-      "u": 2.07
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:36Z",
-    "o1": 1.3,
-    "oX": 5.1,
-    "o2": 6.75,
-    "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
-  },
-  {
-   "id": "l1-paris-fc-le-mans-fc",
-   "league": "L1",
-   "kickoff": "2026-12-05T19:45Z",
-   "home": "Paris FC",
-   "away": "Le Mans FC",
-   "o1": 1.432,
-   "oX": 4.619,
-   "o2": 6.788,
-   "best": {
-    "2": {
-     "odds": 7.5,
-     "book": "LeoVegas (SE)"
-    },
-    "1": {
-     "odds": 1.48,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 4.85,
-     "book": "BetOnline.ag"
-    }
-   },
-   "books": 19,
-   "referenceAt": "2026-12-01T07:46:11Z",
-   "ou": {
-    "3.0": {
-     "o": 1.977,
-     "u": 1.85
-    },
-    "2.5": {
-     "o": 1.586,
-     "u": 2.31
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:14Z",
-    "o1": 1.47,
-    "oX": 4.8,
-    "o2": 6.76,
-    "ou": {
-     "3.0": {
-      "o": 2.05,
-      "u": 1.85
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:36Z",
-    "o1": 1.35,
-    "oX": 4.75,
-    "o2": 6.25,
-    "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
-  },
-  {
-   "id": "l1-strasbourg-lorient",
-   "league": "L1",
-   "kickoff": "2026-12-05T19:45Z",
-   "home": "Strasbourg",
-   "away": "Lorient",
-   "o1": 2.049,
-   "oX": 3.395,
-   "o2": 3.564,
-   "best": {
-    "2": {
-     "odds": 3.78,
-     "book": "Pinnacle"
-    },
-    "1": {
-     "odds": 2.19,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 3.6,
-     "book": "LeoVegas (SE)"
-    }
-   },
-   "books": 19,
-   "referenceAt": "2026-12-01T07:46:11Z",
-   "ou": {
-    "2.5": {
-     "o": 1.973,
-     "u": 1.81
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:14Z",
-    "o1": 2.08,
-    "oX": 3.5,
-    "o2": 3.78,
-    "ou": {
-     "2.5": {
-      "o": 2.05,
-      "u": 1.85
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:36Z",
-    "o1": 1.94,
-    "oX": 3.3,
-    "o2": 3.35,
-    "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
-  },
-  {
    "id": "l2-saint-etienne-nancy",
    "league": "L2",
    "kickoff": "2026-12-05T19:45Z",
@@ -1785,60 +1505,294 @@
    "kickoff": "2026-12-05T19:45Z",
    "home": "Napoli",
    "away": "Lecce",
-   "o1": 1.326,
-   "oX": 5.243,
-   "o2": 8.519,
+   "o1": 1.32,
+   "oX": 5.33,
+   "o2": 8.6,
    "best": {
     "2": {
-     "odds": 9.4,
-     "book": "1xBet"
+     "odds": 9.5,
+     "book": "Tipico"
     },
     "1": {
      "odds": 1.36,
      "book": "1xBet"
     },
     "X": {
-     "odds": 5.71,
-     "book": "Pinnacle"
+     "odds": 5.8,
+     "book": "Tipico"
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-01T07:47:24Z",
+   "referenceAt": "2026-12-02T07:45:41Z",
    "ou": {
     "3.0": {
-     "o": 1.965,
-     "u": 1.88
+     "o": 1.935,
+     "u": 1.91
     },
     "2.5": {
-     "o": 1.577,
-     "u": 2.315
+     "o": 1.566,
+     "u": 2.339
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:22Z",
-    "o1": 1.34,
-    "oX": 5.71,
-    "o2": 9.01,
+    "asOf": "2026-12-02T07:49:10Z",
+    "o1": 1.33,
+    "oX": 5.78,
+    "o2": 9.06,
     "ou": {
      "3.0": {
-      "o": 1.98,
-      "u": 1.9
+      "o": 1.93,
+      "u": 1.95
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:47:28Z",
+    "asOf": "2026-12-02T07:48:50Z",
     "o1": 1.25,
     "oX": 5.5,
     "o2": 7.5,
     "ou": {}
+   }
+  },
+  {
+   "id": "l1-as-monaco-angers",
+   "league": "L1",
+   "kickoff": "2026-12-05T19:45Z",
+   "home": "AS Monaco",
+   "away": "Angers",
+   "o1": 1.26,
+   "oX": 5.914,
+   "o2": 10.237,
+   "best": {
+    "2": {
+     "odds": 11.7,
+     "book": "1xBet"
+    },
+    "1": {
+     "odds": 1.32,
+     "book": "LeoVegas (SE)"
+    },
+    "X": {
+     "odds": 6.5,
+     "book": "Tipico"
+    }
    },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   "books": 19,
+   "referenceAt": "2026-12-02T07:47:18Z",
+   "ou": {
+    "3.0": {
+     "o": 1.793,
+     "u": 2.08
+    },
+    "2.5": {
+     "o": 1.477,
+     "u": 2.607
+    },
+    "3.5": {
+     "o": 2.21,
+     "u": 1.637
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:13Z",
+    "o1": 1.27,
+    "oX": 6.36,
+    "o2": 10.57,
+    "ou": {
+     "3.0": {
+      "o": 1.78,
+      "u": 2.12
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:34Z",
+    "o1": 1.2,
+    "oX": 6.0,
+    "o2": 9.0,
+    "ou": {}
+   }
+  },
+  {
+   "id": "l1-rc-lens-le-havre",
+   "league": "L1",
+   "kickoff": "2026-12-05T19:45Z",
+   "home": "RC Lens",
+   "away": "Le Havre",
+   "o1": 1.325,
+   "oX": 5.422,
+   "o2": 8.244,
+   "best": {
+    "2": {
+     "odds": 9.05,
+     "book": "1xBet"
+    },
+    "1": {
+     "odds": 1.38,
+     "book": "Unibet (SE)"
+    },
+    "X": {
+     "odds": 5.8,
+     "book": "Tipico"
+    }
+   },
+   "books": 19,
+   "referenceAt": "2026-12-02T07:47:18Z",
+   "ou": {
+    "2.5": {
+     "o": 1.437,
+     "u": 2.743
+    },
+    "3.5": {
+     "o": 2.164,
+     "u": 1.664
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:13Z",
+    "o1": 1.34,
+    "oX": 5.76,
+    "o2": 8.72,
+    "ou": {
+     "3.25": {
+      "o": 1.98,
+      "u": 1.91
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:34Z",
+    "o1": 1.28,
+    "oX": 5.25,
+    "o2": 7.25,
+    "ou": {}
+   }
+  },
+  {
+   "id": "l1-paris-fc-le-mans-fc",
+   "league": "L1",
+   "kickoff": "2026-12-05T19:45Z",
+   "home": "Paris FC",
+   "away": "Le Mans FC",
+   "o1": 1.435,
+   "oX": 4.621,
+   "o2": 6.754,
+   "best": {
+    "2": {
+     "odds": 7.5,
+     "book": "LeoVegas (SE)"
+    },
+    "1": {
+     "odds": 1.49,
+     "book": "Pinnacle"
+    },
+    "X": {
+     "odds": 4.9,
+     "book": "Winamax (DE)"
+    }
+   },
+   "books": 19,
+   "referenceAt": "2026-12-02T07:47:18Z",
+   "ou": {
+    "3.0": {
+     "o": 1.997,
+     "u": 1.833
+    },
+    "2.5": {
+     "o": 1.586,
+     "u": 2.31
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:13Z",
+    "o1": 1.49,
+    "oX": 4.75,
+    "o2": 6.51,
+    "ou": {
+     "3.0": {
+      "o": 2.03,
+      "u": 1.87
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:34Z",
+    "o1": 1.35,
+    "oX": 4.7,
+    "o2": 6.25,
+    "ou": {}
+   }
+  },
+  {
+   "id": "l1-strasbourg-lorient",
+   "league": "L1",
+   "kickoff": "2026-12-05T19:45Z",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "o1": 2.048,
+   "oX": 3.388,
+   "o2": 3.584,
+   "best": {
+    "2": {
+     "odds": 3.78,
+     "book": "Pinnacle"
+    },
+    "1": {
+     "odds": 2.19,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 3.55,
+     "book": "LeoVegas (SE)"
+    }
+   },
+   "books": 19,
+   "referenceAt": "2026-12-02T07:47:18Z",
+   "ou": {
+    "2.5": {
+     "o": 1.973,
+     "u": 1.809
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:49:13Z",
+    "o1": 2.08,
+    "oX": 3.5,
+    "o2": 3.78,
+    "ou": {
+     "2.5": {
+      "o": 2.05,
+      "u": 1.85
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:34Z",
+    "o1": 1.94,
+    "oX": 3.3,
+    "o2": 3.35,
+    "ou": {}
+   }
   },
   {
    "id": "ere-fortuna-sittard-fc-zwolle",
@@ -1849,67 +1803,6 @@
    "o1": 2.05,
    "oX": 3.7,
    "o2": 3.3
-  },
-  {
-   "id": "liga-barcelona-celta-vigo",
-   "league": "LIGA",
-   "kickoff": "2026-12-05T20:00Z",
-   "home": "Barcelona",
-   "away": "Celta Vigo",
-   "o1": 1.094,
-   "oX": 10.681,
-   "o2": 18.956,
-   "best": {
-    "1": {
-     "odds": 1.12,
-     "book": "Pinnacle"
-    },
-    "2": {
-     "odds": 24.0,
-     "book": "1xBet"
-    },
-    "X": {
-     "odds": 12.4,
-     "book": "1xBet"
-    }
-   },
-   "books": 16,
-   "referenceAt": "2026-12-01T07:40:19Z",
-   "ou": {
-    "4.5": {
-     "o": 2.111,
-     "u": 1.688
-    },
-    "2.5": {
-     "o": 1.18,
-     "u": 4.643
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:19Z",
-    "o1": 1.12,
-    "oX": 11.25,
-    "o2": 16.29,
-    "ou": {
-     "4.25": {
-      "o": 2.06,
-      "u": 1.81
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax France",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:20Z",
-    "o1": 1.07,
-    "oX": 10.0,
-    "o2": 14.0,
-    "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
   },
   {
    "id": "liga2-tenerife-eldense",
@@ -1927,13 +1820,13 @@
    "kickoff": "2026-12-05T20:00Z",
    "home": "Brentford",
    "away": "Manchester City",
-   "o1": 3.494,
-   "oX": 3.842,
-   "o2": 1.929,
+   "o1": 3.489,
+   "oX": 3.844,
+   "o2": 1.933,
    "best": {
     "1": {
      "odds": 3.7,
-     "book": "Unibet (SE)"
+     "book": "Tipico"
     },
     "2": {
      "odds": 2.05,
@@ -1945,25 +1838,25 @@
     }
    },
    "books": 18,
-   "referenceAt": "2026-12-01T07:46:29Z",
+   "referenceAt": "2026-12-02T07:45:20Z",
    "ou": {
     "3.0": {
      "o": 1.825,
      "u": 2.005
     },
     "3.5": {
-     "o": 2.27,
-     "u": 1.602
+     "o": 2.248,
+     "u": 1.612
     },
     "2.5": {
-     "o": 1.51,
-     "u": 2.543
+     "o": 1.487,
+     "u": 2.583
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-01T07:48:26Z",
+    "asOf": "2026-12-02T07:49:07Z",
     "o1": 3.56,
     "oX": 3.92,
     "o2": 1.94,
@@ -1975,16 +1868,77 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-01T07:48:19Z",
+    "asOf": "2026-12-02T07:49:05Z",
     "o1": 3.25,
-    "oX": 3.8,
+    "oX": 3.85,
     "o2": 1.82,
     "ou": {}
+   }
+  },
+  {
+   "id": "liga-barcelona-celta-vigo",
+   "league": "LIGA",
+   "kickoff": "2026-12-05T20:00Z",
+   "home": "Barcelona",
+   "away": "Celta Vigo",
+   "o1": 1.105,
+   "oX": 10.238,
+   "o2": 17.704,
+   "best": {
+    "1": {
+     "odds": 1.14,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 23.0,
+     "book": "Unibet (SE)"
+    },
+    "X": {
+     "odds": 11.7,
+     "book": "1xBet"
+    }
    },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   "books": 17,
+   "referenceAt": "2026-12-02T07:47:45Z",
+   "ou": {
+    "4.0": {
+     "o": 1.83,
+     "u": 2.0
+    },
+    "4.5": {
+     "o": 2.189,
+     "u": 1.639
+    },
+    "2.5": {
+     "o": 1.19,
+     "u": 4.517
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-02T07:48:53Z",
+    "o1": 1.14,
+    "oX": 10.79,
+    "o2": 15.21,
+    "ou": {
+     "4.0": {
+      "o": 1.87,
+      "u": 2.0
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-02T07:48:38Z",
+    "o1": 1.07,
+    "oX": 10.5,
+    "o2": 14.0,
+    "ou": {}
+   }
   },
   {
    "id": "por-braga-arouca",
