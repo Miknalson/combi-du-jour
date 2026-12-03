@@ -1,8 +1,18 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-03T06:59:07.898359+00:00",
- "source": "Winamax France et archives des marchés",
+ "updatedAt": "2026-12-03T07:52:17Z",
+ "source": "The Odds API (moyenne des bookmakers européens)",
  "matches": [
+  {
+   "id": "ukr-veres-rivne-livyi-bereg",
+   "league": "UKR",
+   "kickoff": "2026-12-07T11:00Z",
+   "home": "Veres-Rivne",
+   "away": "Livyi Bereg",
+   "o1": 3.1,
+   "oX": 3.3,
+   "o2": 2.15
+  },
   {
    "id": "srb-radnicki-nis-imt-novi-beograd",
    "league": "SRB",
@@ -19,9 +29,9 @@
    "kickoff": "2026-12-07T15:00Z",
    "home": "Sepsi Sf. Gheorghe",
    "away": "Corvinul",
-   "o1": 2.95,
-   "oX": 3.2,
-   "o2": 2.35
+   "o1": 3.2,
+   "oX": 3.3,
+   "o2": 2.2
   },
   {
    "id": "liga2-burgos-cf-cadiz-cf",
@@ -29,7 +39,7 @@
    "kickoff": "2026-12-07T15:15Z",
    "home": "Burgos CF",
    "away": "Cádiz CF",
-   "o1": 1.86,
+   "o1": 1.8,
    "oX": 3.6,
    "o2": 4.5
   },
@@ -49,7 +59,7 @@
    "kickoff": "2026-12-07T17:00Z",
    "home": "Kasimpasa",
    "away": "Goztepe",
-   "o1": 2.5,
+   "o1": 2.55,
    "oX": 3.5,
    "o2": 2.65
   },
@@ -59,9 +69,9 @@
    "kickoff": "2026-12-07T17:30Z",
    "home": "Córdoba",
    "away": "Las Palmas",
-   "o1": 1.8,
-   "oX": 4.0,
-   "o2": 4.2
+   "o1": 1.76,
+   "oX": 4.1,
+   "o2": 4.3
   },
   {
    "id": "sa-venezia-sassuolo",
@@ -69,13 +79,13 @@
    "kickoff": "2026-12-07T17:30Z",
    "home": "Venezia",
    "away": "Sassuolo",
-   "o1": 2.227,
-   "oX": 3.43,
-   "o2": 3.075,
+   "o1": 2.231,
+   "oX": 3.429,
+   "o2": 3.087,
    "best": {
     "2": {
-     "odds": 3.29,
-     "book": "1xBet"
+     "odds": 3.3,
+     "book": "Tipico"
     },
     "1": {
      "odds": 2.35,
@@ -86,18 +96,18 @@
      "book": "1xBet"
     }
    },
-   "books": 19,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "books": 20,
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "2.5": {
-     "o": 1.703,
-     "u": 2.101
+     "o": 1.719,
+     "u": 2.077
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
+    "asOf": "2026-12-03T07:49:22Z",
     "o1": 2.29,
     "oX": 3.52,
     "o2": 3.23,
@@ -109,16 +119,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 2.1,
     "oX": 3.3,
     "o2": 2.95,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "den-viborg-ff-sonderjyske",
@@ -127,8 +135,8 @@
    "home": "Viborg FF",
    "away": "SonderjyskE",
    "o1": 1.47,
-   "oX": 4.6,
-   "o2": 6.0
+   "oX": 4.75,
+   "o2": 6.25
   },
   {
    "id": "pol-wisla-plock-slask-wroclaw",
@@ -136,7 +144,7 @@
    "kickoff": "2026-12-07T18:00Z",
    "home": "Wisła Płock",
    "away": "Śląsk Wrocław",
-   "o1": 1.86,
+   "o1": 1.88,
    "oX": 3.8,
    "o2": 3.6
   },
@@ -146,9 +154,19 @@
    "kickoff": "2026-12-07T18:00Z",
    "home": "Dinamo Bucuresti",
    "away": "Otelul",
-   "o1": 1.4,
-   "oX": 4.5,
-   "o2": 7.0
+   "o1": 1.51,
+   "oX": 4.3,
+   "o2": 6.0
+  },
+  {
+   "id": "por2-leiria-chaves",
+   "league": "POR2",
+   "kickoff": "2026-12-07T18:00Z",
+   "home": "Leiria",
+   "away": "Chaves",
+   "o1": 1.86,
+   "oX": 3.65,
+   "o2": 3.8
   },
   {
    "id": "l2-rodez-af-stade-de-reims",
@@ -157,8 +175,8 @@
    "home": "Rodez AF",
    "away": "Stade de Reims",
    "o1": 3.0,
-   "oX": 3.4,
-   "o2": 2.15
+   "oX": 3.6,
+   "o2": 2.2
   },
   {
    "id": "sa-fiorentina-cagliari",
@@ -166,9 +184,9 @@
    "kickoff": "2026-12-07T19:45Z",
    "home": "Fiorentina",
    "away": "Cagliari",
-   "o1": 1.623,
-   "oX": 3.958,
-   "o2": 5.035,
+   "o1": 1.627,
+   "oX": 3.964,
+   "o2": 5.045,
    "best": {
     "2": {
      "odds": 5.5,
@@ -179,22 +197,22 @@
      "book": "1xBet"
     },
     "X": {
-     "odds": 4.25,
-     "book": "Unibet (SE)"
+     "odds": 4.22,
+     "book": "1xBet"
     }
    },
-   "books": 19,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "books": 20,
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "2.5": {
-     "o": 1.681,
-     "u": 2.124
+     "o": 1.689,
+     "u": 2.121
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
+    "asOf": "2026-12-03T07:49:22Z",
     "o1": 1.68,
     "oX": 4.14,
     "o2": 5.14,
@@ -206,16 +224,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 1.58,
     "oX": 3.85,
     "o2": 4.5,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "liga-sevilla-malaga",
@@ -223,9 +239,9 @@
    "kickoff": "2026-12-07T20:00Z",
    "home": "Sevilla",
    "away": "Málaga",
-   "o1": 1.429,
-   "oX": 4.487,
-   "o2": 6.944,
+   "o1": 1.431,
+   "oX": 4.523,
+   "o2": 7.002,
    "best": {
     "2": {
      "odds": 7.5,
@@ -236,22 +252,22 @@
      "book": "1xBet"
     },
     "X": {
-     "odds": 4.71,
-     "book": "Pinnacle"
+     "odds": 4.8,
+     "book": "Coolbet"
     }
    },
-   "books": 16,
-   "referenceAt": "2026-12-02T07:47:45Z",
+   "books": 17,
+   "referenceAt": "2026-12-03T07:45:59Z",
    "ou": {
     "2.5": {
-     "o": 1.744,
-     "u": 2.056
+     "o": 1.749,
+     "u": 2.062
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:53Z",
+    "asOf": "2026-12-03T07:48:36Z",
     "o1": 1.45,
     "oX": 4.71,
     "o2": 7.47,
@@ -263,16 +279,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:38Z",
+    "asOf": "2026-12-03T07:49:16Z",
     "o1": 1.38,
     "oX": 4.4,
     "o2": 6.0,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "por-alverca-moreirense-fc",
@@ -280,9 +294,9 @@
    "kickoff": "2026-12-07T20:15Z",
    "home": "Alverca",
    "away": "Moreirense FC",
-   "o1": 1.83,
-   "oX": 3.6,
-   "o2": 4.3
+   "o1": 1.93,
+   "oX": 3.4,
+   "o2": 4.0
   }
  ]
 }

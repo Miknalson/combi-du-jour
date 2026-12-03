@@ -7,7 +7,7 @@
    "kickoff": "2026-12-06T10:30Z",
    "home": "Erzurumspor",
    "away": "Kocaelispor",
-   "o1": 2.5,
+   "o1": 2.6,
    "oX": 3.2,
    "o2": 2.9
   },
@@ -32,24 +32,73 @@
    "o2": 3.2
   },
   {
-   "id": "ere-heerenveen-sc-cambuur",
-   "league": "ERE",
-   "kickoff": "2026-12-06T11:15Z",
-   "home": "Heerenveen",
-   "away": "SC Cambuur",
-   "o1": 1.57,
-   "oX": 4.75,
-   "o2": 5.25
-  },
-  {
    "id": "pol-radomiak-radom-rakow-czestochowa",
    "league": "POL",
    "kickoff": "2026-12-06T11:15Z",
    "home": "Radomiak Radom",
    "away": "Raków Częstochowa",
-   "o1": 3.35,
-   "oX": 3.8,
-   "o2": 1.95
+   "o1": 3.3,
+   "oX": 3.7,
+   "o2": 2.0
+  },
+  {
+   "id": "ere-heerenveen-sc-cambuur",
+   "league": "ERE",
+   "kickoff": "2026-12-06T11:15Z",
+   "home": "Heerenveen",
+   "away": "SC Cambuur",
+   "o1": 1.549,
+   "oX": 4.502,
+   "o2": 4.768,
+   "best": {
+    "1": {
+     "odds": 1.61,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 5.5,
+     "book": "Unibet (NL)"
+    },
+    "X": {
+     "odds": 5.0,
+     "book": "Unibet (NL)"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-03T07:48:11Z",
+   "ou": {
+    "3.5": {
+     "o": 1.805,
+     "u": 1.931
+    },
+    "2.5": {
+     "o": 1.32,
+     "u": 3.243
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-03T07:49:11Z",
+    "o1": 1.61,
+    "oX": 4.61,
+    "o2": 4.65,
+    "ou": {
+     "3.5": {
+      "o": 1.87,
+      "u": 1.97
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-03T07:49:04Z",
+    "o1": 1.5,
+    "oX": 4.2,
+    "o2": 4.0,
+    "ou": {}
+   }
   },
   {
    "id": "sa-genoa-torino",
@@ -57,9 +106,9 @@
    "kickoff": "2026-12-06T11:30Z",
    "home": "Genoa",
    "away": "Torino",
-   "o1": 2.218,
-   "oX": 3.129,
-   "o2": 3.411,
+   "o1": 2.221,
+   "oX": 3.125,
+   "o2": 3.404,
    "best": {
     "1": {
      "odds": 2.33,
@@ -75,15 +124,15 @@
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "2.5": {
-     "o": 2.205,
-     "u": 1.635
+     "o": 2.209,
+     "u": 1.632
     },
     "2.25": {
-     "o": 2.005,
-     "u": 1.855
+     "o": 2.015,
+     "u": 1.85
     },
     "2.0": {
      "o": 1.69,
@@ -93,38 +142,26 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
-    "o1": 2.25,
-    "oX": 3.23,
+    "asOf": "2026-12-03T07:49:22Z",
+    "o1": 2.26,
+    "oX": 3.21,
     "o2": 3.62,
     "ou": {
      "2.25": {
-      "o": 2.02,
+      "o": 2.03,
       "u": 1.87
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 2.1,
     "oX": 3.05,
     "o2": 3.15,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
-  },
-  {
-   "id": "cha-burnley-preston",
-   "league": "CHA",
-   "kickoff": "2026-12-06T12:00Z",
-   "home": "Burnley",
-   "away": "Preston",
-   "o1": 1.71,
-   "oX": 4.0,
-   "o2": 4.6
+   }
   },
   {
    "id": "srb-radnicki-1923-partizan",
@@ -137,14 +174,58 @@
    "o2": 2.2
   },
   {
+   "id": "cha-burnley-preston-north-end",
+   "league": "CHA",
+   "kickoff": "2026-12-06T12:00Z",
+   "home": "Burnley",
+   "away": "Preston North End",
+   "o1": 1.626,
+   "oX": 3.983,
+   "o2": 4.704,
+   "best": {
+    "1": {
+     "odds": 1.69,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 5.3,
+     "book": "LeoVegas (SE)"
+    },
+    "X": {
+     "odds": 4.2,
+     "book": "LeoVegas (SE)"
+    }
+   },
+   "books": 18,
+   "referenceAt": "2026-12-03T07:46:23Z",
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-03T07:49:02Z",
+    "o1": 1.69,
+    "oX": 4.09,
+    "o2": 4.66,
+    "ou": {}
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-03T07:48:52Z",
+    "o1": 1.54,
+    "oX": 3.75,
+    "o2": 4.0,
+    "ou": {}
+   }
+  },
+  {
    "id": "bl2-darmstadt-eintracht-braunschweig",
    "league": "BL2",
    "kickoff": "2026-12-06T12:30Z",
    "home": "Darmstadt",
    "away": "Eintracht Braunschweig",
-   "o1": 2.2,
-   "oX": 3.8,
-   "o2": 3.0
+   "o1": 2.45,
+   "oX": 3.7,
+   "o2": 2.7
   },
   {
    "id": "bl2-fc-st-pauli-1-fc-heidenheim",
@@ -152,8 +233,8 @@
    "kickoff": "2026-12-06T12:30Z",
    "home": "FC St. Pauli",
    "away": "1. FC Heidenheim",
-   "o1": 2.1,
-   "oX": 3.75,
+   "o1": 2.15,
+   "oX": 3.8,
    "o2": 3.2
   },
   {
@@ -162,9 +243,9 @@
    "kickoff": "2026-12-06T12:30Z",
    "home": "VfL Wolfsburg",
    "away": "1. FC Magdeburg",
-   "o1": 1.82,
-   "oX": 4.3,
-   "o2": 3.8
+   "o1": 1.76,
+   "oX": 4.1,
+   "o2": 4.0
   },
   {
    "id": "rou-uta-arad-fc-voluntari",
@@ -174,7 +255,7 @@
    "away": "FC Voluntari",
    "o1": 1.76,
    "oX": 3.85,
-   "o2": 4.1
+   "o2": 4.2
   },
   {
    "id": "den-fc-midtjylland-silkeborg-if",
@@ -182,9 +263,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "FC Midtjylland",
    "away": "Silkeborg IF",
-   "o1": 1.35,
+   "o1": 1.34,
    "oX": 5.25,
-   "o2": 7.0
+   "o2": 7.5
   },
   {
    "id": "den-fc-nordsjaelland-lyngby",
@@ -194,7 +275,7 @@
    "away": "Lyngby",
    "o1": 1.42,
    "oX": 5.0,
-   "o2": 6.5
+   "o2": 7.0
   },
   {
    "id": "liga2-celta-fortuna-mallorca",
@@ -202,9 +283,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Celta Fortuna",
    "away": "Mallorca",
-   "o1": 4.1,
-   "oX": 3.85,
-   "o2": 1.83
+   "o1": 4.5,
+   "oX": 3.8,
+   "o2": 1.8
   },
   {
    "id": "sui-basel-servette",
@@ -222,7 +303,7 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Genclerbirligi SK",
    "away": "Eyüpspor",
-   "o1": 1.43,
+   "o1": 1.44,
    "oX": 4.5,
    "o2": 7.0
   },
@@ -232,9 +313,9 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "Besiktas JK",
    "away": "Samsunspor",
-   "o1": 1.27,
-   "oX": 6.0,
-   "o2": 9.5
+   "o1": 1.26,
+   "oX": 6.5,
+   "o2": 11.0
   },
   {
    "id": "liga-ca-osasuna-elche-cf",
@@ -242,76 +323,54 @@
    "kickoff": "2026-12-06T13:00Z",
    "home": "CA Osasuna",
    "away": "Elche CF",
-   "o1": 2.062,
-   "oX": 3.44,
-   "o2": 3.484,
+   "o1": 2.071,
+   "oX": 3.408,
+   "o2": 3.509,
    "best": {
     "1": {
      "odds": 2.16,
      "book": "1xBet"
     },
     "2": {
-     "odds": 3.65,
-     "book": "Pinnacle"
+     "odds": 3.75,
+     "book": "Coolbet"
     },
     "X": {
-     "odds": 3.64,
-     "book": "BetOnline.ag"
+     "odds": 3.63,
+     "book": "1xBet"
     }
    },
    "books": 17,
-   "referenceAt": "2026-12-02T07:47:45Z",
+   "referenceAt": "2026-12-03T07:45:59Z",
    "ou": {
     "2.5": {
-     "o": 2.01,
-     "u": 1.77
+     "o": 2.041,
+     "u": 1.755
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:53Z",
+    "asOf": "2026-12-03T07:48:36Z",
     "o1": 2.1,
-    "oX": 3.55,
-    "o2": 3.65,
+    "oX": 3.54,
+    "o2": 3.67,
     "ou": {
      "2.25": {
       "o": 1.88,
-      "u": 2.01
+      "u": 2.0
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:38Z",
+    "asOf": "2026-12-03T07:49:16Z",
     "o1": 1.96,
-    "oX": 3.35,
+    "oX": 3.3,
     "o2": 3.25,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
-  },
-  {
-   "id": "ere-ajax-fc-utrecht",
-   "league": "ERE",
-   "kickoff": "2026-12-06T13:30Z",
-   "home": "Ajax",
-   "away": "FC Utrecht",
-   "o1": 1.25,
-   "oX": 6.5,
-   "o2": 10.0
-  },
-  {
-   "id": "ere-go-ahead-eagles-fc-twente-enschede",
-   "league": "ERE",
-   "kickoff": "2026-12-06T13:30Z",
-   "home": "Go Ahead Eagles",
-   "away": "FC Twente Enschede",
-   "o1": 4.75,
-   "oX": 4.5,
-   "o2": 1.6
+   }
   },
   {
    "id": "ukr-bukovyna-chornomorets-odesa",
@@ -319,9 +378,127 @@
    "kickoff": "2026-12-06T13:30Z",
    "home": "Bukovyna",
    "away": "Chornomorets Odesa",
-   "o1": 1.68,
-   "oX": 3.6,
-   "o2": 4.5
+   "o1": 1.66,
+   "oX": 3.8,
+   "o2": 4.75
+  },
+  {
+   "id": "ere-ajax-fc-utrecht",
+   "league": "ERE",
+   "kickoff": "2026-12-06T13:30Z",
+   "home": "Ajax",
+   "away": "FC Utrecht",
+   "o1": 1.286,
+   "oX": 5.89,
+   "o2": 7.796,
+   "best": {
+    "1": {
+     "odds": 1.32,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 9.5,
+     "book": "Unibet (NL)"
+    },
+    "X": {
+     "odds": 6.5,
+     "book": "Unibet (NL)"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-03T07:48:11Z",
+   "ou": {
+    "3.5": {
+     "o": 1.761,
+     "u": 1.987
+    },
+    "2.5": {
+     "o": 1.303,
+     "u": 3.33
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-03T07:49:11Z",
+    "o1": 1.31,
+    "oX": 6.26,
+    "o2": 7.47,
+    "ou": {
+     "3.5": {
+      "o": 1.84,
+      "u": 2.01
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-03T07:49:04Z",
+    "o1": 1.25,
+    "oX": 5.2,
+    "o2": 6.0,
+    "ou": {}
+   }
+  },
+  {
+   "id": "ere-go-ahead-eagles-fc-twente-enschede",
+   "league": "ERE",
+   "kickoff": "2026-12-06T13:30Z",
+   "home": "Go Ahead Eagles",
+   "away": "FC Twente Enschede",
+   "o1": 5.165,
+   "oX": 4.501,
+   "o2": 1.512,
+   "best": {
+    "2": {
+     "odds": 1.57,
+     "book": "Unibet (NL)"
+    },
+    "1": {
+     "odds": 5.55,
+     "book": "BetOnline.ag"
+    },
+    "X": {
+     "odds": 4.8,
+     "book": "Tipico"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-03T07:48:11Z",
+   "ou": {
+    "3.5": {
+     "o": 1.893,
+     "u": 1.84
+    },
+    "2.5": {
+     "o": 1.347,
+     "u": 3.097
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-03T07:49:11Z",
+    "o1": 5.42,
+    "oX": 4.57,
+    "o2": 1.54,
+    "ou": {
+     "3.5": {
+      "o": 1.94,
+      "u": 1.89
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-03T07:49:04Z",
+    "o1": 4.4,
+    "oX": 4.3,
+    "o2": 1.43,
+    "ou": {}
+   }
   },
   {
    "id": "pol-pogon-szczecin-gornik-zabrze",
@@ -329,9 +506,9 @@
    "kickoff": "2026-12-06T13:45Z",
    "home": "Pogoń Szczecin",
    "away": "Gornik Zabrze",
-   "o1": 3.65,
+   "o1": 3.4,
    "oX": 3.4,
-   "o2": 1.95
+   "o2": 2.1
   },
   {
    "id": "por2-vizela-sc-farense",
@@ -339,7 +516,7 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Vizela",
    "away": "SC Farense",
-   "o1": 2.6,
+   "o1": 2.65,
    "oX": 3.2,
    "o2": 2.6
   },
@@ -361,7 +538,7 @@
    "away": "Zemun",
    "o1": 1.7,
    "oX": 3.8,
-   "o2": 4.75
+   "o2": 4.5
   },
   {
    "id": "pl-everton-fulham",
@@ -369,13 +546,13 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Everton",
    "away": "Fulham",
-   "o1": 2.315,
+   "o1": 2.322,
    "oX": 3.346,
-   "o2": 3.004,
+   "o2": 3.012,
    "best": {
     "1": {
      "odds": 2.41,
-     "book": "BetOnline.ag"
+     "book": "Pinnacle"
     },
     "2": {
      "odds": 3.21,
@@ -386,39 +563,37 @@
      "book": "Unibet (SE)"
     }
    },
-   "books": 18,
-   "referenceAt": "2026-12-02T07:45:20Z",
+   "books": 19,
+   "referenceAt": "2026-12-03T07:45:40Z",
    "ou": {
     "2.5": {
-     "o": 1.871,
-     "u": 1.904
+     "o": 1.873,
+     "u": 1.911
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:07Z",
-    "o1": 2.37,
-    "oX": 3.4,
-    "o2": 3.02,
+    "asOf": "2026-12-03T07:49:13Z",
+    "o1": 2.41,
+    "oX": 3.46,
+    "o2": 3.07,
     "ou": {
      "2.5": {
-      "o": 1.93,
-      "u": 1.9
+      "o": 1.96,
+      "u": 1.93
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:49:05Z",
-    "o1": 2.2,
-    "oX": 3.3,
+    "asOf": "2026-12-03T07:48:56Z",
+    "o1": 2.25,
+    "oX": 3.25,
     "o2": 2.75,
     "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "pl-newcastle-united-sunderland",
@@ -426,56 +601,54 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Newcastle United",
    "away": "Sunderland",
-   "o1": 1.816,
-   "oX": 3.674,
-   "o2": 4.151,
+   "o1": 1.739,
+   "oX": 3.765,
+   "o2": 4.55,
    "best": {
     "1": {
-     "odds": 1.92,
+     "odds": 1.81,
      "book": "1xBet"
     },
     "2": {
-     "odds": 4.35,
-     "book": "Unibet (NL)"
+     "odds": 4.93,
+     "book": "Pinnacle"
     },
     "X": {
-     "odds": 3.9,
-     "book": "Tipico"
+     "odds": 3.98,
+     "book": "1xBet"
     }
    },
-   "books": 18,
-   "referenceAt": "2026-12-02T07:45:20Z",
+   "books": 19,
+   "referenceAt": "2026-12-03T07:45:40Z",
    "ou": {
     "2.5": {
-     "o": 1.744,
-     "u": 2.053
+     "o": 1.766,
+     "u": 2.039
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:07Z",
-    "o1": 1.83,
-    "oX": 3.73,
-    "o2": 4.28,
+    "asOf": "2026-12-03T07:49:13Z",
+    "o1": 1.75,
+    "oX": 3.86,
+    "o2": 4.93,
     "ou": {
      "2.5": {
-      "o": 1.79,
-      "u": 2.06
+      "o": 1.86,
+      "u": 2.03
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:49:05Z",
-    "o1": 1.72,
-    "oX": 3.6,
-    "o2": 3.85,
+    "asOf": "2026-12-03T07:48:56Z",
+    "o1": 1.66,
+    "oX": 3.65,
+    "o2": 4.1,
     "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "sa-lazio-atalanta-bc",
@@ -483,33 +656,33 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Lazio",
    "away": "Atalanta BC",
-   "o1": 1.992,
-   "oX": 3.82,
-   "o2": 3.349,
+   "o1": 1.991,
+   "oX": 3.814,
+   "o2": 3.351,
    "best": {
     "2": {
-     "odds": 3.55,
-     "book": "Unibet (NL)"
+     "odds": 3.6,
+     "book": "Unibet (SE)"
     },
     "1": {
      "odds": 2.07,
      "book": "1xBet"
     },
     "X": {
-     "odds": 4.06,
-     "book": "Pinnacle"
+     "odds": 4.05,
+     "book": "1xBet"
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "3.0": {
-     "o": 1.775,
-     "u": 2.107
+     "o": 1.768,
+     "u": 2.11
     },
     "3.5": {
-     "o": 2.23,
-     "u": 1.617
+     "o": 2.234,
+     "u": 1.616
     },
     "2.5": {
      "o": 1.47,
@@ -519,28 +692,26 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
-    "o1": 2.03,
-    "oX": 4.06,
-    "o2": 3.41,
+    "asOf": "2026-12-03T07:49:22Z",
+    "o1": 2.04,
+    "oX": 4.03,
+    "o2": 3.42,
     "ou": {
      "3.0": {
       "o": 1.78,
-      "u": 2.15
+      "u": 2.14
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 1.88,
     "oX": 3.8,
-    "o2": 3.15,
+    "o2": 3.1,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "l1-troyes-lyon",
@@ -548,8 +719,8 @@
    "kickoff": "2026-12-06T14:00Z",
    "home": "Troyes",
    "away": "Lyon",
-   "o1": 3.922,
-   "oX": 3.6,
+   "o1": 3.927,
+   "oX": 3.608,
    "o2": 1.886,
    "best": {
     "2": {
@@ -566,17 +737,17 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-02T07:47:18Z",
+   "referenceAt": "2026-12-03T07:45:46Z",
    "ou": {
     "2.5": {
      "o": 1.809,
-     "u": 1.972
+     "u": 1.974
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:13Z",
+    "asOf": "2026-12-03T07:49:23Z",
     "o1": 4.04,
     "oX": 3.72,
     "o2": 1.94,
@@ -588,16 +759,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:34Z",
-    "o1": 3.6,
+    "asOf": "2026-12-03T07:48:53Z",
+    "o1": 3.65,
     "oX": 3.55,
-    "o2": 1.8,
+    "o2": 1.78,
     "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-fc-schalke-04-borussia-dortmund",
@@ -605,17 +774,17 @@
    "kickoff": "2026-12-06T14:30Z",
    "home": "FC Schalke 04",
    "away": "Borussia Dortmund",
-   "o1": 4.851,
-   "oX": 4.163,
-   "o2": 1.618,
+   "o1": 4.855,
+   "oX": 4.167,
+   "o2": 1.619,
    "best": {
     "2": {
      "odds": 1.7,
      "book": "1xBet"
     },
     "1": {
-     "odds": 5.25,
-     "book": "Unibet (SE)"
+     "odds": 5.2,
+     "book": "Tipico"
     },
     "X": {
      "odds": 4.45,
@@ -623,46 +792,40 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-02T07:46:14Z",
+   "referenceAt": "2026-12-03T07:48:05Z",
    "ou": {
     "2.5": {
-     "o": 1.57,
-     "u": 2.358
+     "o": 1.564,
+     "u": 2.37
     },
     "3.0": {
-     "o": 1.887,
-     "u": 1.937
-    },
-    "3.5": {
-     "o": 2.315,
-     "u": 1.58
+     "o": 1.89,
+     "u": 1.933
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:46Z",
-    "o1": 5.05,
-    "oX": 4.4,
-    "o2": 1.64,
+    "asOf": "2026-12-03T07:49:06Z",
+    "o1": 5.02,
+    "oX": 4.37,
+    "o2": 1.65,
     "ou": {
      "3.0": {
-      "o": 1.92,
-      "u": 1.97
+      "o": 1.93,
+      "u": 1.96
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:49Z",
+    "asOf": "2026-12-03T07:48:49Z",
     "o1": 4.4,
     "oX": 4.1,
     "o2": 1.54,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "den-brondby-if-odense-bk",
@@ -670,9 +833,9 @@
    "kickoff": "2026-12-06T15:00Z",
    "home": "Brondby IF",
    "away": "Odense BK",
-   "o1": 1.78,
-   "oX": 3.9,
-   "o2": 4.1
+   "o1": 1.72,
+   "oX": 4.0,
+   "o2": 4.2
   },
   {
    "id": "rou-fc-botosani-u-cluj",
@@ -680,7 +843,7 @@
    "kickoff": "2026-12-06T15:00Z",
    "home": "FC Botosani",
    "away": "U. Cluj",
-   "o1": 2.9,
+   "o1": 2.85,
    "oX": 3.4,
    "o2": 2.3
   },
@@ -700,64 +863,62 @@
    "kickoff": "2026-12-06T15:15Z",
    "home": "Athletic Bilbao",
    "away": "Real Madrid",
-   "o1": 4.625,
-   "oX": 4.294,
-   "o2": 1.625,
+   "o1": 4.889,
+   "oX": 4.411,
+   "o2": 1.585,
    "best": {
     "1": {
-     "odds": 4.9,
-     "book": "Unibet (SE)"
+     "odds": 5.2,
+     "book": "Tipico"
     },
     "2": {
-     "odds": 1.71,
-     "book": "1xBet"
+     "odds": 1.66,
+     "book": "Unibet (SE)"
     },
     "X": {
-     "odds": 4.56,
+     "odds": 4.78,
      "book": "Pinnacle"
     }
    },
    "books": 17,
-   "referenceAt": "2026-12-02T07:47:45Z",
+   "referenceAt": "2026-12-03T07:45:59Z",
    "ou": {
     "3.5": {
-     "o": 2.209,
-     "u": 1.63
+     "o": 2.192,
+     "u": 1.635
     },
     "2.5": {
-     "o": 1.463,
-     "u": 2.653
+     "o": 1.47,
+     "u": 2.63
     },
     "3.0": {
-     "o": 1.763,
-     "u": 2.093
+     "o": 1.78,
+     "u": 2.1
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:53Z",
-    "o1": 4.66,
-    "oX": 4.56,
-    "o2": 1.67,
+    "asOf": "2026-12-03T07:48:36Z",
+    "o1": 5.16,
+    "oX": 4.78,
+    "o2": 1.58,
     "ou": {
-     "3.0": {
-      "o": 1.78,
-      "u": 2.14
+     "3.25": {
+      "o": 2.0,
+      "u": 1.89
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:38Z",
+    "asOf": "2026-12-03T07:49:16Z",
     "o1": 4.5,
-    "oX": 4.5,
+    "oX": 4.6,
     "o2": 1.5,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "por-cf-estrela-gil-vicente",
@@ -765,9 +926,9 @@
    "kickoff": "2026-12-06T15:30Z",
    "home": "CF Estrela",
    "away": "Gil Vicente",
-   "o1": 2.65,
+   "o1": 2.75,
    "oX": 3.3,
-   "o2": 2.65
+   "o2": 2.55
   },
   {
    "id": "por-rio-ave-fc-casa-pia",
@@ -775,9 +936,9 @@
    "kickoff": "2026-12-06T15:30Z",
    "home": "Rio Ave FC",
    "away": "Casa Pia",
-   "o1": 2.15,
-   "oX": 3.4,
-   "o2": 3.5
+   "o1": 2.2,
+   "oX": 3.3,
+   "o2": 3.3
   },
   {
    "id": "sui-lausanne-sion",
@@ -785,7 +946,7 @@
    "kickoff": "2026-12-06T15:30Z",
    "home": "Lausanne",
    "away": "Sion",
-   "o1": 3.6,
+   "o1": 3.65,
    "oX": 4.0,
    "o2": 1.9
   },
@@ -797,7 +958,7 @@
    "away": "Grasshoppers",
    "o1": 1.37,
    "oX": 5.5,
-   "o2": 6.5
+   "o2": 7.0
   },
   {
    "id": "ere-ado-den-haag-excelsior",
@@ -805,9 +966,58 @@
    "kickoff": "2026-12-06T15:45Z",
    "home": "ADO Den Haag",
    "away": "Excelsior",
-   "o1": 2.15,
-   "oX": 3.7,
-   "o2": 3.1
+   "o1": 2.33,
+   "oX": 3.463,
+   "o2": 2.774,
+   "best": {
+    "1": {
+     "odds": 2.43,
+     "book": "Unibet (NL)"
+    },
+    "2": {
+     "odds": 2.9,
+     "book": "Unibet (NL)"
+    },
+    "X": {
+     "odds": 3.75,
+     "book": "Unibet (NL)"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-03T07:48:11Z",
+   "ou": {
+    "2.5": {
+     "o": 1.61,
+     "u": 2.201
+    },
+    "3.0": {
+     "o": 2.055,
+     "u": 1.73
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-03T07:49:11Z",
+    "o1": 2.42,
+    "oX": 3.57,
+    "o2": 2.83,
+    "ou": {
+     "2.75": {
+      "o": 1.85,
+      "u": 1.99
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-03T07:49:04Z",
+    "o1": 2.15,
+    "oX": 3.35,
+    "o2": 2.5,
+    "ou": {}
+   }
   },
   {
    "id": "srb-vojvodina-novi-pazar",
@@ -816,8 +1026,8 @@
    "home": "Vojvodina",
    "away": "Novi Pazar",
    "o1": 1.42,
-   "oX": 5.0,
-   "o2": 6.5
+   "oX": 4.75,
+   "o2": 6.25
   },
   {
    "id": "tur-trabzonspor-corum",
@@ -825,7 +1035,7 @@
    "kickoff": "2026-12-06T16:00Z",
    "home": "Trabzonspor",
    "away": "Corum",
-   "o1": 1.43,
+   "o1": 1.42,
    "oX": 5.25,
    "o2": 6.5
   },
@@ -835,9 +1045,9 @@
    "kickoff": "2026-12-06T16:15Z",
    "home": "Rennes",
    "away": "Brest",
-   "o1": 1.974,
-   "oX": 3.679,
-   "o2": 3.489,
+   "o1": 1.978,
+   "oX": 3.666,
+   "o2": 3.498,
    "best": {
     "2": {
      "odds": 3.74,
@@ -853,42 +1063,40 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-02T07:47:18Z",
+   "referenceAt": "2026-12-03T07:45:46Z",
    "ou": {
     "2.5": {
-     "o": 1.644,
-     "u": 2.201
+     "o": 1.655,
+     "u": 2.189
     },
     "3.0": {
-     "o": 2.05,
-     "u": 1.76
+     "o": 2.065,
+     "u": 1.75
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:13Z",
-    "o1": 2.03,
-    "oX": 3.85,
+    "asOf": "2026-12-03T07:49:23Z",
+    "o1": 2.04,
+    "oX": 3.81,
     "o2": 3.58,
     "ou": {
      "2.75": {
-      "o": 1.81,
-      "u": 2.09
+      "o": 1.85,
+      "u": 2.04
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:34Z",
+    "asOf": "2026-12-03T07:48:53Z",
     "o1": 1.94,
     "oX": 3.55,
-    "o2": 3.1,
+    "o2": 3.15,
     "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "pol-piast-gliwice-jagiellonia-bialystok",
@@ -898,7 +1106,7 @@
    "away": "Jagiellonia Białystok",
    "o1": 2.75,
    "oX": 3.6,
-   "o2": 2.3
+   "o2": 2.35
   },
   {
    "id": "pl-tottenham-hotspur-arsenal",
@@ -906,13 +1114,13 @@
    "kickoff": "2026-12-06T16:30Z",
    "home": "Tottenham Hotspur",
    "away": "Arsenal",
-   "o1": 3.565,
-   "oX": 3.469,
-   "o2": 2.017,
+   "o1": 3.628,
+   "oX": 3.472,
+   "o2": 2.006,
    "best": {
     "2": {
-     "odds": 2.1,
-     "book": "Unibet (SE)"
+     "odds": 2.09,
+     "book": "Pinnacle"
     },
     "1": {
      "odds": 3.85,
@@ -923,39 +1131,37 @@
      "book": "1xBet"
     }
    },
-   "books": 18,
-   "referenceAt": "2026-12-02T07:45:20Z",
+   "books": 19,
+   "referenceAt": "2026-12-03T07:45:40Z",
    "ou": {
     "2.5": {
-     "o": 1.843,
-     "u": 1.931
+     "o": 1.851,
+     "u": 1.935
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:07Z",
-    "o1": 3.62,
-    "oX": 3.54,
-    "o2": 2.05,
+    "asOf": "2026-12-03T07:49:13Z",
+    "o1": 3.6,
+    "oX": 3.63,
+    "o2": 2.09,
     "ou": {
      "2.5": {
-      "o": 1.88,
-      "u": 1.95
+      "o": 1.91,
+      "u": 1.98
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:49:05Z",
+    "asOf": "2026-12-03T07:48:56Z",
     "o1": 3.3,
     "oX": 3.4,
     "o2": 1.92,
     "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "bl-elversberg-vfb-stuttgart",
@@ -963,9 +1169,9 @@
    "kickoff": "2026-12-06T16:30Z",
    "home": "Elversberg",
    "away": "VfB Stuttgart",
-   "o1": 3.583,
-   "oX": 4.203,
-   "o2": 1.827,
+   "o1": 3.596,
+   "oX": 4.208,
+   "o2": 1.825,
    "best": {
     "1": {
      "odds": 3.9,
@@ -981,7 +1187,7 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-02T07:46:14Z",
+   "referenceAt": "2026-12-03T07:48:05Z",
    "ou": {
     "3.5": {
      "o": 1.864,
@@ -995,7 +1201,7 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:46Z",
+    "asOf": "2026-12-03T07:49:05Z",
     "o1": 3.55,
     "oX": 4.45,
     "o2": 1.9,
@@ -1007,16 +1213,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:49Z",
+    "asOf": "2026-12-03T07:48:49Z",
     "o1": 3.2,
     "oX": 4.3,
     "o2": 1.74,
     "ou": {}
-   },
-   "leagueTitle": "BL",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "den-ac-horsens-fc-copenhagen",
@@ -1025,8 +1229,8 @@
    "home": "AC Horsens",
    "away": "FC Copenhagen",
    "o1": 5.75,
-   "oX": 4.3,
-   "o2": 1.52
+   "oX": 4.1,
+   "o2": 1.55
   },
   {
    "id": "sa-juventus-udinese",
@@ -1034,9 +1238,9 @@
    "kickoff": "2026-12-06T17:00Z",
    "home": "Juventus",
    "away": "Udinese",
-   "o1": 1.413,
-   "oX": 4.565,
-   "o2": 7.286,
+   "o1": 1.412,
+   "oX": 4.56,
+   "o2": 7.319,
    "best": {
     "1": {
      "odds": 1.46,
@@ -1052,7 +1256,7 @@
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "2.5": {
      "o": 1.756,
@@ -1062,7 +1266,7 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
+    "asOf": "2026-12-03T07:49:22Z",
     "o1": 1.45,
     "oX": 4.72,
     "o2": 7.43,
@@ -1074,16 +1278,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 1.35,
     "oX": 4.6,
     "o2": 6.75,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "liga2-sporting-gijon-granada-cf",
@@ -1091,9 +1293,9 @@
    "kickoff": "2026-12-06T17:30Z",
    "home": "Sporting Gijón",
    "away": "Granada CF",
-   "o1": 2.45,
-   "oX": 3.2,
-   "o2": 2.9
+   "o1": 2.3,
+   "oX": 3.3,
+   "o2": 3.2
   },
   {
    "id": "liga2-ad-ceuta-fc-albacete",
@@ -1101,9 +1303,9 @@
    "kickoff": "2026-12-06T17:30Z",
    "home": "AD Ceuta FC",
    "away": "Albacete",
-   "o1": 2.5,
+   "o1": 2.45,
    "oX": 3.5,
-   "o2": 2.7
+   "o2": 2.65
   },
   {
    "id": "liga-getafe-valencia",
@@ -1111,17 +1313,17 @@
    "kickoff": "2026-12-06T17:30Z",
    "home": "Getafe",
    "away": "Valencia",
-   "o1": 2.429,
-   "oX": 2.971,
-   "o2": 3.177,
+   "o1": 2.411,
+   "oX": 2.965,
+   "o2": 3.229,
    "best": {
     "1": {
-     "odds": 2.59,
+     "odds": 2.51,
      "book": "Pinnacle"
     },
     "2": {
-     "odds": 3.38,
-     "book": "1xBet"
+     "odds": 3.45,
+     "book": "Coolbet"
     },
     "X": {
      "odds": 3.16,
@@ -1129,7 +1331,7 @@
     }
    },
    "books": 17,
-   "referenceAt": "2026-12-02T07:47:45Z",
+   "referenceAt": "2026-12-03T07:45:59Z",
    "ou": {
     "1.5": {
      "o": 1.498,
@@ -1140,17 +1342,17 @@
      "u": 1.487
     },
     "2.0": {
-     "o": 2.0,
-     "u": 1.84
+     "o": 2.067,
+     "u": 1.817
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:53Z",
-    "o1": 2.59,
-    "oX": 2.97,
-    "o2": 3.26,
+    "asOf": "2026-12-03T07:48:36Z",
+    "o1": 2.51,
+    "oX": 2.96,
+    "o2": 3.4,
     "ou": {
      "2.0": {
       "o": 2.08,
@@ -1159,16 +1361,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:38Z",
+    "asOf": "2026-12-03T07:49:16Z",
     "o1": 2.3,
     "oX": 2.85,
     "o2": 2.95,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "por-estoril-vitoria-guimaraes",
@@ -1176,9 +1376,9 @@
    "kickoff": "2026-12-06T18:00Z",
    "home": "Estoril",
    "away": "Vitória Guimarães",
-   "o1": 3.5,
-   "oX": 3.6,
-   "o2": 2.0
+   "o1": 3.4,
+   "oX": 3.7,
+   "o2": 2.05
   },
   {
    "id": "rou-petrolul-univ-craiova",
@@ -1186,9 +1386,29 @@
    "kickoff": "2026-12-06T18:00Z",
    "home": "Petrolul",
    "away": "Univ. Craiova",
-   "o1": 5.5,
-   "oX": 4.3,
-   "o2": 1.52
+   "o1": 5.25,
+   "oX": 4.2,
+   "o2": 1.57
+  },
+  {
+   "id": "por2-benfica-b-lusitania-fc",
+   "league": "POR2",
+   "kickoff": "2026-12-06T18:00Z",
+   "home": "Benfica B",
+   "away": "Lusitania FC",
+   "o1": 2.45,
+   "oX": 3.3,
+   "o2": 2.7
+  },
+  {
+   "id": "por2-torreense-sporting-cp-b",
+   "league": "POR2",
+   "kickoff": "2026-12-06T18:00Z",
+   "home": "Torreense",
+   "away": "Sporting CP B",
+   "o1": 2.15,
+   "oX": 3.35,
+   "o2": 3.3
   },
   {
    "id": "sa-ac-milan-parma",
@@ -1196,13 +1416,13 @@
    "kickoff": "2026-12-06T19:45Z",
    "home": "AC Milan",
    "away": "Parma",
-   "o1": 1.21,
-   "oX": 6.455,
-   "o2": 12.821,
+   "o1": 1.204,
+   "oX": 6.552,
+   "o2": 12.98,
    "best": {
     "1": {
-     "odds": 1.26,
-     "book": "Unibet (NL)"
+     "odds": 1.25,
+     "book": "Unibet (SE)"
     },
     "2": {
      "odds": 14.8,
@@ -1214,15 +1434,15 @@
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-02T07:45:41Z",
+   "referenceAt": "2026-12-03T07:47:27Z",
    "ou": {
     "3.5": {
      "o": 2.316,
      "u": 1.584
     },
     "2.5": {
-     "o": 1.56,
-     "u": 2.356
+     "o": 1.551,
+     "u": 2.379
     },
     "3.0": {
      "o": 1.9,
@@ -1232,10 +1452,10 @@
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:10Z",
+    "asOf": "2026-12-03T07:49:22Z",
     "o1": 1.22,
-    "oX": 6.96,
-    "o2": 13.52,
+    "oX": 6.99,
+    "o2": 13.57,
     "ou": {
      "3.0": {
       "o": 1.91,
@@ -1244,16 +1464,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:50Z",
+    "asOf": "2026-12-03T07:49:11Z",
     "o1": 1.14,
     "oX": 6.75,
     "o2": 11.0,
     "ou": {}
-   },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "l1-marseille-nice",
@@ -1261,12 +1479,12 @@
    "kickoff": "2026-12-06T19:45Z",
    "home": "Marseille",
    "away": "Nice",
-   "o1": 1.912,
-   "oX": 3.866,
-   "o2": 3.577,
+   "o1": 1.918,
+   "oX": 3.87,
+   "o2": 3.563,
    "best": {
     "1": {
-     "odds": 1.98,
+     "odds": 1.99,
      "book": "Pinnacle"
     },
     "2": {
@@ -1279,46 +1497,44 @@
     }
    },
    "books": 19,
-   "referenceAt": "2026-12-02T07:47:18Z",
+   "referenceAt": "2026-12-03T07:45:46Z",
    "ou": {
     "3.0": {
-     "o": 1.817,
-     "u": 2.013
+     "o": 1.823,
+     "u": 2.01
     },
     "2.5": {
-     "o": 1.5,
-     "u": 2.563
+     "o": 1.507,
+     "u": 2.527
     },
     "3.5": {
-     "o": 2.31,
-     "u": 1.579
+     "o": 2.324,
+     "u": 1.583
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:49:13Z",
-    "o1": 1.98,
-    "oX": 4.03,
+    "asOf": "2026-12-03T07:49:23Z",
+    "o1": 1.99,
+    "oX": 4.01,
     "o2": 3.59,
     "ou": {
      "3.0": {
-      "o": 1.82,
-      "u": 2.08
+      "o": 1.85,
+      "u": 2.05
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:34Z",
+    "asOf": "2026-12-03T07:48:53Z",
     "o1": 1.84,
-    "oX": 3.7,
+    "oX": 3.75,
     "o2": 3.3,
     "ou": {}
-   },
-   "leagueTitle": "L1",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "liga2-girona-real-valladolid-cf",
@@ -1328,7 +1544,7 @@
    "away": "Real Valladolid CF",
    "o1": 1.71,
    "oX": 4.0,
-   "o2": 4.5
+   "o2": 4.75
   },
   {
    "id": "liga-atletico-madrid-real-betis",
@@ -1336,13 +1552,13 @@
    "kickoff": "2026-12-06T20:00Z",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "o1": 1.617,
-   "oX": 4.286,
-   "o2": 4.786,
+   "o1": 1.626,
+   "oX": 4.266,
+   "o2": 4.768,
    "best": {
     "1": {
-     "odds": 1.67,
-     "book": "Pinnacle"
+     "odds": 1.7,
+     "book": "Coolbet"
     },
     "2": {
      "odds": 5.18,
@@ -1354,7 +1570,7 @@
     }
    },
    "books": 16,
-   "referenceAt": "2026-12-02T07:47:45Z",
+   "referenceAt": "2026-12-03T07:45:59Z",
    "ou": {
     "3.5": {
      "o": 2.234,
@@ -1365,35 +1581,33 @@
      "u": 2.567
     },
     "3.0": {
-     "o": 1.82,
-     "u": 2.017
+     "o": 1.87,
+     "u": 2.0
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-02T07:48:53Z",
-    "o1": 1.67,
-    "oX": 4.39,
-    "o2": 4.82,
+    "asOf": "2026-12-03T07:48:36Z",
+    "o1": 1.68,
+    "oX": 4.36,
+    "o2": 4.78,
     "ou": {
      "3.0": {
-      "o": 1.87,
+      "o": 1.88,
       "u": 2.02
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:48:38Z",
-    "o1": 1.54,
-    "oX": 4.2,
-    "o2": 4.3,
+    "asOf": "2026-12-03T07:49:16Z",
+    "o1": 1.56,
+    "oX": 4.1,
+    "o2": 4.2,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "por-famalicao-academico-de-viseu",
@@ -1401,11 +1615,11 @@
    "kickoff": "2026-12-06T20:30Z",
    "home": "Famalicao",
    "away": "Académico de Viseu",
-   "o1": 1.9,
+   "o1": 1.95,
    "oX": 3.5,
-   "o2": 4.3
+   "o2": 4.1
   }
  ],
- "updatedAt": "2026-12-03T06:59:07.898359+00:00",
- "source": "Winamax France et archives des marchés"
+ "updatedAt": "2026-12-03T07:52:17Z",
+ "source": "The Odds API (moyenne des bookmakers européens)"
 }
