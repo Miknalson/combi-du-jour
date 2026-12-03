@@ -364,6 +364,37 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "simu-v1|2026-12-03|football",
+      "day": "2026-12-03",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-12-03T06:59:28.760Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-03T06:59:14.690626+00:00",
+          "partial": true,
+          "matches": 37
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-03T06:59:14.690626+00:00",
+          "partial": false,
+          "matches": 1
+        }
+      ]
     }
   ]
 }

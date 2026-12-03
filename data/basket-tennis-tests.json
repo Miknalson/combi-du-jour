@@ -152,7 +152,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5162,
@@ -178,7 +178,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         },
         {
           "id": "basket|basket-oddspapi-id1100013273719846|2026-12-03T01:00:00Z|1",
@@ -200,7 +201,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -212,6 +214,82 @@
           "updatedAt": "2026-12-02T07:52:08.808738+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 30
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-03T06:59:28.845Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-03|basket",
+      "day": "2026-12-03",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-03T06:59:28.845Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.6529999999999998,
+      "probability": 0.5187474416540879,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719848|2026-12-04T00:30:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273719848",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Miami Heat",
+          "away": "Washington Wizards",
+          "kickoff": "2026-12-04T00:30:00Z",
+          "date": "2026-12-04",
+          "code": "1",
+          "label": "Victoire Miami Heat",
+          "o": 1.14,
+          "p": 0.8328040503805483,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-03T06:59:22Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013273719850|2026-12-04T01:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273719850",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Chicago Bulls",
+          "away": "Cleveland Cavaliers",
+          "kickoff": "2026-12-04T01:00:00Z",
+          "date": "2026-12-04",
+          "code": "2",
+          "label": "Victoire Cleveland Cavaliers",
+          "o": 1.45,
+          "p": 0.6228925536769991,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-03T06:59:22Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-03T06:59:14.690626+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 19
         }
       ]
     }

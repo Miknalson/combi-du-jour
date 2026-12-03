@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
- "updatedAt": "2026-12-02T07:49:13Z",
- "source": "The Odds API (moyenne des bookmakers européens)",
+ "updatedAt": "2026-12-03T06:59:07.898359+00:00",
+ "source": "Winamax France et archives des marchés",
  "matches": [
   {
    "id": "swe-varbergs-bois-orgryte-is",
@@ -84,14 +84,49 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-02T07:49:05Z",
-    "o1": 1.68,
+    "asOf": "2026-12-03T06:59:18Z",
+    "o1": 1.66,
     "oX": 3.6,
-    "o2": 4.0,
-    "ou": {}
-   }
+    "o2": 4.2,
+    "ou": {
+     "3.5": {
+      "o": 2.7,
+      "u": 1.27,
+      "asOf": "2026-12-03T06:59:18Z",
+      "quoteSource": "oddspapi"
+     },
+     "1.5": {
+      "o": 1.2,
+      "u": 3.1,
+      "asOf": "2026-12-03T06:59:18Z",
+      "quoteSource": "oddspapi"
+     },
+     "4.5": {
+      "o": 5.2,
+      "u": 1.07,
+      "asOf": "2026-12-03T06:59:18Z",
+      "quoteSource": "oddspapi"
+     },
+     "0.5": {
+      "o": 1.02,
+      "u": 9.0,
+      "asOf": "2026-12-03T06:59:18Z",
+      "quoteSource": "oddspapi"
+     },
+     "2.5": {
+      "o": 1.7,
+      "u": 1.76,
+      "asOf": "2026-12-03T06:59:18Z",
+      "quoteSource": "oddspapi"
+     }
+    },
+    "quoteSource": "oddspapi"
+   },
+   "leagueTitle": "PL",
+   "gender": "unspecified"
   }
- ]
+ ],
+ "marketsUpdatedAt": "2026-12-03T06:59:14.690626+00:00"
 }
