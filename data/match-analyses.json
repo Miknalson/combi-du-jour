@@ -56101,7 +56101,7 @@
       "away": "Groningen",
       "kickoff": "2026-12-04T19:00Z",
       "league": "ERE",
-      "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+      "generatedAt": "2026-12-04T07:51:34.919418+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -56651,70 +56651,6 @@
           "asOf": "2026-12-04T07:00:30Z",
           "fresh": true,
           "book": "Winamax France"
-        },
-        {
-          "code": "O4.5",
-          "label": "Plus de 4.5 buts",
-          "odds": 3.5,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U4.5",
-          "label": "Moins de 4.5 buts",
-          "odds": 1.15,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O0.5",
-          "label": "Plus de 0.5 buts",
-          "odds": 1.01,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U0.5",
-          "label": "Moins de 0.5 buts",
-          "odds": 13.5,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O1.5",
-          "label": "Plus de 1.5 buts",
-          "odds": 1.11,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U1.5",
-          "label": "Moins de 1.5 buts",
-          "odds": 4.2,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O3.5",
-          "label": "Plus de 3.5 buts",
-          "odds": 2.0,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U3.5",
-          "label": "Moins de 3.5 buts",
-          "odds": 1.46,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
         }
       ],
       "revisions": [
@@ -57067,6 +57003,634 @@
           "probabilityAdjustment": null,
           "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
           "markets": []
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-2a3d703d5e40d16a",
+          "matchId": "2026-12-04T19:00:00+00:00|telstar|groningen",
+          "matchIds": [
+            "ere-sc-telstar-groningen"
+          ],
+          "home": "SC Telstar",
+          "away": "Groningen",
+          "kickoff": "2026-12-04T19:00Z",
+          "league": "ERE",
+          "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "réserves",
+          "refs": [],
+          "homeAnalysis": {
+            "name": "SC Telstar",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T15:30Z",
+                "league": "ERE",
+                "opponent": "Excelsior",
+                "opponentAliases": [
+                  "Excelsior",
+                  "Excelsior",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 1,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875537",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 5,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 4,
+                  "goalsFor": 4,
+                  "goalsAgainst": 18,
+                  "ppg": 0.6
+                }
+              },
+              {
+                "kickoff": "2026-11-07T15:30Z",
+                "league": "ERE",
+                "opponent": "Fortuna Sittard",
+                "opponentAliases": [
+                  "Fortuna Sittard",
+                  "Fortuna",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875555",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-01T13:30Z",
+                "league": "ERE",
+                "opponent": "FC Utrecht",
+                "opponentAliases": [
+                  "FC Utrecht",
+                  "FC Utrecht",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 4,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875558",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-27T19:00Z",
+                "league": "ned.cup",
+                "opponent": "Almere City",
+                "opponentAliases": [
+                  "Almere City",
+                  "Almere City",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401925225",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-23T18:00Z",
+                "league": "ERE",
+                "opponent": "Go Ahead Eagles",
+                "opponentAliases": [
+                  "Go Ahead Eagles",
+                  "Go Ahead Eagles",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875574",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 8,
+              "goalsAgainst": 10,
+              "ppg": 0.8
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 11,
+              "goalsAgainst": 12,
+              "ppg": 1.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-01T13:30Z",
+                "league": "ERE",
+                "opponent": "FC Utrecht",
+                "opponentAliases": [
+                  "FC Utrecht",
+                  "FC Utrecht",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 4,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875558",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-27T19:00Z",
+                "league": "ned.cup",
+                "opponent": "Almere City",
+                "opponentAliases": [
+                  "Almere City",
+                  "Almere City",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401925225",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-17T18:00Z",
+                "league": "ERE",
+                "opponent": "Feyenoord Rotterdam",
+                "opponentAliases": [
+                  "Feyenoord Rotterdam",
+                  "Feyenoord",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875580",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-11T12:30Z",
+                "league": "ERE",
+                "opponent": "ADO Den Haag",
+                "opponentAliases": [
+                  "ADO Den Haag",
+                  "ADO Den Haag",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875585",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-06T12:30Z",
+                "league": "ERE",
+                "opponent": "SC Cambuur",
+                "opponentAliases": [
+                  "SC Cambuur",
+                  "Cambuur",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875614",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 13,
+              "wins": 2,
+              "draws": 4,
+              "losses": 7,
+              "goalsFor": 18,
+              "goalsAgainst": 26,
+              "ppg": 0.7692307692307693
+            },
+            "restHours": 147.5,
+            "conflictingMatches": 1,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "Groningen",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-27T19:00Z",
+                "league": "ERE",
+                "opponent": "Willem II",
+                "opponentAliases": [
+                  "Willem II",
+                  "Willem II",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875536",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T20:00Z",
+                "league": "ERE",
+                "opponent": "Heerenveen",
+                "opponentAliases": [
+                  "Heerenveen",
+                  "Heerenveen",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875546",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-08T15:45Z",
+                "league": "ERE",
+                "opponent": "AZ Alkmaar",
+                "opponentAliases": [
+                  "AZ Alkmaar",
+                  "AZ Alkmaar",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875548",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-01T15:45Z",
+                "league": "ERE",
+                "opponent": "Sparta Rotterdam",
+                "opponentAliases": [
+                  "Sparta Rotterdam",
+                  "Sparta",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875557",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-29T20:00Z",
+                "league": "ned.cup",
+                "opponent": "FC Emmen",
+                "opponentAliases": [
+                  "FC Emmen",
+                  "Emmen",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 0,
+                "conceded": 2,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401925237",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 7,
+              "goalsAgainst": 13,
+              "ppg": 0.2
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 12,
+              "goalsAgainst": 13,
+              "ppg": 1.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-08T15:45Z",
+                "league": "ERE",
+                "opponent": "AZ Alkmaar",
+                "opponentAliases": [
+                  "AZ Alkmaar",
+                  "AZ Alkmaar",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 4,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875548",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-25T13:30Z",
+                "league": "ERE",
+                "opponent": "NEC Nijmegen",
+                "opponentAliases": [
+                  "NEC Nijmegen",
+                  "NEC",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875569",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-11T14:45Z",
+                "league": "ERE",
+                "opponent": "Excelsior",
+                "opponentAliases": [
+                  "Excelsior",
+                  "Excelsior",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 5,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875584",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-12T16:45Z",
+                "league": "ERE",
+                "opponent": "Go Ahead Eagles",
+                "opponentAliases": [
+                  "Go Ahead Eagles",
+                  "Go Ahead Eagles",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875609",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-08-23T12:30Z",
+                "league": "ERE",
+                "opponent": "PSV Eindhoven",
+                "opponentAliases": [
+                  "PSV Eindhoven",
+                  "PSV",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 5,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875632",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 14,
+              "wins": 4,
+              "draws": 4,
+              "losses": 6,
+              "goalsFor": 31,
+              "goalsAgainst": 32,
+              "ppg": 1.1428571428571428
+            },
+            "restHours": 168.0,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "douteux",
+            "reason": "BTTS fragilisé: Telstar a son meilleur buteur Owusu incertain; Groningen a 3 absents confirmés.",
+            "absents": [
+              "Tyrone Owusu (incertain, pas apte)",
+              "Rojendro Oudsten (incertain, pas apte)",
+              "Jelani Seedorf (incertain/blessé)",
+              "Travis Hernes (blessé)",
+              "Malcolm Jeng (blessé jambe)",
+              "Rijk Janse (ligament croisé)"
+            ],
+            "sources": [
+              "https://opstellingvandaag.nl/eredivisie/telstar/blessures/",
+              "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-groningen-prediction-team-news-lineups_610346.html",
+              "https://www.btfstats.com/match-preview%2C2026%2Ctelstar%2Cfc-groningen%2C2026-12-04"
+            ],
+            "checkedAt": "2026-12-04T07:00:39.510Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Les deux équipes marquent : Oui"
+          },
+          "warnings": [
+            "SC Telstar : 3 défaites sur les cinq dernières rencontres connues.",
+            "SC Telstar : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "SC Telstar : résultats contradictoires ou identités ambiguës exclus.",
+            "Groningen : 4 défaites sur les cinq dernières rencontres connues.",
+            "Groningen : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+            "Alerte d’actualité : BTTS fragilisé: Telstar a son meilleur buteur Owusu incertain; Groningen a 3 absents confirmés."
+          ],
+          "conclusion": "Réserves identifiées : examiner les faits ci-dessous avant de retenir cette sélection.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "O2.5",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.44,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U2.5",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.1,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "1",
+              "label": "Victoire SC Telstar",
+              "odds": 2.7,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire Groningen",
+              "odds": 2.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.55,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_Y",
+              "label": "Les deux équipes marquent",
+              "odds": 1.4,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_N",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 2.2,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O4.5",
+              "label": "Plus de 4.5 buts",
+              "odds": 3.5,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U4.5",
+              "label": "Moins de 4.5 buts",
+              "odds": 1.15,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O0.5",
+              "label": "Plus de 0.5 buts",
+              "odds": 1.01,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U0.5",
+              "label": "Moins de 0.5 buts",
+              "odds": 13.5,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O1.5",
+              "label": "Plus de 1.5 buts",
+              "odds": 1.11,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U1.5",
+              "label": "Moins de 1.5 buts",
+              "odds": 4.2,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O3.5",
+              "label": "Plus de 3.5 buts",
+              "odds": 2.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U3.5",
+              "label": "Moins de 3.5 buts",
+              "odds": 1.46,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -57424,7 +57988,7 @@
       "away": "SC Paderborn",
       "kickoff": "2026-12-04T19:30Z",
       "league": "BL",
-      "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+      "generatedAt": "2026-12-04T07:51:34.919418+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -57434,54 +57998,41 @@
         "name": "Bayern Munich",
         "lastFive": [
           {
-            "kickoff": "2026-11-28T14:30Z",
-            "league": "BL",
-            "opponent": "Hamburger SV",
+            "kickoff": "2026-12-01T19:45Z",
+            "league": "ger.dfb_pokal",
+            "opponent": "Hertha Berlin",
             "opponentAliases": [
-              "Hamburger SV"
+              "Hertha Berlin",
+              "Hertha",
+              ""
             ],
-            "venue": "away",
-            "scored": 0,
-            "conceded": 0,
-            "result": "N",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
-            "observedAt": null,
-            "availabilityKnown": false,
+            "venue": "home",
+            "scored": 6,
+            "conceded": 1,
+            "result": "V",
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932935",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true,
             "opponentBeforeMatch": null
           },
           {
-            "kickoff": "2026-11-25T20:00:00Z",
+            "kickoff": "2026-11-25T20:00Z",
             "league": "UCL",
             "opponent": "Lille",
             "opponentAliases": [
-              "Lille"
+              "Lille",
+              "Lille",
+              ""
             ],
             "venue": "away",
             "scored": 1,
             "conceded": 2,
             "result": "D",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-25.json",
-            "observedAt": null,
-            "availabilityKnown": false,
-            "opponentBeforeMatch": null
-          },
-          {
-            "kickoff": "2026-11-20T19:30Z",
-            "league": "BL",
-            "opponent": "1. FC Köln",
-            "opponentAliases": [
-              "1. FC Köln"
-            ],
-            "venue": "home",
-            "scored": 1,
-            "conceded": 1,
-            "result": "N",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
-            "observedAt": null,
-            "availabilityKnown": false,
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915377",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true,
             "opponentBeforeMatch": null
           },
           {
@@ -57502,73 +58053,116 @@
             "opponentBeforeMatch": null
           },
           {
-            "kickoff": "2026-11-07T14:30Z",
-            "league": "BL",
-            "opponent": "FSV Mainz 05",
+            "kickoff": "2026-11-03T20:00Z",
+            "league": "UCL",
+            "opponent": "Atlético Madrid",
             "opponentAliases": [
-              "FSV Mainz 05"
+              "Atlético Madrid",
+              "Atlético",
+              ""
             ],
             "venue": "away",
             "scored": 2,
-            "conceded": 1,
+            "conceded": 0,
             "result": "V",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
-            "observedAt": null,
-            "availabilityKnown": false,
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915386",
+            "observedAt": "2026-12-02T02:05:01.291033+00:00",
+            "availabilityKnown": true,
             "opponentBeforeMatch": null
-          }
-        ],
-        "form": {
-          "matches": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "goalsFor": 8,
-          "goalsAgainst": 4,
-          "ppg": 1.6
-        },
-        "venueForm": {
-          "matches": 3,
-          "wins": 0,
-          "draws": 3,
-          "losses": 0,
-          "goalsFor": 5,
-          "goalsAgainst": 5,
-          "ppg": 1.0
-        },
-        "venueMatches": [
-          {
-            "kickoff": "2026-11-20T19:30Z",
-            "league": "BL",
-            "opponent": "1. FC Köln",
-            "opponentAliases": [
-              "1. FC Köln"
-            ],
-            "venue": "home",
-            "scored": 1,
-            "conceded": 1,
-            "result": "N",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
-            "observedAt": null,
-            "availabilityKnown": false
           },
           {
             "kickoff": "2026-10-31T17:30Z",
             "league": "BL",
             "opponent": "Borussia Dortmund",
             "opponentAliases": [
-              "Borussia Dortmund"
+              "Borussia Dortmund",
+              "Dortmund",
+              ""
             ],
             "venue": "home",
             "scored": 2,
             "conceded": 2,
             "result": "N",
-            "source": "Historique de l’application",
-            "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json",
-            "observedAt": null,
-            "availabilityKnown": false
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884754",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true,
+            "opponentBeforeMatch": null
+          }
+        ],
+        "form": {
+          "matches": 5,
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "goalsFor": 15,
+          "goalsAgainst": 5,
+          "ppg": 2.0
+        },
+        "venueForm": {
+          "matches": 5,
+          "wins": 3,
+          "draws": 2,
+          "losses": 0,
+          "goalsFor": 22,
+          "goalsAgainst": 7,
+          "ppg": 2.2
+        },
+        "venueMatches": [
+          {
+            "kickoff": "2026-12-01T19:45Z",
+            "league": "ger.dfb_pokal",
+            "opponent": "Hertha Berlin",
+            "opponentAliases": [
+              "Hertha Berlin",
+              "Hertha",
+              ""
+            ],
+            "venue": "home",
+            "scored": 6,
+            "conceded": 1,
+            "result": "V",
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401932935",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true
+          },
+          {
+            "kickoff": "2026-10-31T17:30Z",
+            "league": "BL",
+            "opponent": "Borussia Dortmund",
+            "opponentAliases": [
+              "Borussia Dortmund",
+              "Dortmund",
+              ""
+            ],
+            "venue": "home",
+            "scored": 2,
+            "conceded": 2,
+            "result": "N",
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884754",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true
+          },
+          {
+            "kickoff": "2026-10-28T19:45Z",
+            "league": "ger.dfb_pokal",
+            "opponent": "1. FC Magdeburg",
+            "opponentAliases": [
+              "1. FC Magdeburg",
+              "Magdeburg",
+              ""
+            ],
+            "venue": "home",
+            "scored": 6,
+            "conceded": 1,
+            "result": "V",
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401917035",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true
           },
           {
             "kickoff": "2026-10-21T19:00Z",
@@ -57587,19 +58181,37 @@
             "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915312",
             "observedAt": "2026-12-03T13:16:49.494246+00:00",
             "availabilityKnown": true
+          },
+          {
+            "kickoff": "2026-10-17T16:30Z",
+            "league": "BL",
+            "opponent": "RB Leipzig",
+            "opponentAliases": [
+              "RB Leipzig",
+              "RB Leipzig",
+              ""
+            ],
+            "venue": "home",
+            "scored": 6,
+            "conceded": 1,
+            "result": "V",
+            "source": "ESPN",
+            "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401884772",
+            "observedAt": "2026-12-04T07:51:34.919418+00:00",
+            "availabilityKnown": true
           }
         ],
         "competitionForm": {
-          "matches": 5,
-          "wins": 2,
+          "matches": 8,
+          "wins": 5,
           "draws": 3,
           "losses": 0,
-          "goalsFor": 8,
-          "goalsAgainst": 5,
-          "ppg": 1.8
+          "goalsFor": 27,
+          "goalsAgainst": 8,
+          "ppg": 2.25
         },
-        "restHours": 149.0,
-        "conflictingMatches": 0,
+        "restHours": 71.75,
+        "conflictingMatches": 3,
         "coverage": "au moins cinq rencontres retrouvées",
         "xG": null,
         "xGStatus": "Non collectés : aucune statistique inventée"
@@ -57622,7 +58234,15 @@
             "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
             "observedAt": "2026-11-28T18:51:07.613572+00:00",
             "availabilityKnown": true,
-            "opponentBeforeMatch": null
+            "opponentBeforeMatch": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 3,
+              "losses": 2,
+              "goalsFor": 1,
+              "goalsAgainst": 4,
+              "ppg": 0.6
+            }
           },
           {
             "kickoff": "2026-11-21T14:30Z",
@@ -57784,6 +58404,8 @@
         "pick": "Victoire Bayern Munich"
       },
       "warnings": [
+        "Bayern Munich : moins de 72 h entre les coups d’envoi.",
+        "Bayern Munich : résultats contradictoires ou identités ambiguës exclus.",
         "Alerte d’actualité : Bayern très diminué: Kane, Musiala, Neuer et Kimmich absents, plusieurs titulaires touchés."
       ],
       "conclusion": "Réserves identifiées : examiner les faits ci-dessous avant de retenir cette sélection.",
@@ -57842,54 +58464,6 @@
           "code": "BTTS_N",
           "label": "Les deux équipes ne marquent pas toutes les deux",
           "odds": 1.98,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O1.5",
-          "label": "Plus de 1.5 buts",
-          "odds": 1.02,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U1.5",
-          "label": "Moins de 1.5 buts",
-          "odds": 9.0,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O4.5",
-          "label": "Plus de 4.5 buts",
-          "odds": 1.94,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U4.5",
-          "label": "Moins de 4.5 buts",
-          "odds": 1.54,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O3.5",
-          "label": "Plus de 3.5 buts",
-          "odds": 1.42,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U3.5",
-          "label": "Moins de 3.5 buts",
-          "odds": 2.1,
           "asOf": "2026-12-04T07:00:30Z",
           "fresh": true,
           "book": "Winamax France"
@@ -58259,6 +58833,489 @@
           "probabilityAdjustment": null,
           "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
           "markets": []
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-21790dbc6d3e0359",
+          "matchId": "2026-12-04T19:30:00+00:00|bayernmunich|paderborn",
+          "matchIds": [
+            "bl-bayern-munich-sc-paderborn"
+          ],
+          "home": "Bayern Munich",
+          "away": "SC Paderborn",
+          "kickoff": "2026-12-04T19:30Z",
+          "league": "BL",
+          "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "réserves",
+          "refs": [],
+          "homeAnalysis": {
+            "name": "Bayern Munich",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T14:30Z",
+                "league": "BL",
+                "opponent": "Hamburger SV",
+                "opponentAliases": [
+                  "Hamburger SV"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-25T20:00:00Z",
+                "league": "UCL",
+                "opponent": "Lille",
+                "opponentAliases": [
+                  "Lille"
+                ],
+                "venue": "away",
+                "scored": 1,
+                "conceded": 2,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-25.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-20T19:30Z",
+                "league": "BL",
+                "opponent": "1. FC Köln",
+                "opponentAliases": [
+                  "1. FC Köln"
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-19T17:45Z",
+                "league": "UWCL",
+                "opponent": "Austria Vienna W",
+                "opponentAliases": [
+                  "Austria Vienna W"
+                ],
+                "venue": "away",
+                "scored": 4,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-19.json",
+                "observedAt": "2026-11-20T14:47:43.497445+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-07T14:30Z",
+                "league": "BL",
+                "opponent": "FSV Mainz 05",
+                "opponentAliases": [
+                  "FSV Mainz 05"
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 4,
+              "ppg": 1.6
+            },
+            "venueForm": {
+              "matches": 3,
+              "wins": 0,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 5,
+              "goalsAgainst": 5,
+              "ppg": 1.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-20T19:30Z",
+                "league": "BL",
+                "opponent": "1. FC Köln",
+                "opponentAliases": [
+                  "1. FC Köln"
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-31T17:30Z",
+                "league": "BL",
+                "opponent": "Borussia Dortmund",
+                "opponentAliases": [
+                  "Borussia Dortmund"
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-21T19:00Z",
+                "league": "UCL",
+                "opponent": "Arsenal",
+                "opponentAliases": [
+                  "Arsenal",
+                  "Arsenal",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915312",
+                "observedAt": "2026-12-03T13:16:49.494246+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 5,
+              "ppg": 1.8
+            },
+            "restHours": 149.0,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "SC Paderborn",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-28T14:30Z",
+                "league": "BL",
+                "opponent": "FC Schalke 04",
+                "opponentAliases": [
+                  "FC Schalke 04"
+                ],
+                "venue": "home",
+                "scored": 8,
+                "conceded": 1,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
+                "observedAt": "2026-11-28T18:51:07.613572+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T14:30Z",
+                "league": "BL",
+                "opponent": "Bayer Leverkusen",
+                "opponentAliases": [
+                  "Bayer Leverkusen"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-21.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-07T14:30Z",
+                "league": "BL",
+                "opponent": "Eintracht Frankfurt",
+                "opponentAliases": [
+                  "Eintracht Frankfurt"
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-31T14:30Z",
+                "league": "BL",
+                "opponent": "Borussia Monchengladbach",
+                "opponentAliases": [
+                  "Borussia Monchengladbach"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-24T13:30Z",
+                "league": "BL",
+                "opponent": "Hamburger SV",
+                "opponentAliases": [
+                  "Hamburger SV"
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 0,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-24.json",
+                "observedAt": null,
+                "availabilityKnown": false,
+                "opponentBeforeMatch": null
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 11,
+              "goalsAgainst": 7,
+              "ppg": 1.6
+            },
+            "venueForm": {
+              "matches": 2,
+              "wins": 0,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 0,
+              "goalsAgainst": 4,
+              "ppg": 0.5
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-21T14:30Z",
+                "league": "BL",
+                "opponent": "Bayer Leverkusen",
+                "opponentAliases": [
+                  "Bayer Leverkusen"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 4,
+                "result": "D",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-21.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              },
+              {
+                "kickoff": "2026-10-31T14:30Z",
+                "league": "BL",
+                "opponent": "Borussia Monchengladbach",
+                "opponentAliases": [
+                  "Borussia Monchengladbach"
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json",
+                "observedAt": null,
+                "availabilityKnown": false
+              }
+            ],
+            "competitionForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 11,
+              "goalsAgainst": 7,
+              "ppg": 1.6
+            },
+            "restHours": 149.0,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "douteux",
+            "reason": "Bayern très diminué: Kane, Musiala, Neuer et Kimmich absents, plusieurs titulaires touchés.",
+            "absents": [
+              "Harry Kane (blessé)",
+              "Jamal Musiala (blessé)",
+              "Manuel Neuer (blessé)",
+              "Joshua Kimmich (suspendu)",
+              "Konrad Laimer (blessé)",
+              "Alphonso Davies (blessé)",
+              "Serge Gnabry (blessé/incertain)",
+              "Ibrahim Saibari (blessé)"
+            ],
+            "sources": [
+              "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+              "https://www.coteur.com/match/pronostic-bayern-munich-sc-paderborn-07-1618288",
+              "https://www.tufutbolero.com/fr/actualites/bayern-paderborn-en-bundesliga-le-bayern-prive-de-huit-80276a"
+            ],
+            "checkedAt": "2026-12-04T07:00:39.510Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Victoire Bayern Munich"
+          },
+          "warnings": [
+            "Alerte d’actualité : Bayern très diminué: Kane, Musiala, Neuer et Kimmich absents, plusieurs titulaires touchés."
+          ],
+          "conclusion": "Réserves identifiées : examiner les faits ci-dessous avant de retenir cette sélection.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "1",
+              "label": "Victoire Bayern Munich",
+              "odds": 1.12,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire SC Paderborn",
+              "odds": 10.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 9.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O2.5",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.13,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U2.5",
+              "label": "Moins de 2,5 buts",
+              "odds": 3.75,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_Y",
+              "label": "Les deux équipes marquent",
+              "odds": 1.52,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_N",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.98,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O1.5",
+              "label": "Plus de 1.5 buts",
+              "odds": 1.02,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U1.5",
+              "label": "Moins de 1.5 buts",
+              "odds": 9.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O4.5",
+              "label": "Plus de 4.5 buts",
+              "odds": 1.94,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U4.5",
+              "label": "Moins de 4.5 buts",
+              "odds": 1.54,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O3.5",
+              "label": "Plus de 3.5 buts",
+              "odds": 1.42,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U3.5",
+              "label": "Moins de 3.5 buts",
+              "odds": 2.1,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -58273,7 +59330,7 @@
       "away": "AS Roma",
       "kickoff": "2026-12-04T19:45Z",
       "league": "SA",
-      "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+      "generatedAt": "2026-12-04T07:51:34.919418+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -58849,70 +59906,6 @@
           "asOf": "2026-12-04T07:00:30Z",
           "fresh": true,
           "book": "Winamax France"
-        },
-        {
-          "code": "O3.5",
-          "label": "Plus de 3.5 buts",
-          "odds": 2.6,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U3.5",
-          "label": "Moins de 3.5 buts",
-          "odds": 1.28,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O4.5",
-          "label": "Plus de 4.5 buts",
-          "odds": 5.0,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U4.5",
-          "label": "Moins de 4.5 buts",
-          "odds": 1.08,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O0.5",
-          "label": "Plus de 0.5 buts",
-          "odds": 1.02,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U0.5",
-          "label": "Moins de 0.5 buts",
-          "odds": 9.5,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "O1.5",
-          "label": "Plus de 1.5 buts",
-          "odds": 1.2,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
-        },
-        {
-          "code": "U1.5",
-          "label": "Moins de 1.5 buts",
-          "odds": 3.1,
-          "asOf": "2026-12-04T07:00:30Z",
-          "fresh": true,
-          "book": "Winamax France"
         }
       ],
       "revisions": [
@@ -59354,6 +60347,660 @@
           "probabilityAdjustment": null,
           "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
           "markets": []
+        },
+        {
+          "schemaVersion": 1,
+          "id": "context-e319a88c1b6238b5",
+          "matchId": "sa-bologna-as-roma",
+          "matchIds": [
+            "sa-bologna-as-roma"
+          ],
+          "home": "Bologna",
+          "away": "AS Roma",
+          "kickoff": "2026-12-04T19:45Z",
+          "league": "SA",
+          "generatedAt": "2026-12-04T07:01:50.708106+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "status": "documentée",
+          "refs": [
+            {
+              "id": "simu-v1|2026-12-04|football",
+              "method": "simu",
+              "createdAt": "2026-12-04T07:01:50.077Z",
+              "label": "Handicap Bologna +2,5"
+            }
+          ],
+          "homeAnalysis": {
+            "name": "Bologna",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-27T19:45Z",
+                "league": "SA",
+                "opponent": "Venezia",
+                "opponentAliases": [
+                  "Venezia",
+                  "Venezia",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 0,
+                "conceded": 0,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875004",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 7,
+                  "goalsFor": 3,
+                  "goalsAgainst": 16,
+                  "ppg": 0.375
+                }
+              },
+              {
+                "kickoff": "2026-11-22T14:00Z",
+                "league": "SA",
+                "opponent": "Udinese",
+                "opponentAliases": [
+                  "Udinese",
+                  "Udinese",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875047",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 6,
+                  "wins": 0,
+                  "draws": 1,
+                  "losses": 5,
+                  "goalsFor": 3,
+                  "goalsAgainst": 13,
+                  "ppg": 0.16666666666666666
+                }
+              },
+              {
+                "kickoff": "2026-11-07T17:00Z",
+                "league": "SA",
+                "opponent": "Parma",
+                "opponentAliases": [
+                  "Parma",
+                  "Parma",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874974",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-31T14:00Z",
+                "league": "SA",
+                "opponent": "Monza",
+                "opponentAliases": [
+                  "Monza",
+                  "Monza",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874798",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-10-28T17:30Z",
+                "league": "SA",
+                "opponent": "AC Milan",
+                "opponentAliases": [
+                  "AC Milan",
+                  "Milan",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 4,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874993",
+                "observedAt": "2026-12-01T06:00:19.175503+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 8,
+                  "wins": 5,
+                  "draws": 3,
+                  "losses": 0,
+                  "goalsFor": 16,
+                  "goalsAgainst": 7,
+                  "ppg": 2.25
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 2.2
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.2
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-22T14:00Z",
+                "league": "SA",
+                "opponent": "Udinese",
+                "opponentAliases": [
+                  "Udinese",
+                  "Udinese",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875047",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T14:00Z",
+                "league": "SA",
+                "opponent": "Monza",
+                "opponentAliases": [
+                  "Monza",
+                  "Monza",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874798",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-17T16:00Z",
+                "league": "SA",
+                "opponent": "Internazionale",
+                "opponentAliases": [
+                  "Internazionale",
+                  "Inter Milan",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874953",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-19T13:00Z",
+                "league": "SA",
+                "opponent": "Torino",
+                "opponentAliases": [
+                  "Torino",
+                  "Torino",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 1,
+                "conceded": 1,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874767",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-09-06T16:00Z",
+                "league": "SA",
+                "opponent": "Sassuolo",
+                "opponentAliases": [
+                  "Sassuolo",
+                  "Sassuolo",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874751",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 13,
+              "wins": 5,
+              "draws": 4,
+              "losses": 4,
+              "goalsFor": 17,
+              "goalsAgainst": 15,
+              "ppg": 1.4615384615384615
+            },
+            "restHours": 168.0,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "awayAnalysis": {
+            "name": "AS Roma",
+            "lastFive": [
+              {
+                "kickoff": "2026-11-29T17:00Z",
+                "league": "SA",
+                "opponent": "Monza",
+                "opponentAliases": [
+                  "Monza",
+                  "Monza",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 4,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874769",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 6,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 4,
+                  "goalsFor": 13,
+                  "goalsAgainst": 12,
+                  "ppg": 1.0
+                }
+              },
+              {
+                "kickoff": "2026-11-25T20:00Z",
+                "league": "UCL",
+                "opponent": "Paris Saint-Germain",
+                "opponentAliases": [
+                  "Paris Saint-Germain",
+                  "PSG",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915374",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-21T17:00Z",
+                "league": "SA",
+                "opponent": "Parma",
+                "opponentAliases": [
+                  "Parma",
+                  "Parma",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 5,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874967",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-19T20:00Z",
+                "league": "UWCL",
+                "opponent": "SL Benfica W",
+                "opponentAliases": [
+                  "SL Benfica W"
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-19.json",
+                "observedAt": "2026-11-20T14:47:43.497445+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": null
+              },
+              {
+                "kickoff": "2026-11-07T19:45Z",
+                "league": "SA",
+                "opponent": "Sassuolo",
+                "opponentAliases": [
+                  "Sassuolo",
+                  "Sassuolo",
+                  ""
+                ],
+                "venue": "home",
+                "scored": 3,
+                "conceded": 0,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874803",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true,
+                "opponentBeforeMatch": {
+                  "matches": 6,
+                  "wins": 0,
+                  "draws": 2,
+                  "losses": 4,
+                  "goalsFor": 8,
+                  "goalsAgainst": 17,
+                  "ppg": 0.3333333333333333
+                }
+              }
+            ],
+            "form": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 17,
+              "goalsAgainst": 5,
+              "ppg": 2.6
+            },
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 17,
+              "goalsAgainst": 10,
+              "ppg": 2.0
+            },
+            "venueMatches": [
+              {
+                "kickoff": "2026-11-25T20:00Z",
+                "league": "UCL",
+                "opponent": "Paris Saint-Germain",
+                "opponentAliases": [
+                  "Paris Saint-Germain",
+                  "PSG",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 2,
+                "result": "N",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915374",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-21T17:00Z",
+                "league": "SA",
+                "opponent": "Parma",
+                "opponentAliases": [
+                  "Parma",
+                  "Parma",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 5,
+                "conceded": 1,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874967",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-19T20:00Z",
+                "league": "UWCL",
+                "opponent": "SL Benfica W",
+                "opponentAliases": [
+                  "SL Benfica W"
+                ],
+                "venue": "away",
+                "scored": 3,
+                "conceded": 2,
+                "result": "V",
+                "source": "Historique de l’application",
+                "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-19.json",
+                "observedAt": "2026-11-20T14:47:43.497445+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-11-03T20:00Z",
+                "league": "UCL",
+                "opponent": "Manchester United",
+                "opponentAliases": [
+                  "Manchester United",
+                  "Man Utd",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 2,
+                "conceded": 3,
+                "result": "D",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915308",
+                "observedAt": "2026-12-03T22:10:37.094266+00:00",
+                "availabilityKnown": true
+              },
+              {
+                "kickoff": "2026-10-31T17:00Z",
+                "league": "SA",
+                "opponent": "Udinese",
+                "opponentAliases": [
+                  "Udinese",
+                  "Udinese",
+                  ""
+                ],
+                "venue": "away",
+                "scored": 5,
+                "conceded": 2,
+                "result": "V",
+                "source": "ESPN",
+                "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874990",
+                "observedAt": "2026-12-04T07:01:50.708106+00:00",
+                "availabilityKnown": true
+              }
+            ],
+            "competitionForm": {
+              "matches": 13,
+              "wins": 10,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 40,
+              "goalsAgainst": 11,
+              "ppg": 2.5384615384615383
+            },
+            "restHours": 122.75,
+            "conflictingMatches": 0,
+            "coverage": "au moins cinq rencontres retrouvées",
+            "xG": null,
+            "xGStatus": "Non collectés : aucune statistique inventée"
+          },
+          "news": {
+            "verdict": "ok",
+            "reason": "Deux absents côté Roma; Koné et Malen, incertains, sont convoqués.",
+            "absents": [
+              "Lorenzo Pellegrini (blessé)",
+              "Devyne Rensch (blessé)"
+            ],
+            "sources": [
+              "https://forzalupi.it/indisponibili/",
+              "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/03-153015121/i_convocati_di_gasperini_per_bologna-roma_la_decisione_su_kone_e_malen",
+              "https://sport.sky.it/calcio/serie-a/2026/12/03/bologna-roma-probabili-formazioni-14-giornata"
+            ],
+            "checkedAt": "2026-12-04T07:00:39.510Z",
+            "usable": true,
+            "officialLineup": false,
+            "pick": "Victoire AS Roma"
+          },
+          "warnings": [
+            "Bologna : a encaissé dans au moins quatre des cinq dernières rencontres connues."
+          ],
+          "conclusion": "Contexte documenté, sans garantie ni validation de rentabilité.",
+          "probabilityAdjustment": null,
+          "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+          "markets": [
+            {
+              "code": "O2.5",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.68,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U2.5",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.78,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "1",
+              "label": "Victoire Bologna",
+              "odds": 4.3,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "2",
+              "label": "Victoire AS Roma",
+              "odds": 1.62,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "X",
+              "label": "Match nul",
+              "odds": 3.75,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_Y",
+              "label": "Les deux équipes marquent",
+              "odds": 1.68,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "BTTS_N",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.76,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O3.5",
+              "label": "Plus de 3.5 buts",
+              "odds": 2.6,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U3.5",
+              "label": "Moins de 3.5 buts",
+              "odds": 1.28,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O4.5",
+              "label": "Plus de 4.5 buts",
+              "odds": 5.0,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U4.5",
+              "label": "Moins de 4.5 buts",
+              "odds": 1.08,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O0.5",
+              "label": "Plus de 0.5 buts",
+              "odds": 1.02,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U0.5",
+              "label": "Moins de 0.5 buts",
+              "odds": 9.5,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "O1.5",
+              "label": "Plus de 1.5 buts",
+              "odds": 1.2,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            },
+            {
+              "code": "U1.5",
+              "label": "Moins de 1.5 buts",
+              "odds": 3.1,
+              "asOf": "2026-12-04T07:00:30Z",
+              "fresh": true,
+              "book": "Winamax France"
+            }
+          ]
         }
       ]
     },
@@ -60111,5 +61758,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-04T07:01:50.708106+00:00"
+  "updatedAt": "2026-12-04T07:51:34.919418+00:00"
 }
