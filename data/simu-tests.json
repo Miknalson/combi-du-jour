@@ -395,6 +395,83 @@
           "matches": 1
         }
       ]
+    },
+    {
+      "id": "simu-v1|2026-12-04|football",
+      "day": "2026-12-04",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-12-04T07:01:50.077Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.052,
+      "probability": 0.4376012110235438,
+      "legs": [
+        {
+          "matchId": "l2-dijon-sochaux",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "L2",
+          "home": "Dijon",
+          "away": "Sochaux",
+          "kickoff": "2026-12-04T19:00Z",
+          "date": "2026-12-04",
+          "bookKey": "winamax_fr",
+          "id": "football|l2-dijon-sochaux|2026-12-04T19:00Z|1",
+          "code": "1",
+          "label": "Victoire Dijon",
+          "o": 1.8,
+          "p": 0.5171375690208236,
+          "est": false,
+          "asOf": "2026-12-04T07:00:28Z",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "matchId": "sa-bologna-as-roma",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "SA",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "kickoff": "2026-12-04T19:45Z",
+          "date": "2026-12-04",
+          "bookKey": "winamax_fr",
+          "id": "football|sa-bologna-as-roma|2026-12-04T19:45Z|H1+2.5",
+          "code": "H1+2.5",
+          "label": "Handicap Bologna +2,5",
+          "o": 1.14,
+          "p": 0.8461988399955581,
+          "est": true,
+          "asOf": "2026-12-04T07:00:30Z",
+          "marketFamily": "handicap",
+          "marketLine": 2.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        }
+      ],
+      "oddsNote": "handicaps à cote estimée (≈), à vérifier chez Winamax",
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-04T07:00:26.095096+00:00",
+          "partial": true,
+          "matches": 63
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-04T07:00:26.095096+00:00",
+          "partial": false,
+          "matches": 8
+        }
+      ]
     }
   ]
 }
