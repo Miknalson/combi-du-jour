@@ -473,6 +473,83 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "simu-v1|2026-12-05|football",
+      "day": "2026-12-05",
+      "method": "simu",
+      "sport": "football",
+      "version": "simu-v1",
+      "createdAt": "2026-12-05T07:54:40.687Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.0016,
+      "probability": 0.45474236385204597,
+      "legs": [
+        {
+          "matchId": "cha-cardiff-city-lincoln-city",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "CHA",
+          "home": "Cardiff City",
+          "away": "Lincoln City",
+          "kickoff": "2026-12-05T15:00Z",
+          "date": "2026-12-05",
+          "bookKey": "winamax_fr",
+          "id": "football|cha-cardiff-city-lincoln-city|2026-12-05T15:00Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap Lincoln City +1,5",
+          "o": 1.44,
+          "p": 0.6609311463823219,
+          "est": true,
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        },
+        {
+          "matchId": "cha-wolverhampton-wanderers-southampton",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "CHA",
+          "home": "Wolverhampton Wanderers",
+          "away": "Southampton",
+          "kickoff": "2026-12-05T15:00Z",
+          "date": "2026-12-05",
+          "bookKey": "winamax_fr",
+          "id": "football|cha-wolverhampton-wanderers-southampton|2026-12-05T15:00Z|H2+1.5",
+          "code": "H2+1.5",
+          "label": "Handicap Southampton +1,5",
+          "o": 1.39,
+          "p": 0.6880328856358601,
+          "est": true,
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketFamily": "handicap",
+          "marketLine": 1.5,
+          "quoteSource": "estimate",
+          "probabilityMethod": "poisson-grid-from-winamax"
+        }
+      ],
+      "oddsNote": "handicaps à cote estimée (≈), à vérifier chez Winamax",
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "matches": 124
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "matches": 25
+        }
+      ]
     }
   ]
 }

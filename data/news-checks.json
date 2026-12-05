@@ -2294,10 +2294,551 @@
       "updatedAt": "2026-12-04T16:23:05.975Z"
     },
     "2026-12-05": {
-      "checks": {},
-      "calls": [],
+      "checks": {
+        "football|2026-12-05|manchester united|coventry city": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Manchester United",
+          "away": "Coventry City",
+          "kickoff": "2026-12-05T15:00Z",
+          "pick": "Victoire Manchester United",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Au moins 4 absents + Mazraoui incertain; Sesko prive MU d’un vrai avant-centre disponible.",
+          "absents": [
+            "Noussair Mazraoui (incertain)",
+            "Carlos Baleba (absent)",
+            "Manuel Ugarte (absent)",
+            "Marcus Rashford (absent)",
+            "Benjamin Sesko (blessé/absent)"
+          ],
+          "sources": [
+            "https://www.manutd.com/en/news/team-news-manchester-united-v-coventry-city-december-2026?t=y",
+            "https://injuriesandsuspensions.com/fr/matches/2452/manchester-united-vs-coventry-city-2026-12-05-g4",
+            "https://www.fourfourtwo.com/transfer/manchester-united-could-do-a-lot-worse-than-signing-aston-villa-outcast-in-january-transfer-quick-fix"
+          ]
+        },
+        "football|2026-12-05|bayer leverkusen|borussia monchengladbach": {
+          "sport": "football",
+          "league": "BL",
+          "home": "Bayer Leverkusen",
+          "away": "Borussia Monchengladbach",
+          "kickoff": "2026-12-05T14:30Z",
+          "pick": "Victoire Bayer Leverkusen",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Leverkusen a 4 absents listés, dont Medina suspendu et Terrier/Andrich indisponibles.",
+          "absents": [
+            "Robert Andrich (mollet)",
+            "Christian Michel Eichhorn (manque de rythme)",
+            "Facundo Medina (suspendu)",
+            "Martin Terrier (musculaire)"
+          ],
+          "sources": [
+            "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+          ]
+        },
+        "football|2026-12-05|rc lens|le havre": {
+          "sport": "football",
+          "league": "L1",
+          "home": "RC Lens",
+          "away": "Le Havre",
+          "kickoff": "2026-12-05T19:45Z",
+          "pick": "Victoire RC Lens",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Lens a au moins 4 absents/incertains, dont Édouard et Aguilar; Baidoo aussi signalé indisponible.",
+          "absents": [
+            "Mezian Soares (incertain)",
+            "Maik Nawrocki (genou/ACL)",
+            "Odsonne Édouard (aine)",
+            "Ruben Aguilar (musculaire)",
+            "Samson Baidoo (blessé)"
+          ],
+          "sources": [
+            "https://www.lalertefoot.com/equipe/rc-lens-116/blesses",
+            "https://lineupstoday.com/ligue-1/lens-le-havre-05-12-2026/"
+          ]
+        },
+        "football|2026-12-05|amedspor|alanyaspor": {
+          "sport": "football",
+          "league": "TUR",
+          "home": "Amedspor",
+          "away": "Alanyaspor",
+          "kickoff": "2026-12-05T13:00Z",
+          "pick": "Victoire Amedspor",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Une seule alerte côté Amedspor et les titulaires récents sont listés; pas de rotation ni crise trouvée.",
+          "absents": [
+            "Ermal Krasniqi (blessure musculaire, retour indiqué avant ma"
+          ],
+          "sources": [
+            "https://m.dongqiudi.com/en/lineups/54511210",
+            "https://www.btfstats.com/match-preview%2C2026%2Camed-sportif%2Calanyaspor%2C2026-12-05"
+          ]
+        },
+        "football|2026-12-05|napoli|lecce": {
+          "sport": "football",
+          "league": "SA",
+          "home": "Napoli",
+          "away": "Lecce",
+          "kickoff": "2026-12-05T19:45Z",
+          "pick": "Victoire Napoli",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Napoli très diminué: 6 absents et 4 incertains, dont Meret, Lobotka, Di Lorenzo et De Bruyne.",
+          "absents": [
+            "Alex Meret (dos)",
+            "Alessandro Buongiorno (blessé)",
+            "Stanislav Lobotka (cheville)",
+            "Antonio Vergara (blessé)",
+            "Alisson Santos (blessé)",
+            "David Neres (blessé)",
+            "Giovanni Di Lorenzo (incertain)",
+            "Costantino Favasuli (incertain)",
+            "Benoît Badiashile (incertain)",
+            "Kevin De Bruyne (incertain)"
+          ],
+          "sources": [
+            "https://www.fantafeed.app/squadre/napoli",
+            "https://www.rotascore.com/it/match/napoli-lecce/vjxm8gheo4z0r6o",
+            "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/napoli-lecce"
+          ]
+        },
+        "football|2026-12-05|augsburg|1 fc koln": {
+          "sport": "football",
+          "league": "BL",
+          "home": "Augsburg",
+          "away": "1. FC Köln",
+          "kickoff": "2026-12-05T14:30Z",
+          "pick": "Victoire Augsburg",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Augsburg compte au moins 3 absents/incertains, dont Gouweleeuw, Matsima, Mounié et Massengo/Banks.",
+          "absents": [
+            "Jeffrey Gouweleeuw (musculaire)",
+            "Chrislain Matsima (ischio-jambiers)",
+            "Steve Mounié (reprise/fitness)",
+            "Noahkai Banks (genou, incertain)",
+            "Han-Noah Massengo (musculaire, incertain)",
+            "Faik Sakar (cheville)"
+          ],
+          "sources": [
+            "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
+            "https://rwe-portal.de/spiel/bundesliga/2026-2027/spieltag-12/fc-augsburg-1-fc-koeln/"
+          ]
+        },
+        "football|2026-12-05|middlesbrough|derby county": {
+          "sport": "football",
+          "league": "CHA",
+          "home": "Middlesbrough",
+          "away": "Derby County",
+          "kickoff": "2026-12-05T12:30Z",
+          "pick": "Victoire Middlesbrough",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Seulement deux absents signalés côté Boro, dont un très peu utilisé; pas de rotation majeure vue.",
+          "absents": [
+            "Rokas Pukstas (ischios)",
+            "Alfie Jones (mollet)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-derby-prediction-team-news-lineups_610429.html",
+            "https://arenarete.com/en/injuries/championship"
+          ]
+        },
+        "football|2026-12-05|bournemouth|hull city": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "kickoff": "2026-12-05T15:00Z",
+          "pick": "Victoire Bournemouth",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Trois forfaits mais aucun douteux et le XI probable reste fort; pas d’alerte rotation majeure.",
+          "absents": [
+            "Julian Araujo (cuisse)",
+            "Juanlu (cheville)",
+            "Alex Toth (ischios)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/bournemouth/top-four-race/team-news/bournemouth-vs-hull-city-injury-suspension-list-predicted-xis_610483.html"
+          ]
+        },
+        "football|2026-12-05|barcelona|celta vigo": {
+          "sport": "football",
+          "league": "LIGA",
+          "home": "Barcelona",
+          "away": "Celta Vigo",
+          "kickoff": "2026-12-05T20:00Z",
+          "pick": "Victoire Barcelona",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Barça très diminué, Yamal absent et rotations possibles avant Manchester City.",
+          "absents": [
+            "Lamine Yamal (blessé)",
+            "Andreas Christensen (blessé)",
+            "Frenkie de Jong (blessé)",
+            "Roony Bardghji (blessé)",
+            "Marc Bernal (blessé)"
+          ],
+          "sources": [
+            "https://as.com/futbol/primera/posible-alineacion-del-barca-ante-el-celta-adeyemi-se-vestira-de-lamine-f202612-n/",
+            "https://www.sport.fr/football/liga-compos-probables-pour-fc-barcelone-celta-vigo-samedi-a-21h-avec-kounde-peut-etre-preserve-et-yamal-absent-jusqua-la-fin-de-lannee-1507972.shtm"
+          ]
+        },
+        "football|2026-12-05|paris fc|le mans fc": {
+          "sport": "football",
+          "league": "L1",
+          "home": "Paris FC",
+          "away": "Le Mans FC",
+          "kickoff": "2026-12-05T19:45Z",
+          "pick": "Victoire Paris FC",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Un seul absent/incertain côté Paris FC, sans minute en L1 cette saison; XI type annoncé.",
+          "absents": [
+            "Nhoa Sangui (ischios/incertain)"
+          ],
+          "sources": [
+            "https://www.mpgstats.fr/match/18801/Ligue-1-2026-2027-J13-Paris-FC-vs-Le-Mans-FC",
+            "https://www.topmercato.com/2160239-pronostic-paris-fc-vs-le-mans-05-12-2026/"
+          ]
+        },
+        "football|2026-12-05|rb leipzig|fsv mainz 05": {
+          "sport": "football",
+          "league": "BL",
+          "home": "RB Leipzig",
+          "away": "FSV Mainz 05",
+          "kickoff": "2026-12-05T14:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Total buts plus risqué: Mainz annoncé avec 5 absents et Leipzig aussi touché.",
+          "absents": [
+            "Marc Guiu (ischios)",
+            "Assan Ouédraogo (épaule)",
+            "Dominik Kohr (pied)",
+            "Philipp Mwene (cheville)",
+            "Kacper Potulski (ischios)",
+            "Kaishu Sano (blessure)",
+            "Silas (tibia)"
+          ],
+          "sources": [
+            "https://www.tufutbolero.com/fr/actualites/leipzig-mainz-05-samedi-le-mainz-arrive-avec-cinq-absents-132913",
+            "https://m.dongqiudi.com/fr/injuries/50008568"
+          ]
+        },
+        "football|2026-12-05|charlton athletic|birmingham city": {
+          "sport": "football",
+          "league": "CHA",
+          "home": "Charlton Athletic",
+          "away": "Birmingham City",
+          "kickoff": "2026-12-05T15:00Z",
+          "pick": "Victoire Birmingham City",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Birmingham perd son gardien titulaire Beadle, suspendu après 16/18 apparitions.",
+          "absents": [
+            "James Beadle (suspendu)",
+            "Ethan Laird (blessé)"
+          ],
+          "sources": [
+            "https://arenarete.com/en/injuries/championship",
+            "https://www.fotmob.com/matches/charlton-athletic-vs-birmingham-city/2f5ck9"
+          ]
+        },
+        "football|2026-12-05|basaksehir|fenerbahce": {
+          "sport": "football",
+          "league": "TUR",
+          "home": "Basaksehir",
+          "away": "Fenerbahce",
+          "kickoff": "2026-12-05T16:00Z",
+          "pick": "Victoire Fenerbahce",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Un seul absent Fener trouvé; pas de rotation majeure signalée avant Başakşehir.",
+          "absents": [
+            "Jayden Oosterwolde (tendon d’Achille)"
+          ],
+          "sources": [
+            "https://betora.app/team/fenerbahce/injuries",
+            "https://www.rotascore.com/fr/team/fenerbahce/56ypq3nhdpymd7o"
+          ]
+        },
+        "football|2026-12-05|aston villa|crystal palace": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "kickoff": "2026-12-05T15:00Z",
+          "pick": "Victoire Aston Villa",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Kamara et Wan-Bissaka attendus disponibles; deux absences Villa, pas d’alerte majeure.",
+          "absents": [
+            "Matteo Ruggeri (reprise, trop juste)",
+            "Amadou Onana (indisponible longue durée)"
+          ],
+          "sources": [
+            "https://www.premierleague.com/ar/news/4783495/team-news-for-crystal-palace-clash"
+          ]
+        },
+        "football|2026-12-05|leeds united|ipswich town": {
+          "sport": "football",
+          "league": "PL",
+          "home": "Leeds United",
+          "away": "Ipswich Town",
+          "kickoff": "2026-12-05T15:00Z",
+          "pick": "Victoire Leeds United",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Trois noms Leeds, mais pas tous titulaires habituels; XI probable compétitif, pas de rotation annoncée.",
+          "absents": [
+            "Daniel James (ischios)",
+            "Mateo Joseph (genou)",
+            "Gabriel Gudmundsson (dos, incertain)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/leeds-united/injury-news/team-news/leeds-vs-ipswich-injury-suspension-list-predicted-xis_610392.html"
+          ]
+        },
+        "football|2026-12-05|lille|auxerre": {
+          "sport": "football",
+          "league": "L1",
+          "home": "Lille",
+          "away": "Auxerre",
+          "kickoff": "2026-12-05T16:15Z",
+          "pick": "Victoire Lille",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Lille compte 3 absents listés; seuil de prudence atteint même sans nouvelle blessure récente.",
+          "absents": [
+            "Tiago Santos (rupture ligament croisé)",
+            "Tanguy Nianzou (problème musculaire)",
+            "Hamza Igamane (rupture ligament croisé)"
+          ],
+          "sources": [
+            "https://arenarete.com/fr/blesses/ligue-1",
+            "https://m.dongqiudi.com/fr/injuries/50000740"
+          ]
+        },
+        "football|2026-12-05|willem ii|feyenoord": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "Willem II",
+          "away": "Feyenoord",
+          "kickoff": "2026-12-05T15:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Over exposé: plusieurs titulaires/incertains des deux côtés, dont Stam et Zechiël annoncés titulaires habituels.",
+          "absents": [
+            "J. Hoogma (genou)",
+            "A. Lachkar (aine)",
+            "F. Stam (incertain)",
+            "U. van Aalst (incertain)",
+            "T. Didillon Hödl (incertain)",
+            "J. St. Juste (blessure)",
+            "T. Wessels (genou)",
+            "B. Nieuwkoop (blessure)",
+            "J. Bos (blessure)",
+            "T. Beelen (indisponible)",
+            "G. Zechiël (genou, incertain)"
+          ],
+          "sources": [
+            "https://www.tufutbolero.com/fr/actualites/willem-ii-feyenoord-samedi-le-feyenoord-voyage-avec-cinq-9acb05",
+            "https://tipsaudit.com/match/21857/willem-ii-vs-feyenoord-2026-12-05",
+            "https://totalodds.co.uk/eredivisie/injuries"
+          ]
+        },
+        "football|2026-12-05|az alkmaar|psv eindhoven": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "AZ Alkmaar",
+          "away": "PSV Eindhoven",
+          "kickoff": "2026-12-05T19:00Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "BTTS fragilisé par 6 absents AZ et 4 PSV; Schouten absent longue durée, AZ très diminué.",
+          "absents": [
+            "S. Resink (genou)",
+            "E. Dijkstra (blessure)",
+            "K. Smit (blessure à l’aine)",
+            "M. Meerdink (blessure)",
+            "L. Schouten (blessure)",
+            "W. Patati (blessure)",
+            "J. Schouten (rupture ligament croisé)",
+            "A. Pléa (blessure)",
+            "M. Júnior (aine)",
+            "A. Nagalo (blessure)"
+          ],
+          "sources": [
+            "https://totalodds.co.uk/eredivisie/injuries",
+            "https://match.bookieverdict.com/eredivisie/az-alkmaar-vs-psv-eindhoven-prediction-05-12-2026-1552244"
+          ]
+        },
+        "football|2026-12-05|as monaco|angers": {
+          "sport": "football",
+          "league": "L1",
+          "home": "AS Monaco",
+          "away": "Angers",
+          "kickoff": "2026-12-05T19:45Z",
+          "pick": "Victoire AS Monaco",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Monaco a 6 absents signalés, dont Golovin et Ansu Fati; seuil de risque atteint pour une victoire sèche.",
+          "absents": [
+            "Aleksandr Golovin (mollet)",
+            "Ansu Fati (ischio-jambiers)",
+            "Mohammed Salisu (genou)",
+            "Paris Brunner (ischio-jambiers/musculaire)",
+            "Philipp Köhn (musculaire)",
+            "Stanis Idumbo-Muzambo (aine)"
+          ],
+          "sources": [
+            "https://www.lalertefoot.com/equipe/as-monaco-91/blesses",
+            "https://www.asmonaco.com/fr/pros/calendrier/as-monaco-angers-sco",
+            "https://www.rotascore.com/fr/match/monaco-angers-sco/6ypq3nhvdwx0md7"
+          ]
+        },
+        "football|2026-12-05|hannover 96|hertha berlin": {
+          "sport": "football",
+          "league": "BL2",
+          "home": "Hannover 96",
+          "away": "Hertha Berlin",
+          "kickoff": "2026-12-05T19:30Z",
+          "pick": "Plus de 2,5 buts",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Hannover compte 6 absents confirmés; plusieurs options offensives manquent, ce qui fragilise le pari +2,5 buts.",
+          "absents": [
+            "Benedikt Pichler (mollet)",
+            "Karl Steinmann (cuisse)",
+            "Taycan Etcibasi (genou)",
+            "Joschua Siewert (ligament interne genou)",
+            "Emir Sahiti (mollet)",
+            "Benjamin Källman (cuisse)"
+          ],
+          "sources": [
+            "https://www.hannover96.de/newscenter/news/details/37808-luettjes-vom-tage-die-96-kurznachrichten-vom-donnerstag.html",
+            "https://www.liga-zwei.de/vorschau-hannover-96-vs-hertha-bsc-3/",
+            "https://herthabscnews.de/spiel/2-bundesliga/hannover-96-hertha-bsc/05-12-2026"
+          ]
+        },
+        "football|2026-12-05|villarreal|real sociedad": {
+          "sport": "football",
+          "league": "LIGA",
+          "home": "Villarreal",
+          "away": "Real Sociedad",
+          "kickoff": "2026-12-05T17:30Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "Les deux équipes ont plusieurs absents, dont Barrenetxea côté Real et 5 forfaits côté Villarreal; BTTS plus risqué.",
+          "absents": [
+            "Villarreal: Juan Foyth (blessé)",
+            "Villarreal: Nathan Saliba (blessé)",
+            "Villarreal: Renato Veiga (blessé)",
+            "Villarreal: Alassane Diatta (blessé)",
+            "Villarreal: Ilias Akhomach (blessé)",
+            "Real Sociedad: Álvaro Odriozola (ligaments croisés)",
+            "Real Sociedad: Ander Barrenetxea (longue blessure)",
+            "Real Sociedad: Yangel Herrera (soléaire)"
+          ],
+          "sources": [
+            "https://www.oddschecker.com/es/pronosticos/futbol/2026/diciembre/cng301-pronostico-villarreal-vs-real-sociedad-05-12-26",
+            "https://as.com/futbol/primera/alineacion-posible-de-la-real-sociedad-ante-el-villarreal-en-laliga-ea-sports-f202612-n/",
+            "https://as.com/futbol/alineacion-posible-del-villarreal-ante-la-real-sociedad-en-laliga-ea-sports-f202612-n/"
+          ]
+        },
+        "football|2026-12-05|sparta rotterdam|nec nijmegen": {
+          "sport": "football",
+          "league": "ERE",
+          "home": "Sparta Rotterdam",
+          "away": "NEC Nijmegen",
+          "kickoff": "2026-12-05T17:45Z",
+          "pick": "Les deux équipes marquent : Oui",
+          "checkedAt": "2026-12-05T07:52:13.842Z",
+          "tries": 1,
+          "verdict": "douteux",
+          "reason": "NEC est privé de Linssen et a une défense très diminuée; rotation possible avant l’Europe, BTTS plus incertain.",
+          "absents": [
+            "Sparta: Michael Brouwer (cheville)",
+            "Sparta: Teo Quintero (cuisse)",
+            "NEC: Bryan Linssen (suspendu)",
+            "NEC: Bram Nuytinck (cheville)",
+            "NEC: Perr Schuurs (ischio-jambiers/incertain)",
+            "NEC: Philippe Sandler (blessé)",
+            "NEC: Emre Mor (aine)"
+          ],
+          "sources": [
+            "https://www.sportsmole.co.uk/football/sparta-rotterdam/preview/sparta-vs-nijmegen-prediction-team-news-lineups_610475.html",
+            "https://forepitch.com/football/match/sparta-rotterdam-nec-nijmegen-2026-12-05/",
+            "https://opstellingvandaag.nl/eredivisie/sparta-rotterdam-nec-05-12-2026/"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "at": "2026-12-05T07:52:13.842Z",
+          "model": "gpt-5.5",
+          "matches": 6,
+          "input": 47998,
+          "output": 1811,
+          "searches": 8
+        },
+        {
+          "at": "2026-12-05T07:52:13.842Z",
+          "model": "gpt-5.5",
+          "matches": 6,
+          "input": 47084,
+          "output": 1966,
+          "searches": 7
+        },
+        {
+          "at": "2026-12-05T07:52:13.842Z",
+          "model": "gpt-5.5",
+          "matches": 6,
+          "input": 38693,
+          "output": 1642,
+          "searches": 6
+        },
+        {
+          "at": "2026-12-05T07:52:13.842Z",
+          "model": "gpt-5.5",
+          "matches": 4,
+          "input": 27951,
+          "output": 1530,
+          "searches": 3
+        }
+      ],
       "status": "ok",
-      "updatedAt": "2026-12-05T04:29:44.278Z"
+      "updatedAt": "2026-12-05T07:52:13.842Z"
     }
   }
 }

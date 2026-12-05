@@ -325,6 +325,58 @@
           "matches": 18
         }
       ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-05|basket",
+      "day": "2026-12-05",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-05T07:54:41.029Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.6224215273465049,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013277258502|2026-12-06T00:30:00Z|2",
+          "matchId": "basket-oddspapi-id1100013277258502",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Detroit Pistons",
+          "away": "Boston Celtics",
+          "kickoff": "2026-12-06T00:30:00Z",
+          "date": "2026-12-06",
+          "code": "2",
+          "label": "Victoire Boston Celtics",
+          "o": 1.5,
+          "p": 0.6224215273465049,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:09Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 2,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 24
+        }
+      ]
     }
   ]
 }

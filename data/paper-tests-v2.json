@@ -3040,6 +3040,310 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-05|algo|football",
+      "day": "2026-12-05",
+      "method": "algo",
+      "sport": "football",
+      "version": "algo-real-v1",
+      "createdAt": "2026-12-05T07:54:40.285Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 3.02496,
+      "probability": 0.28551130253409357,
+      "legs": [
+        {
+          "matchId": "pl-aston-villa-crystal-palace",
+          "sport": "football",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "league": "PL",
+          "kickoff": "2026-12-05T15:00Z",
+          "date": "2026-12-05",
+          "code": "1",
+          "label": "Victoire Aston Villa",
+          "o": 1.6,
+          "p": 0.5884971870825314,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "quoteSource": "api",
+          "est": false
+        },
+        {
+          "matchId": "pl-leeds-united-ipswich-town",
+          "sport": "football",
+          "home": "Leeds United",
+          "away": "Ipswich Town",
+          "league": "PL",
+          "kickoff": "2026-12-05T15:00Z",
+          "date": "2026-12-05",
+          "code": "1",
+          "label": "Victoire Leeds United",
+          "o": 1.37,
+          "p": 0.6959568248413557,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "quoteSource": "api",
+          "est": false
+        },
+        {
+          "matchId": "l1-paris-fc-le-mans-fc",
+          "sport": "football",
+          "home": "Paris FC",
+          "away": "Le Mans FC",
+          "league": "L1",
+          "kickoff": "2026-12-05T19:45Z",
+          "date": "2026-12-05",
+          "code": "1",
+          "label": "Victoire Paris FC",
+          "o": 1.38,
+          "p": 0.6971024609964389,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "quoteSource": "api",
+          "est": false
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xv",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-05|safe|football",
+      "day": "2026-12-05",
+      "method": "safe",
+      "sport": "football",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-05T07:54:40.285Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xv",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-05|safe|basket",
+      "day": "2026-12-05",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-05T07:54:40.285Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xv",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-05|safe|rugby_xv",
+      "day": "2026-12-05",
+      "method": "safe",
+      "sport": "rugby_xv",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-05T07:54:40.285Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xv",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-05|safe|rugby_xiii",
+      "day": "2026-12-05",
+      "method": "safe",
+      "sport": "rugby_xiii",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-05T07:54:40.285Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "football",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xv",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "rugby_xiii",
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:51:52.775685+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }

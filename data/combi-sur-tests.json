@@ -189,6 +189,82 @@
           "matches": 63
         }
       ]
+    },
+    {
+      "id": "combi-sur-v1|2026-12-05|football",
+      "day": "2026-12-05",
+      "method": "combi_sur",
+      "sport": "football",
+      "version": "combi-sur-v1",
+      "createdAt": "2026-12-05T07:54:40.108Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5196,
+      "probability": 0.6104583974644946,
+      "legs": [
+        {
+          "id": "football|cha-middlesbrough-derby-county|2026-12-05T12:30Z|h2h||None|1",
+          "matchId": "cha-middlesbrough-derby-county",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "CHA",
+          "home": "Middlesbrough",
+          "away": "Derby County",
+          "kickoff": "2026-12-05T12:30Z",
+          "date": "2026-12-05",
+          "code": "1",
+          "label": "Victoire Middlesbrough",
+          "o": 1.16,
+          "p": 0.8342564679349843,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|pl-bournemouth-hull-city|2026-12-05T15:00Z|h2h||None|1",
+          "matchId": "pl-bournemouth-hull-city",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "kickoff": "2026-12-05T15:00Z",
+          "date": "2026-12-05",
+          "code": "1",
+          "label": "Victoire Bournemouth",
+          "o": 1.31,
+          "p": 0.731739484112779,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:02Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "matches": 149
+        }
+      ]
     }
   ]
 }

@@ -574,6 +574,58 @@
           "matches": 63
         }
       ]
+    },
+    {
+      "id": "tres-sur-v2|2026-12-05|football",
+      "day": "2026-12-05",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-05T07:54:40.166Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.56,
+      "probability": 0.603213232913953,
+      "legs": [
+        {
+          "id": "football|tur-basaksehir-fenerbahce|2026-12-05T16:00Z|h2h||None|2",
+          "matchId": "tur-basaksehir-fenerbahce",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "TUR",
+          "home": "Basaksehir",
+          "away": "Fenerbahce",
+          "kickoff": "2026-12-05T16:00Z",
+          "date": "2026-12-05",
+          "code": "2",
+          "label": "Victoire Fenerbahce",
+          "o": 1.56,
+          "p": 0.603213232913953,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-05T07:52:05Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-05T07:52:00.399428+00:00",
+          "partial": true,
+          "matches": 144
+        }
+      ]
     }
   ]
 }
