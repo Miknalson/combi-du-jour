@@ -4,7 +4,8 @@
 (function(){
 'use strict';
 var box=document.getElementById('todayTickets'),bilan=document.getElementById('todayBilan');
-if(!box)return;
+var view=document.body.dataset.ticketView||'today';
+if(!box&&!bilan&&!document.getElementById('ticketsHistory'))return;
 // Lien d'alerte (?ticket=…) ou ancre (#…) : ouvrir la section repliée qui contient la cible.
 function reveal(el){while(el&&(el=el.parentElement)){if(el.tagName==='DETAILS')el.open=true;}}
 function revealHash(){var id=decodeURIComponent(location.hash.slice(1));if(id)reveal(document.getElementById(id));}
@@ -32,7 +33,7 @@ var KINDS={
   simu:{name:'Simulation',range:'ta simulation personnelle · tes réglages',tone:'k-simu'},
   algo:{name:'Algo victoires (ancien)',range:'victoires seules · cote 3 à 5',tone:'k-algo'}
 };
-var ORDER=['tres_sur_context','safe_context','algo_context','safe_sport','algo_sport','reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','basket','tennis','algo'];
+var ORDER=['tres_sur_context','safe_context','algo_context','safe_sport','algo_sport','reel','combi_sur','tres_sur','tres_sur_bas','safe','btts','safe_but','combi23','simu','basket','tennis','algo','algo_mix'];
 // Tickets retirés : plus créés ni affichés (Algo victoires + buts, 0 gagné sur 4, retiré le 29/11/2026 à la demande de Nano ; Combiné 2 à 3, retiré le même jour).
 var RETIRED=['algo_mix','combi23'];
 var STATUS={won:['Gagné','st-won'],lost:['Perdu','st-lost'],pending:['En attente','st-wait'],void:['Annulé','st-void']};
@@ -92,7 +93,8 @@ document.addEventListener('submit',function(e){var f=e.target.closest&&e.target.
  try{localStorage.setItem('cdj.bets',JSON.stringify(list));f.closest('details').outerHTML='<p class="tt-played">✓ Enregistré dans ton suivi (Tableau de bord).</p>';}catch(err){}
 });
 function card(r,res,today){
-  var k=KINDS[r.method]||{name:r.method,range:'',tone:''};if(r.method==='safe'&&r.sport==='football'&&r.version==='safe-multi-v3')k=Object.assign({},k,{range:'cote 1,70 à 2,00'});var st=STATUS[res.status]||STATUS.pending;
+  var k=KINDS[r.method]||{name:r.method,range:'',tone:''};
+  if(view==='today'&&r.modelId==='sports-context-v2')k=Object.assign({},k,{name:{tres_sur_context:'Très sûr',safe_context:'Safe',algo_context:'Algo'}[r.method]||k.name,range:'Football · '+(r.legs.length===1?'simple':r.legs.length+' matchs')});if(r.method==='safe'&&r.sport==='football'&&r.version==='safe-multi-v3')k=Object.assign({},k,{range:'cote 1,70 à 2,00'});var st=STATUS[res.status]||STATUS.pending;
   var sport=r.method==='safe'&&r.sport!=='football'?' · '+(SPORTS[r.sport]||r.sport):'';
   var legs=r.legs.map(function(l){
     var d=parisDay(new Date(Date.parse(l.kickoff)));
@@ -109,7 +111,7 @@ function card(r,res,today){
     '<ul class="tt-legs">'+legs+'</ul>'+
     ((r.modelId==='sports-goals-v1'||r.modelId==='sports-context-v2')?'<p class="tt-foot">Observation sportive : mise fictive uniquement. Aucun pari réel.</p>':r.method==='simu'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Les cotes avec ≈ sont estimées : notre source ne donne pas les handicaps Winamax. Vérifie la cote dans l’appli Winamax avant de jouer.</p>':r.method==='safe_but'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Cote moyenne du marché moins 5 % : notre source ne donne pas les cotes de buts Winamax. Vérifie la cote dans l’appli Winamax.</p>':asOf?'<p class="tt-foot">Cotes Winamax relevées à '+esc(hour(new Date(asOf).toISOString()))+'. Vérifie-les dans l’appli avant de jouer.</p>':'')+
     (r.modelId==='sports-context-v2'&&window.MatchContext?'<p class="tt-foot">Contexte figé ayant guidé ce ticket :</p>'+r.legs.map(function(l,i){if(!l.contextSnapshot)return '';var c=Object.assign({},l.contextSnapshot,{id:'frozen-'+r.id.replace(/[^a-zA-Z0-9]/g,'-')+'-'+i});return MatchContext.render(c);}).join(''):'')+
-    (res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
+    (view!=='today'&&res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
     '</article>';
 }
 
@@ -125,28 +127,23 @@ function newsBlock(day){var d=NEWS&&NEWS.days&&NEWS.days[day];if(!d)return '';
       ((c.sources||[]).length?' <small>('+c.sources.map(function(u){var h=host(u);return h?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(h)+'</a>':'';}).filter(Boolean).join(', ')+')</small>':'')+'</li>';}).join('')+'</ul>':'')+
     '<p class="tt-foot">Simple filtre : l’IA ne prédit pas le score, elle retire les matchs avec des absents importants, une équipe B, un report possible, ou qu’elle n’a pas pu vérifier.</p></section>';}
 
+var nextTicketRefresh=null;
 function renderToday(records,m){
-  var today=parisDay(new Date());
-  if(POLICY){records=records.filter(function(r){return r.sport!=='football'||r.day<POLICY.startedDay||r.modelId===POLICY.activeModel;});}
-  var real=records.filter(function(r){return r.status!=='no_pick'&&r.legs&&r.legs.length;});
-  var days=real.map(function(r){return r.day;}).sort();
-  var day=(POLICY&&today>=POLICY.startedDay)||records.some(function(r){return r.day===today;})?today:(days.filter(function(d){return d<=today;}).pop()||days.pop());
-  var list=real.filter(function(r){return r.day===day;}).sort(function(a,b){return ORDER.indexOf(a.method)-ORDER.indexOf(b.method)||(a.sport==='football'?-1:1);});
-  var missing=ORDER.filter(function(k){return k!=='safe_but'&&records.some(function(r){return r.method===k;})&&!list.some(function(r){return r.method===k;});});
-  if(POLICY)missing=missing.filter(function(k){return /_context$/.test(k)||k==='basket'||k==='tennis';});
-  var head=(POLICY?'<p class="tt-empty">Nouveaux tickets football : analyse contextuelle, mises fictives uniquement. Anciens modèles consultables dans le bilan et l’historique.</p>':'')+'<div class="tt-title"><h2>Tickets du jour</h2><span class="tt-date">'+esc(day?longDay(day):'')+(day&&day!==today?' · pas encore de ticket aujourd’hui':'')+'</span></div>';
-  // Réel v2 : pas de pari forcé. Le dire clairement les jours sans match assez sûr.
-  var reelNo=records.some(function(r){return r.method==='reel'&&r.day===day&&r.status==='no_pick';});
-  missing=missing.filter(function(k){return !(k==='reel'&&reelNo);});
-  head+=reelNo?'<p class="tt-noreel"><b>Pas de Réel aujourd’hui.</b> Aucun ticket entre 1,50 et 3 n’atteint 60 % de chances chez Winamax. Mieux vaut ne pas miser que forcer un pari.</p>':'';
-  var contextNo=records.filter(function(r){return r.day===today&&r.modelId==='sports-context-v2'&&r.status==='no_pick';});
-  var refusal=contextNo.length?'<p class="tt-empty"><b>Aucun ticket football contextuel admissible pour '+contextNo.map(function(r){return esc(KINDS[r.method].name);}).join(', ')+'.</b> Les données, le contexte et le prix doivent tous satisfaire les règles. <a href="#contextualStudy">Voir les raisons</a>.</p>':'';
-  if(!list.length){box.innerHTML=head+refusal+(refusal?'':'<p class="tt-empty">Pas encore de ticket figé pour aujourd’hui : attente de cotes fraîches et d’un contexte vérifié.</p>');return;}
-  head+=refusal;
-  box.innerHTML=head+'<div class="tt-grid">'+list.map(function(r){return card(r,outcome(r,m),day);}).join('')+'</div>'+
-    newsBlock(day)+
-    (missing.length?'<p class="tt-empty">Pas de ticket '+missing.map(function(k){return '« '+KINDS[k].name+' »';}).join(' ni ')+' pour ce jour : aucun pari ne remplissait les conditions.</p>':'')+
-    '<a class="btn tt-winamax" href="'+WINAMAX+'" target="_blank" rel="noopener">Ouvrir Winamax</a>';
+  if(!box)return;
+  if(nextTicketRefresh)clearTimeout(nextTicketRefresh);
+  var today=parisDay(new Date()),now=Date.now();
+  records=records.filter(function(r){return r.day===today&&(r.sport!=='football'||r.modelId===(POLICY&&POLICY.activeModel||'sports-context-v2'));});
+  var retained=records.filter(function(r){return r.status!=='no_pick'&&r.legs&&r.legs.length;});
+  var upcoming=retained.filter(function(r){return outcome(r,m).status==='pending'&&r.legs.every(function(l){return Date.parse(l.kickoff)>now;});})
+    .sort(function(a,b){return ORDER.indexOf(a.method)-ORDER.indexOf(b.method);});
+  var closed=retained.length-upcoming.length;
+  var next=upcoming.reduce(function(t,r){return Math.min(t,...r.legs.map(function(l){return Date.parse(l.kickoff);}));},Infinity);
+  if(Number.isFinite(next))nextTicketRefresh=setTimeout(function(){renderToday(records,m);},Math.max(1,next-now+50));
+  var head='<div class="tt-title"><h2>À venir</h2><span class="tt-date">'+esc(longDay(today))+'</span></div>';
+  var footNo=records.some(function(r){return r.modelId==='sports-context-v2'&&r.status==='no_pick';});
+  box.innerHTML=head+(upcoming.length?'<div class="tt-grid">'+upcoming.map(function(r){return card(r,outcome(r,m),today);}).join('')+'</div>':'<div class="empty ticket-empty"><h3>Aucun ticket retenu à venir</h3><p>'+ (closed?'Les tickets de ce jour ont déjà commencé ou sont terminés.':'Les prochaines sélections apparaîtront après une collecte admissible.')+'</p></div>')+
+    (footNo?'<p class="ticket-abstention">Aucun ticket football retenu aujourd’hui. <a href="./#contextualStudy">Voir les raisons dans Analyse</a>.</p>':'')+
+    (closed?'<p class="ticket-abstention">'+closed+' ticket'+(closed>1?'s':'')+' commencé'+(closed>1?'s':'')+' ou terminé'+(closed>1?'s':'')+' · <a href="historique.html">Voir dans Historique</a>.</p>':'');
 }
 
 function renderBilan(records,m){
@@ -180,7 +177,7 @@ function renderBilan(records,m){
       '<div><dt>Rentabilité</dt><dd class="mono '+tone(r.net)+'">'+roi(r)+'</dd></div></dl></article>';}).join('')+'</div>'+
     '<p class="tt-empty">Chaque ticket est joué tout seul avec de l’argent fictif (Très sûr 100 €, Safe 100 €, BTTS Oui 100 €, ancien Safe but 100 €, Combiné 2 à 3 50 €, Algo 50 €, Simulation 50 €), puis réglé avec le score final. Rentabilité = gain net ÷ total misé. Aucun pari réel.</p>'+
     (!full&&settled.length?'<h3 class="bl-sub">Derniers résultats</h3><ul class="bl-last">'+settled.map(function(x){var st=STATUS[x.o.status];return '<li><span class="mono">'+esc(x.r.day.slice(8)+'/'+x.r.day.slice(5,7))+'</span><span>'+esc(KINDS[x.r.method].name)+' · cote '+num(x.r.odds)+'</span><span class="tt-status '+st[1]+'">'+st[0]+'</span></li>';}).join('')+'</ul>':'')+
-    (full?'':'<a class="bl-more" href="tickets.html">Tout l’historique sur la page Tickets →</a>');
+    (full?'':'<a class="bl-more" href="historique.html">Tout l’historique →</a>');
   if(full)renderHistory(records,m,money);
 }
 
@@ -220,7 +217,8 @@ document.addEventListener('submit',function(e){if(e.target.closest&&e.target.clo
 // Ticket « Simulation » = la simulation personnelle que l'appli propose sur CET appareil, avec ses réglages (demandé par Nano le 28/11/2026).
 // Même calcul et même enregistrement (cdj.proposals) que l'écran Analyse : figé dès que le premier match commence.
 // Sans simulation enregistrée sur l'appareil, le ticket Simulation automatique (data/simu-tests.json) reste affiché.
-function persoSimu(){if(!window.SimuPerso||!window.UefaCalendar)return Promise.resolve([]);
+function persoSimu(){if(view==='today'||!window.SimuPerso)return Promise.resolve([]);
+ if(view==='history')return Promise.resolve([]);
  var today=parisDay(new Date()),settings=SimuPerso.loadSettings();
  return Promise.all([load('data/days/'+today+'.json'),load('data/sports/football.json')]).then(function(v){
   try{var days={};if(v[0]&&Array.isArray(v[0].matches))days[today]=v[0];var merged=UefaCalendar.mergeDays(days,v[1],Date.now());
@@ -243,12 +241,12 @@ function fillNames(records){records.forEach(function(r){if(!r.perso)return;r.leg
 
 Promise.all([persoSimu(),load('data/tres-sur-tests.json'),load('data/paper-tests-v2.json'),load('data/safe-but-tests.json'),load('data/news-checks.json'),load('data/combi23-tests.json'),load('data/algo-mix-tests.json'),load('data/reel-tests.json'),load('data/simu-tests.json'),load('data/tres-sur-bas-tests.json'),load('data/combi-sur-tests.json'),load('data/basket-tennis-tests.json'),load('data/sports-paper-v1.json'),load('data/contextual-paper-v2.json'),load('data/football-model-policy.json')]).then(function(v){
   var perso=v.shift();NEWS=v[3];POLICY=v[13];
-  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[],v[10]&&v[10].records||[],v[11]&&v[11].records||[],v[12]&&v[12].records||[]).filter(function(r){return KINDS[r.method]&&RETIRED.indexOf(r.method)<0&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
+  var records=[].concat(v[0]&&v[0].records||[],v[1]&&v[1].records||[],v[2]&&v[2].records||[],v[4]&&v[4].records||[],v[5]&&v[5].records||[],v[6]&&v[6].records||[],v[7]&&v[7].records||[],v[8]&&v[8].records||[],v[9]&&v[9].records||[],v[10]&&v[10].records||[],v[11]&&v[11].records||[],v[12]&&v[12].records||[]).filter(function(r){return KINDS[r.method]&&(view==='history'||RETIRED.indexOf(r.method)<0)&&(!window.SportCatalog||!SportCatalog.isShown||r.sport==='mixed'||SportCatalog.isShown(r.sport));});
   if(perso.length)records=records.filter(function(r){return r.method!=='simu';}).concat(perso);
   var m=manual();
-  if(!records.length){box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.hidden=true;return;}
-  var days={};records.forEach(function(r){if(r.status!=='no_pick')(r.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;days[r.day]=1;});});
-  bets().forEach(function(b){(b.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;});});
+  if(!records.length){if(box)box.innerHTML='<div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Tickets indisponibles pour le moment. Réessaie après actualisation.</p>';if(bilan)bilan.innerHTML='<p>Aucun ticket enregistré dans les journaux disponibles.</p>';var archive=document.getElementById('ticketsHistory');if(archive)archive.textContent='Aucun ticket disponible dans les journaux.';renderReal();return;}
+  var days={};records.filter(function(r){return view!=='today'||r.day===parisDay(new Date());}).forEach(function(r){if(r.status!=='no_pick')(r.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;days[r.day]=1;});});
+  if(view!=='today')bets().forEach(function(b){(b.legs||[]).forEach(function(l){days[l.date||String(l.kickoff).slice(0,10)]=1;});});
   Promise.all(Object.keys(days).map(function(d){return load('data/days/'+d+'.json').then(function(doc){SCORES[d]=doc&&doc.matches||[];});})).then(function(){fillNames(records);document.addEventListener('matchcontextready',function(){renderToday(records,m);});renderToday(records,m);renderBilan(records,m);renderReal();
     // Scores en direct : les cartes et le bilan se mettent à jour pendant les matchs, sans recharger.
     if(window.LiveScores)LiveScores.watch(function(){return Object.keys(SCORES).reduce(function(a,k){return a.concat(SCORES[k]);},[]);},function(){renderToday(records,m);renderBilan(records,m);renderReal();});});

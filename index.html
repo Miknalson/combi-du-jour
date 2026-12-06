@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css?v=trends1">
+<link rel="stylesheet" href="style.css?v=navigation1">
 </head>
 <body><nav aria-label="Alertes" style="max-width:1120px;margin:auto;padding:12px 20px"><a href="notifications.html">🔔 Mes alertes Algo / Safe</a></nav>
 <div class="wrap">
@@ -22,17 +22,15 @@
       <h1>Combiné du Jour</h1>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
-      <nav class="nav" aria-label="Pages"><a href="./" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 8h8M8 12h5M8 16h8"/></svg> Analyse</a><a href="tickets.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6z"/><path d="M14 5v14" stroke-dasharray="2 2"/></svg> Tickets</a><a href="tableau.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 19V5M4 19h16M8 15v-4M13 15V7M18 15v-6"/></svg> Tableau de bord</a></nav>
+      <nav class="nav" aria-label="Pages"><a href="./" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 8h8M8 12h5M8 16h8"/></svg><span>Analyse</span></a><a href="tickets.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6z"/><path d="M14 5v14" stroke-dasharray="2 2"/></svg><span>Tickets</span></a><a href="historique.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 3 8M3 4v7h7M12 7v5l3 2"/></svg><span>Historique</span></a><a href="tableau.html"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 15v-4M13 15V7M18 15v-6"/></svg><span>Suivi</span></a></nav>
       <div class="status" id="status">Chargement des matchs…</div>
     </div>
   </header>
 <nav class="sport-tabs" aria-label="Choisir un sport"><a href="./" aria-current="page">Football</a><a href="sports.html?sport=basket">Basket</a><a href="sports.html?sport=tennis">Tennis</a><a href="safe.html">Safe du jour</a></nav>
 
   <section id="dailyTrends" class="daily-trends" aria-label="Tendances quotidiennes des matchs"><h2>Tendances de chaque match</h2></section>
-<section id="matchAnalyses" aria-label="Analyse sportive des matchs"><h2>Analyse sportive des matchs</h2><p>Chargement des fiches sourcées…</p></section>
-<section class="today-tickets" id="todayTickets" aria-label="Tickets du jour" aria-live="polite"><div class="tt-title"><h2>Tickets du jour</h2></div><p class="tt-empty">Chargement des tickets…</p></section>
-  <section class="today-bilan" id="realBets" aria-label="Mes vrais paris"></section>
-  <section class="today-bilan" id="todayBilan" aria-label="Bilan des tickets"></section>
+<details class="module-disclosure"><summary>Analyses détaillées des matchs</summary><section id="matchAnalyses" aria-label="Analyse sportive des matchs"><h2>Analyse sportive des matchs</h2><p>Chargement des fiches sourcées…</p></section></details>
+<p class="page-links"><a class="btn" href="tickets.html">Voir les tickets retenus</a><a href="historique.html">Consulter l’historique</a></p>
 
   <div class="more-label">Pour aller plus loin</div>
   <details class="module-disclosure" id="detailModule"><summary>Algo en détail, autres jours et simulation personnelle</summary>
@@ -98,12 +96,7 @@
   </section>
   </details>
 
-  <details class="module-disclosure"><summary>Consulter les anciennes simulations</summary>
-  <section>
-    <div class="head"><h2>Historique d’exploration · hors protocole v1</h2><div class="hint">Le combiné proposé chaque jour passé (enregistré sur cet appareil), ou recalculé avec tes réglages actuels si tu n'avais pas ouvert l'appli ce jour-là.</div></div>
-    <div id="history"></div>
-  </section>
-  </details>
+
 
   <details class="module-disclosure" id="uefaModule"><summary>Calendrier des coupes d’Europe</summary>
   <div class="disc-body">
@@ -119,6 +112,22 @@
   </div>
   </details>
 
+  <details class="module-disclosure" id="settingsModule"><summary>Collecte et filtre d’actualité</summary><div class="disc-body">  <!-- Collecte manuelle (demandée par Nano le 29/11/2026) : ouvre la page GitHub du relevé, où « Run workflow » le lance tout de suite.
+       Un vrai bouton direct demanderait de mettre une clé GitHub dans la page, que tout le monde pourrait lire. -->
+  <div class="manual-collect"><a class="mc-btn" href="https://github.com/Miknalson/combi-du-jour/actions/workflows/cotes-sports.yml" target="_blank" rel="noopener">⟳ Lancer la collecte maintenant</a><span class="mc-help">Sur GitHub : touche « Run workflow », puis encore « Run workflow ». Les tickets arrivent 3 à 5 min après, recharge la page.</span></div>
+  <!-- Filtre IA (OpenAI) arrêt / réactivation, demandé par Nano le 29/11/2026. Même principe : ouvre le workflow GitHub, aucune clé dans la page.
+       L'état est lu sur la branche main (raw.githubusercontent.com) pour être à jour sans attendre la publication du site. -->
+  <div class="manual-collect" id="aiToggle"><a class="mc-btn" id="aiBtn" href="https://github.com/Miknalson/combi-du-jour/actions/workflows/filtre-ia-off.yml" target="_blank" rel="noopener">⏸ Arrêter le filtre IA</a><span class="mc-help" id="aiState">Filtre IA (vérification de l’actu des matchs par OpenAI) : état en cours de lecture…</span></div>
+  <script>
+  (function(){var REPO='https://github.com/Miknalson/combi-du-jour/actions/workflows/';
+   function show(on,at){var b=document.getElementById('aiBtn'),t=document.getElementById('aiState');
+    b.href=REPO+(on?'filtre-ia-off.yml':'filtre-ia-on.yml');b.textContent=on?'⏸ Arrêter le filtre IA':'▶ Réactiver le filtre IA';
+    t.textContent='Filtre IA (actu des matchs par OpenAI) : '+(on?'ACTIF':'ARRÊTÉ, aucun crédit OpenAI dépensé')+(at?' · depuis le '+new Date(at).toLocaleString('fr-FR',{timeZone:'Europe/Paris',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'')+'. Sur GitHub, touche deux fois « Run workflow » ; l’état change ici en 1 à 5 min.';}
+   function get(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();});}
+   get('https://raw.githubusercontent.com/Miknalson/combi-du-jour/main/data/ai-filter.json?t='+Date.now()).catch(function(){return get('data/ai-filter.json');})
+    .then(function(d){show(d.enabled!==false,d.updatedAt);}).catch(function(){show(true,null);});})();
+  </script>
+</div></details>
   <details class="module-disclosure" id="protocolModule"><summary>Protocole fictif et état de la collecte</summary>
   <div class="disc-body">
 <aside class="protocol-link"><strong>Protocole fictif multisport v2</strong><p>Mises enregistrées automatiquement en fictif : 100 € par Safe et 50 € par Algo, sur des cotes API récentes.</p><a href="tableau.html#paperProtocolV2">Voir les tickets de référence et leurs résultats figés</a></aside>
@@ -166,9 +175,9 @@
 <script src="model-view.js"></script>
 <script src="live-scores.js?v=3"></script>
 <script src="bet-results.js"></script>
-<script src="daily-trends.js?v=1"></script>
+<script src="daily-trends.js?v=navigation1"></script>
 <script src="match-analysis.js?v=1"></script>
-<script src="today-tickets.js?v=16"></script>
+
 <script>
 (function(){
 "use strict";
@@ -390,6 +399,7 @@ function proposalCombo(date){
   })};
 }
 function renderHistory(){
+  if(!document.getElementById('history'))return;
   var t = today(), rows=[], won=0, lost=0;
   sortedDates().filter(function(d){ return d<t; }).reverse().slice(0,30).forEach(function(d){
     var c = proposalCombo(d) || bestCombos(state.days[d].matches, 1, false)[0];

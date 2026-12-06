@@ -19,7 +19,7 @@ with sync_playwright() as p:
   mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}.get(f.suffix,'application/octet-stream')
   r.fulfill(status=200,content_type=mime,body=f.read_bytes())
  page.route('**/*',route)
- for file in ['tickets.html','index.html']:
+ for file in ['index.html']:
   page.goto('https://combi.test/'+file);page.locator('#matchAnalyses .context-card').first.wait_for(state='attached')
   page.locator('#matchAnalyses .context-card').first.evaluate('(e)=>e.open=true')
   text=page.locator('#matchAnalyses').text_content();assert 'Composition officielle non confirmée' in text;assert 'xG : non collectés' in text
@@ -33,6 +33,6 @@ with sync_playwright() as p:
   links=page.locator('.context-link')
   if links.count():
    href=links.first.get_attribute('href');page.goto('https://combi.test/'+file+href);page.wait_for_function('(id)=>document.getElementById(id)?.open',arg=href[1:])
- page.goto('https://combi.test/tickets.html#context-older-test-19');page.wait_for_function("document.getElementById('context-older-test-19')?.open")
+ page.goto('https://combi.test/index.html#context-older-test-19');page.wait_for_function("document.getElementById('context-older-test-19')?.open")
  assert not errors,errors
- page.set_viewport_size({'width':390,'height':844});page.locator('#matchAnalyses .context-card').first.screenshot(path='/tmp/combi-match-analysis-mobile.png');b.close();print('OK : fiches, sources, liens depuis les tickets, huit vues, aucun formulaire réel ni erreur JS.')
+ page.set_viewport_size({'width':390,'height':844});page.locator('#matchAnalyses .context-card').first.screenshot(path='/tmp/combi-match-analysis-mobile.png');b.close();print('OK : fiches, sources, liens depuis les tickets, quatre vues, aucun formulaire réel ni erreur JS.')

@@ -16,8 +16,8 @@ with sync_playwright() as p:
         mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}.get(file.suffix,'application/octet-stream')
         r.fulfill(status=200,content_type=mime,body=file.read_bytes())
     page.route('**/*',route)
-    for file in ['index.html','tickets.html']:
-        page.goto('https://combi.test/'+file);page.locator('#dailyTrends .trend-card').first.wait_for()
+    for file in ['index.html','historique.html']:
+        page.goto('https://combi.test/'+file);page.locator('#dailyTrends').evaluate('(e)=>{for(let p=e.parentElement;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;}');page.locator('#dailyTrends .trend-card').first.wait_for()
         assert page.locator('#dailyTrends .trend-card').count()==20
         assert str(TOTAL)+' matchs du calendrier' in page.locator('.trend-count').text_content()
         assert str(MODELS)+' tendances sportives' in page.locator('.trend-count').text_content()
@@ -34,9 +34,11 @@ with sync_playwright() as p:
         page.locator('[data-trend-league]').select_option('')
         while page.locator('[data-trend-more]').count():page.locator('[data-trend-more]').click()
         assert page.locator('#dailyTrends .trend-card').count()==TOTAL
-        page.locator('[data-trend-day]').fill('2026-10-01');page.locator('[data-trend-day]').dispatch_event('change');page.wait_for_function("document.querySelector('[data-trend-results]').textContent.includes('Aucune tendance enregistrée')")
-        assert page.locator('#dailyTrends .trend-card').count()==0
-        assert page.locator('#todayTickets').count()==1
+        if file=='historique.html':
+            page.locator('[data-trend-day]').fill('2026-10-01');page.locator('[data-trend-day]').dispatch_event('change');page.wait_for_function("document.querySelector('[data-trend-results]').textContent.includes('Aucune tendance enregistrée')")
+            assert page.locator('#dailyTrends .trend-card').count()==0
+        else:assert page.locator('[data-trend-day]').count()==0
+        assert page.locator('#todayTickets').count()==0
     assert not errors,errors
     page.goto('https://combi.test/');page.locator('#dailyTrends .trend-card').first.wait_for();page.set_viewport_size({'width':390,'height':844});page.locator('#dailyTrends .trend-card').first.screenshot(path='/tmp/daily-trend-mobile.png');b.close()
 print('OK : 61 matchs, sources distinctes, recherche, championnat, pagination, archive manquante, huit vues, aucun formulaire réel.')

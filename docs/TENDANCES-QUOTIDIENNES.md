@@ -1,7 +1,7 @@
 # Tendances quotidiennes et tickets retenus
 
 La section « Tendances de chaque match » décrit toutes les rencontres du calendrier
-du jour à Paris, sur Analyse et Tickets. Elle est indépendante du sélecteur de tickets.
+du jour à Paris, sur Analyse et dans les archives de la page Historique. Elle est indépendante du sélecteur de tickets.
 Une absence de pari admissible ne supprime plus la lecture du match.
 
 Trois sources sont explicitement distinguées :

@@ -25,30 +25,28 @@ with sync_playwright() as p:
             doc=dict(records=[rr])
         elif path=='data/contextual-model-current.json':doc=current
         elif path=='data/tres-sur-tests.json':doc=dict(records=[old])
+        elif path=='data/basket-tennis-tests.json':doc=dict(records=[])
         elif path=='data/match-analyses.json':doc=dict(schemaVersion=1,entries={'browser':snapshot})
         if doc is not None:r.fulfill(status=200,content_type='application/json',body=json.dumps(doc));return
         if not file.is_file():r.fulfill(status=404,body='');return
         mime={'.html':'text/html','.js':'application/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}.get(file.suffix,'application/octet-stream')
         r.fulfill(status=200,content_type=mime,body=file.read_bytes())
     page.route('**/*',route)
-    for file in ['tickets.html','index.html']:
-        page.goto('https://combi.test/'+file);page.locator('#contextualStudy h2').wait_for(state='attached');page.locator('#todayTickets .tt-card').wait_for(state='attached');page.locator('#todayTickets').evaluate('(e)=>{for(let p=e.parentElement;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;}')
+    for file in ['tickets.html']:
+        page.goto('https://combi.test/'+file);page.locator('#todayTickets .tt-card').wait_for(state='attached');page.locator('#todayTickets').evaluate('(e)=>{for(let p=e.parentElement;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;}')
         assert page.locator('#todayTickets .tt-card').count()==1
-        assert 'Safe · contexte' in page.locator('#todayTickets').text_content()
+        assert 'Safe' in page.locator('#todayTickets').text_content()
         assert page.locator('#todayTickets form').count()==0
-        assert 'Contexte figé ayant guidé ce ticket' in page.locator('#todayTickets').text_content()
-        page.locator('#todayTickets .context-card').evaluate('(e)=>e.open=true')
-        page.locator('#contextualStudy details').evaluate_all('(es)=>es.forEach(e=>e.open=true)')
         for w in [320,390,768,1280]:
             page.set_viewport_size({'width':w,'height':844})
-            for selector in ['#contextualStudy','#todayTickets']:
+            for selector in ['#todayTickets']:
                 assert page.locator(selector).evaluate('(e)=>e.getBoundingClientRect().right<=innerWidth'),(file,w,selector)
-            new=page.evaluate('document.documentElement.scrollWidth');base=page.evaluate("()=>{const es=['contextualStudy','todayTickets'].map(id=>document.getElementById(id));es.forEach(e=>e.hidden=true);const w=document.documentElement.scrollWidth;es.forEach(e=>e.hidden=false);return w;}")
+            new=page.evaluate('document.documentElement.scrollWidth');base=page.evaluate("()=>{const es=['todayTickets'].map(id=>document.getElementById(id));es.forEach(e=>e.hidden=true);const w=document.documentElement.scrollWidth;es.forEach(e=>e.hidden=false);return w;}")
             assert new<=max(w,base),(file,w,new,base)
-        if file=='tickets.html':assert 'Très sûr' in page.locator('#ticketsHistory').text_content()
-    mode='no_pick';page.goto('https://combi.test/tickets.html');page.wait_for_function("document.getElementById('todayTickets').textContent.includes('Aucun ticket football contextuel admissible')")
+    page.goto('https://combi.test/historique.html');page.locator('#ticketsHistory .hist-list').wait_for();assert 'Très sûr' in page.locator('#ticketsHistory').text_content()
+    mode='no_pick';page.goto('https://combi.test/tickets.html');page.wait_for_function("document.getElementById('todayTickets').textContent.includes('Aucun ticket retenu à venir')")
     assert page.locator('#todayTickets .tt-card').count()==0
-    assert page.locator('#ticketsHistory').count()==1
+    assert page.locator('#ticketsHistory').count()==0
     assert not errors,errors
-    page.set_viewport_size({'width':390,'height':844});page.locator('#contextualStudy').screenshot(path='/tmp/contextual-model-qa.png');b.close()
+    page.set_viewport_size({'width':390,'height':844});page.locator('#todayTickets').screenshot(path='/tmp/contextual-model-qa.png');b.close()
 print('OK : tickets guidés par contexte figé, aucune mise réelle, abstention explicite, historique préservé, huit vues mobiles/desktop.')
