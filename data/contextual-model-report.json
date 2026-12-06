@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "modelId": "sports-context-v2",
+  "mode": "paper",
+  "realMoneyEnabled": false,
+  "productionEnabled": false,
+  "oddsAreModelInputs": false,
+  "features": [
+    "intercept",
+    "elo_difference",
+    "opponent_adjusted_form",
+    "recent_goal_difference",
+    "venue_goal_difference",
+    "domestic_rest_difference"
+  ],
+  "baseParameters": {
+    "rho": -0.04,
+    "theta": [
+      0.7098117277079139,
+      -0.15960330986891696,
+      0.06347210453014952
+    ],
+    "selected": "poisson-calibre"
+  },
+  "selected": "contextual",
+  "regularization": 10.0,
+  "coefficients": [
+    [
+      0.18423728865472844,
+      0.9822854389148933,
+      -0.17719247415412556,
+      0.6341407838131431,
+      -1.3542181252969987,
+      0.13152881634674704
+    ],
+    [
+      0.09958205117482107,
+      0.5906620794335908,
+      -0.02902021193059439,
+      -0.042610646750237124,
+      -0.5354693946673825,
+      0.02168332629573293
+    ]
+  ],
+  "selection": [
+    {
+      "name": "base",
+      "regularization": null,
+      "coefficients": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "validation": {
+        "matches": 5375,
+        "logLoss": 1.0050722321661065,
+        "brier": 0.6003118299428305,
+        "accuracy": 0.5092093023255814
+      }
+    },
+    {
+      "name": "contextual",
+      "regularization": 10.0,
+      "coefficients": [
+        [
+          0.18423728865472844,
+          0.9822854389148933,
+          -0.17719247415412556,
+          0.6341407838131431,
+          -1.3542181252969987,
+          0.13152881634674704
+        ],
+        [
+          0.09958205117482107,
+          0.5906620794335908,
+          -0.02902021193059439,
+          -0.042610646750237124,
+          -0.5354693946673825,
+          0.02168332629573293
+        ]
+      ],
+      "validation": {
+        "matches": 5375,
+        "logLoss": 0.9978373731018574,
+        "brier": 0.5947219264084129,
+        "accuracy": 0.5166511627906977
+      }
+    },
+    {
+      "name": "contextual",
+      "regularization": 100.0,
+      "coefficients": [
+        [
+          0.06430612956888755,
+          0.5430978243492064,
+          -0.056303286563560956,
+          0.223064892105333,
+          -0.46095548429698247,
+          0.04265885142014253
+        ],
+        [
+          0.024249584518592132,
+          0.208785809922407,
+          -0.04996090444537368,
+          -0.03783543426215444,
+          -0.020019194093404392,
+          -0.0071019508746015285
+        ]
+      ],
+      "validation": {
+        "matches": 5375,
+        "logLoss": 0.9992607370295917,
+        "brier": 0.5960602313245381,
+        "accuracy": 0.5112558139534884
+      }
+    },
+    {
+      "name": "contextual",
+      "regularization": 1000.0,
+      "coefficients": [
+        [
+          0.004349664134832838,
+          0.13228306277415583,
+          0.000809628914961137,
+          0.05080401914994075,
+          -0.049091993171321645,
+          0.005410511535914325
+        ],
+        [
+          0.002468821727728001,
+          0.016750276420055697,
+          -0.012314544665494377,
+          -0.00961487705164709,
+          0.009190474187749063,
+          -0.0015518669766697408
+        ]
+      ],
+      "validation": {
+        "matches": 5375,
+        "logLoss": 1.0032363669786395,
+        "brier": 0.5990061323055881,
+        "accuracy": 0.5110697674418605
+      }
+    }
+  ],
+  "periods": {
+    "train": {
+      "start": "2009-08-07",
+      "end": "2019-06-02",
+      "matches": 18162
+    },
+    "validation": {
+      "start": "2019-08-09",
+      "end": "2022-05-29",
+      "matches": 5375
+    },
+    "test": {
+      "start": "2022-08-05",
+      "end": "2024-11-10",
+      "matches": 4131
+    }
+  },
+  "sourceFiles": [
+    {
+      "league": "PL",
+      "url": "https://raw.githubusercontent.com/nm2890/football-data/279978313f9c16a210fa80e8986fa22f0f866fba/data/england/premier-league.csv",
+      "sha256": "974c3832901d87bc852dfbff3f6a392959eddd97aa69e214f382c63431c50b46"
+    },
+    {
+      "league": "L1",
+      "url": "https://raw.githubusercontent.com/nm2890/football-data/279978313f9c16a210fa80e8986fa22f0f866fba/data/france/ligue-1.csv",
+      "sha256": "dfc4d57c4794ecbd7ead051897a3d886ba4978b56c6f2fa5656e17ef42ed367c"
+    },
+    {
+      "league": "BL",
+      "url": "https://raw.githubusercontent.com/nm2890/football-data/279978313f9c16a210fa80e8986fa22f0f866fba/data/germany/bundesliga.csv",
+      "sha256": "857b5e4cc3eace5f34b9beb709003e57993f509089da70f3793c2cb7edc64d0a"
+    },
+    {
+      "league": "SA",
+      "url": "https://raw.githubusercontent.com/nm2890/football-data/279978313f9c16a210fa80e8986fa22f0f866fba/data/italy/serie-a.csv",
+      "sha256": "50f32bd7f7d3570e2f609f809736166d5519f49a827ce00145c3dba300e94df9"
+    },
+    {
+      "league": "LIGA",
+      "url": "https://raw.githubusercontent.com/nm2890/football-data/279978313f9c16a210fa80e8986fa22f0f866fba/data/spain/laliga.csv",
+      "sha256": "4b71934067f9e349e96a31df8ff312ff3d323ce95423560e3fdc655ae2df4008"
+    }
+  ],
+  "test": {
+    "contextual": {
+      "matches": 4131,
+      "logLoss": 0.9868489085454752,
+      "brier": 0.5885716905441929,
+      "accuracy": 0.5272331154684096
+    },
+    "baseline": {
+      "matches": 4131,
+      "logLoss": 0.9981744471499229,
+      "brier": 0.5960161465810228,
+      "accuracy": 0.5206971677559913
+    },
+    "market": {
+      "matches": 4131,
+      "logLoss": 0.9710784577041974,
+      "brier": 0.5778119646159007,
+      "accuracy": 0.5347373517308158
+    }
+  },
+  "rules": {
+    "tres_sur": {
+      "tickets": 0,
+      "wins": 0,
+      "stakeUnits": 0,
+      "netUnits": 0.0,
+      "roi": null,
+      "roi95": null,
+      "expectedWins": 0.0,
+      "profitableEvidence": false,
+      "drawdownUnits": 0.0
+    },
+    "safe": {
+      "tickets": 116,
+      "wins": 60,
+      "stakeUnits": 116,
+      "netUnits": -11.52,
+      "roi": -0.0993103448275862,
+      "roi95": [
+        -0.2432482492997199,
+        0.0555764657079646
+      ],
+      "expectedWins": 77.56937805316718,
+      "profitableEvidence": false,
+      "drawdownUnits": 19.63
+    },
+    "algo": {
+      "tickets": 13,
+      "wins": 2,
+      "stakeUnits": 13,
+      "netUnits": -8.2928,
+      "roi": -0.6379076923076923,
+      "roi95": [
+        -1.0,
+        -0.10094978021978283
+      ],
+      "expectedWins": 7.048024906499842,
+      "profitableEvidence": false,
+      "drawdownUnits": 8.8088
+    }
+  },
+  "baselineRules": {
+    "safe": {
+      "tickets": 62,
+      "wins": 29,
+      "stakeUnits": 62,
+      "netUnits": -10.02,
+      "roi": -0.16161290322580643,
+      "roi95": [
+        -0.3832730158730159,
+        0.06400714285714279
+      ],
+      "expectedWins": 40.88208734087703,
+      "profitableEvidence": false,
+      "drawdownUnits": 11.6
+    },
+    "algo": {
+      "tickets": 2,
+      "wins": 1,
+      "stakeUnits": 2,
+      "netUnits": 0.516,
+      "roi": 0.258,
+      "roi95": [
+        -1.0,
+        1.516
+      ],
+      "expectedWins": 1.0309934681208737,
+      "profitableEvidence": false,
+      "drawdownUnits": 1.0
+    }
+  },
+  "fullContextBacktested": false,
+  "confirmatory": false,
+  "limitations": [
+    "Période de test déjà explorée : comparaison exploratoire uniquement.",
+    "Cotes moyennes d’ouverture historiques : pas des prix Winamax exécutés.",
+    "Absences horodatées et repos toutes compétitions indisponibles historiquement : les rendements testent le noyau sportif et les filtres de forme, pas le système complet.",
+    "Les effets des absences ne sont pas chiffrés : une alerte ou une vérification manquante bloque le nouveau ticket.",
+    "Repos du modèle calculé dans le championnat ; le filtre prospectif ajoute le repos toutes compétitions connu.",
+    "Équipes, compétitions, xG ou compositions non couvertes ne reçoivent aucune donnée inventée."
+  ]
+}

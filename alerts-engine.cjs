@@ -12,6 +12,11 @@ function outage(src,now){
  var base={day:day,checkedAt:new Date(now).toISOString(),matchesLeft:left,footballUpdatedAt:src.football&&src.football.updatedAt||null,goalsUpdatedAt:src.goals&&src.goals.updatedAt||null};
  if(!left)return Object.assign(base,{status:'ok',reasons:[],message:'Plus de match de football à relever aujourd’hui.'});
  if(parisHour(now)<8)return Object.assign(base,{status:'waiting',reasons:[],message:'Collecte du matin pas encore passée.'});
+ if(src.contextual){
+  var current=src.contextualCurrent||{},records=src.contextual.records||[];
+  if(records.some(function(r){return r.day===day;}))return Object.assign(base,{status:'ok',reasons:[],message:'Analyse contextuelle effectuée : ticket fictif ou abstention enregistrée. Aucun pari placé.'});
+  return Object.assign(base,{status:'waiting',reasons:[],message:current.status==='suspended'?'Modèle contextuel suspendu : historique conservé.':'En attente de cotes fraîches et de données suffisantes pour l’analyse contextuelle. Aucun ticket forcé.'});
+ }
  var has=function(records,test){return (records||[]).some(function(r){return r.day===day&&test(r);});};
  var reasons=[];
  if(!has(src.tresSur&&src.tresSur.records,function(r){return r.method==='tres_sur';}))reasons.push('Très sûr non créé');

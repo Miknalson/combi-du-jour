@@ -49,6 +49,12 @@ async function ask(list){
 // Sélections que chaque ticket encore à figer aujourd'hui prendrait avec les données filtrées.
 // Même enchaînement que le workflow (ticket-spread.js) : chaque ticket écarte les matchs déjà pris par les précédents.
 function pendingLegs(sports,dayDoc,list,journals){
+  let contextCandidates=null;
+  const candidateFile=path.join(root,'data/contextual-candidates.json');
+  if(fs.existsSync(candidateFile)){
+    const c=read(candidateFile,{}),at=Date.parse(c.asOf);
+    contextCandidates=Number.isFinite(at)&&now-at>=0&&now-at<=3600000?(c.legs||[]).filter(l=>!N.isExcluded(l,list)):[];
+  }
   const legs=[],f=s=>N.apply(sports[s],list,s);
   let used=Spread.legsOf([].concat(...Object.values(journals).map(j=>j&&j.records||[])),today);
   const take=t=>{if(t){legs.push(...t.legs);used=used.concat(Spread.ticketLegs(t));}};
@@ -62,7 +68,7 @@ function pendingLegs(sports,dayDoc,list,journals){
   // Ticket Combiné 2 à 3 retiré le 29/11/2026 à la demande de Nano.
   if(!journals.but.records.some(r=>r.id===B.rules.version+'|'+today+'|football'))take(B.build([foot(N.apply(goals,list,'football')),foot(f('football'))],now).ticket);
   // Ticket Algo (victoires + buts, cote 3 à 5) retiré le 29/11/2026 à la demande de Nano (0 gagné sur 4).
-  return legs;
+  return contextCandidates===null?legs:contextCandidates.concat(legs.filter(l=>l.sport&&l.sport!=='football'));
 }
 
 (async()=>{

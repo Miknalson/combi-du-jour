@@ -55,6 +55,15 @@ on:
       - 'news-filter.js'
       - 'scripts/news_filter.cjs'
       - 'tests/news-filter.test.cjs'
+      - 'scripts/contextual_probability.py'
+      - 'scripts/contextual_paper.py'
+      - 'scripts/research_contextual.py'
+      - 'scripts/settle_legacy_football.cjs'
+      - 'data/contextual-model-report.json'
+      - 'data/football-model-policy.json'
+      - 'contextual-study.js'
+      - 'tests/test_contextual*.py'
+      - 'tests/contextual*.cjs'
       - 'scripts/sports_probability.py'
       - 'scripts/sports_paper.py'
       - 'tests/test_sports_model.py'
@@ -115,6 +124,8 @@ jobs:
           node tests/sports-combos.test.cjs
           node tests/match-analysis.test.cjs
           python -m unittest discover -s tests -p 'test_match_context.py'
+          python -m unittest discover -s tests -p 'test_contextual_model.py'
+          node tests/contextual-study.test.cjs
           node tests/sports-study.test.cjs
           node tests/safe.test.cjs
           python -m unittest discover -s tests -p 'test_sports_model.py'
@@ -137,6 +148,11 @@ jobs:
           python -m unittest discover -s tests -p 'test_scores.py'
           python -m unittest discover -s tests -p 'test_oddspapi_football.py'
           python -m unittest discover -s tests -p 'test_collection_health.py'
+      - name: Vérifier l'apprentissage chronologique (modification du code seulement)
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -m pip install -r scripts/requirements-research.txt
+          python -m unittest discover -s tests -p 'test_contextual_research.py'
       - name: Détecter une modification du collecteur
         id: quote_changes
         if: github.event_name == 'push'
@@ -190,6 +206,10 @@ jobs:
         if: github.event.schedule != '7,22,37,52 11-22 * * *'
         continue-on-error: true
         run: npm ci --omit=dev --no-audit --no-fund
+      - name: Collecter le contexte AVANT la sélection (ESPN public, budget limité)
+        run: python scripts/collect_match_history.py --fetch --max-requests 12
+      - name: Préparer les candidats sportifs pour le filtre actualité
+        run: python scripts/contextual_paper.py --preview
       - name: Écarter les matchs douteux (actu de dernière minute, IA)
         if: github.event.schedule != '7,22,37,52 11-22 * * *'
         # Lit les nouvelles des seuls matchs que les tickets du jour vont prendre. Sans clé ou en cas d'erreur, rien n'est écarté.
@@ -198,35 +218,18 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: node scripts/news_filter.cjs
-      # Ordre = priorité : un match pris par un ticket est retiré des suivants (ticket-spread.js).
-      - name: Consigner le ticket Réel (le plus sûr, cote 1,50 à 3)
-        continue-on-error: true
-        run: node scripts/reel.cjs
-      - name: Consigner le Combiné très sûr fictif (2 à 3 victoires, cote 1,50 à 2,20)
-        continue-on-error: true
-        run: node scripts/combi_sur.cjs
-      - name: Consigner le ticket Très sûr fictif
-        continue-on-error: true
-        run: node scripts/tres_sur.cjs
-      - name: Consigner le ticket Très sûr 1,20 fictif (cote 1,20 à 1,35)
-        continue-on-error: true
-        run: node scripts/tres_sur_bas.cjs
-      - name: Consigner les tests fictifs sans passer d’ordre
+      - name: Régler les anciens tickets football sans en créer de nouveaux
+        run: node scripts/settle_legacy_football.cjs
+      - name: Poursuivre les tests fictifs des autres sports
         continue-on-error: true
         run: node scripts/paper_multi_tests.cjs
-      - name: Consigner le ticket BTTS Oui fictif (2 matchs minimum, avant l’Algo qui prenait ses matchs)
-        continue-on-error: true
-        run: node scripts/safe_but.cjs
-      - name: Consigner le ticket Simulation fictif (simulation personnelle, handicaps, cote 2 à 3)
-        continue-on-error: true
-        run: node scripts/simu.cjs
+      - name: Consigner Très sûr, Safe et Algo contextuels (fictifs uniquement)
+        run: python scripts/contextual_paper.py
       - name: Consigner les tickets Basket et Tennis fictifs (victoires Winamax, cote 1,50 à 2,20) et les régler (ESPN)
         continue-on-error: true
         run: node scripts/basket_tennis.cjs
       - name: Consigner Safe et Algo sportifs en mises fictives uniquement
         run: python scripts/sports_paper.py
-      - name: Construire les fiches contextuelles sourcées (sans pari)
-        run: python scripts/collect_match_history.py --fetch --max-requests 12
       - name: Notifier les propositions sans passer de pari
         if: github.event.schedule != '25 23 * * *' && github.event.schedule != '7,22,37,52 11-22 * * *' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Scores du '))
         id: notifications
@@ -243,10 +246,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Relevé de 15 min : ne publier que s'il y a un nouveau score ou un ticket réglé (pas seulement des horodatages).
-          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/basket-tennis-tests.json data/paper-tests-v2.json data/paper-tests-v1.json data/sports-paper-v1.json data/match-analyses.json; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/basket-tennis-tests.json data/paper-tests-v2.json data/paper-tests-v1.json data/sports-paper-v1.json data/match-analyses.json data/contextual-paper-v2.json; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git add data/sports/ data/days/ data/index.json
           git add data/sports-model-current.json data/sports-paper-v1.json
           git add data/match-history.json data/match-analyses.json
+          git add data/contextual-paper-v2.json data/contextual-model-current.json data/contextual-candidates.json
           if [ -f data/football-market-coverage.json ]; then git add data/football-market-coverage.json; fi
           if [ -f data/quote-budget.json ]; then git add data/quote-budget.json; fi
           if [ -f data/scores-health.json ]; then git add data/scores-health.json; fi

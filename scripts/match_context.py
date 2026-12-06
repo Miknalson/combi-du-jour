@@ -10,7 +10,7 @@ from update_scores import same_team,team,CLUB_WORDS
 from sports_paper import stamp,final
 import re,unicodedata
 PARIS=ZoneInfo('Europe/Paris')
-JOURNALS=['reel-tests.json','tres-sur-tests.json','tres-sur-bas-tests.json','combi-sur-tests.json','paper-tests-v2.json','safe-but-tests.json','simu-tests.json','basket-tennis-tests.json','sports-paper-v1.json']
+JOURNALS=['contextual-paper-v2.json','reel-tests.json','tres-sur-tests.json','tres-sur-bas-tests.json','combi-sur-tests.json','paper-tests-v2.json','safe-but-tests.json','simu-tests.json','basket-tennis-tests.json','sports-paper-v1.json']
 
 def read(p,default):
     try:return json.loads(p.read_text())
@@ -44,7 +44,8 @@ def targets(root,now,limit=16):
         for c in news['days'].get(day,{}).get('checks',{}).values():add(c)
     # Couvrir les rencontres du jour même si aucun ticket n'a encore été figé.
     for m in read(root/'data/days'/f'{today}.json',{'matches':[]})['matches']:add(m)
-    return sorted(by.values(),key=lambda m:(stamp(m['kickoff']).date()!=today,not bool(m['refs']),m['kickoff']))[:limit]
+    for m in read(root/'data/sports/football.json',{'matches':[]})['matches']:add(m)
+    return sorted(by.values(),key=lambda m:(stamp(m['kickoff']).astimezone(PARIS).date()!=today,m['league'] not in ('PL','L1','BL','SA','LIGA'),not bool(m['refs']),m['kickoff']))[:limit]
 
 def local_history(root,now):
     out=[]

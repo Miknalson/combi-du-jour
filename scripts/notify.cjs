@@ -7,7 +7,7 @@ function saveStatus(value){fs.writeFileSync(statusFile,JSON.stringify({...value,
 function checkOutage(now){
  const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(now));
  const previous=read('outage-status.json',null);
- const result=A.outage({day:read('days/'+day+'.json',null),football:read('sports/football.json',null),goals:read('sports/football-goals.json',null),tresSur:read('tres-sur-tests.json',{records:[]}),paper:read('paper-tests-v2.json',{records:[]})},now);
+ const result=A.outage({day:read('days/'+day+'.json',null),football:read('sports/football.json',null),goals:read('sports/football-goals.json',null),tresSur:read('tres-sur-tests.json',{records:[]}),paper:read('paper-tests-v2.json',{records:[]}),contextual:read('contextual-paper-v2.json',null),contextualCurrent:read('contextual-model-current.json',null)},now);
  result.since=result.status==='panne'?(previous&&previous.status==='panne'&&previous.since?previous.since:result.checkedAt):null;
  result.alertedDay=previous&&previous.alertedDay||null;
  return {result,previous};

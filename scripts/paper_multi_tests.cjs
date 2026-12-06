@@ -7,7 +7,8 @@ const hashes=Object.fromEntries(names.map(n=>[n,hash(n)]));
 const old=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{schemaVersion:2,manifest:{rules:P.rules,sourceHashes:hashes,startedAt:new Date(now).toISOString()},records:[]};
 // Modifications reconnues sans effet sur les tickets (affichage seulement) : le journal continue avec les nouvelles empreintes.
 // La plus récente en premier : find() garde la première qui couvre les fichiers modifiés.
-const AMENDMENTS=[{id:'2026-11-30-algo-victoires-seules',files:['paper-engine.js','scripts/paper_multi_tests.cjs'],reason:'Correction : l’Algo victoires ne prend plus que des victoires (1 ou 2). Depuis l’ajout des marchés buts le 25/11 il prenait aussi des « Plus de 2,5 buts ». Fourchette 3 à 5, probabilités et mises inchangées.'},
+const AMENDMENTS=[{id:'2026-12-06-football-contextuel',files:['scripts/paper_multi_tests.cjs'],reason:'Les nouvelles propositions football passent dans contextual-paper-v2.json. Anciens tickets conservés et réglés ; autres sports inchangés.'},
+ {id:'2026-11-30-algo-victoires-seules',files:['paper-engine.js','scripts/paper_multi_tests.cjs'],reason:'Correction : l’Algo victoires ne prend plus que des victoires (1 ou 2). Depuis l’ajout des marchés buts le 25/11 il prenait aussi des « Plus de 2,5 buts ». Fourchette 3 à 5, probabilités et mises inchangées.'},
  {id:'2026-11-23-affichage-sports',files:['sport-catalog.js','scripts/paper_multi_tests.cjs'],reason:'Rugby, football américain et hockey masqués dans l’interface ; règlement des tickets en attente même si le journal est suspendu. Règles et collecte inchangées.'},{id:'2026-11-23-reglement-direct',files:['paper-engine.js','scripts/paper_multi_tests.cjs'],reason:'Tickets réglés dès les scores finaux du jour (un pari perdu suffit pour perdre le ticket). Choix des tickets, cotes et mises inchangés.'},
  {id:'2026-11-29-combine-tres-sur',files:['ticket-spread.js','scripts/paper_multi_tests.cjs'],reason:'Le Combiné très sûr (nouveau, juste après le Réel) est ajouté à la liste des tickets qui se partagent les matchs du jour. Règles Safe/Algo, cotes et mises inchangées.'}];
 function changed(){return names.filter(n=>(old.manifest.sourceHashes||{})[n]!==hashes[n]);}
@@ -24,7 +25,7 @@ if(JSON.stringify(old.manifest.rules)!==JSON.stringify(P.rules)||JSON.stringify(
  // Pas de nouveau ticket, mais les tickets déjà enregistrés sont quand même réglés avec les scores.
  const sc=scoresFor(old);old.records=old.records.map(r=>P.settle(r,sc,Safe.paris(now)));save(file,old);
  save(statusFile,{status:'suspended',updatedAt:new Date(now).toISOString(),message:'Version ou collecte modifiée. Journal v2 conservé et tickets en attente réglés ; aucune nouvelle mise fictive enregistrée.'});process.exit(1);}
-const docs=Safe.SPORTS.map(s=>{try{return JSON.parse(fs.readFileSync(path.join(root,'data/sports',s+'.json'),'utf8'));}catch(e){return null;}});
+const docs=Safe.SPORTS.map(s=>{if(s==='football')return null;try{return JSON.parse(fs.readFileSync(path.join(root,'data/sports',s+'.json'),'utf8'));}catch(e){return null;}});
 const available=docs.filter(d=>d&&d.status==='ok'&&Safe.SPORTS.includes(d.sport)&&now-Date.parse(d.updatedAt)>=0&&now-Date.parse(d.updatedAt)<=3600000&&(!d.partial||(d.matches||[]).some(m=>Safe.paris(m.kickoff)===Safe.paris(now)&&now-Date.parse(m.asOf)>=0&&now-Date.parse(m.asOf)<=3600000))).map(d=>d.sport);
 let journal=P.append(old,P.build(docs.map(d=>d&&available.includes(d.sport)?d:null),now,Spread.usedToday(root,Safe.paris(now))),now,available),scores=[];
 for(const day of new Set(journal.records.map(r=>r.day))){try{scores.push(...JSON.parse(fs.readFileSync(path.join(root,'data/days',day+'.json'),'utf8')).matches);}catch(e){}}

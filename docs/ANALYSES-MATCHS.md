@@ -1,5 +1,11 @@
 # Fiches contextuelles par rencontre
 
+**Mise à jour du 6 décembre 2026 :** les nouveaux tickets football sont maintenant
+filtrés par ce contexte avant sélection, dans une cohorte distincte. Voir
+[Tickets contextuels](TICKETS-CONTEXTUELS.md). Les règles ci-dessous décrivent la couche
+de présentation initiale et le traitement des anciens tickets ; aucun ancien choix
+n'est réécrit. Les effets des absences restent des veto, pas des ajustements chiffrés.
+
 Cette couche affiche les faits qui doivent accompagner un pronostic : cinq derniers
 résultats retrouvés, adversaires, résultats à domicile/extérieur, buts marqués/encaissés,
 récupération entre coups d'envoi et absences remontées par le filtre d'actualité.

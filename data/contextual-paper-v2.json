@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "rules": {
+      "version": "contextual-paper-v2",
+      "model": "sports-context-v2",
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "haircut": 0.03,
+      "minimumEdge": 0.05,
+      "quoteMaxMinutes": 60,
+      "contextMaxMinutes": 60,
+      "newsMaxHours": 24,
+      "minimumRestHours": 72,
+      "minimumRecentMatches": 5,
+      "minimumVenueMatches": 3,
+      "tres_sur": {
+        "minOdds": 1.2,
+        "maxOdds": 1.7,
+        "minProbability": 0.9,
+        "minLegProbability": 0.9,
+        "legs": 1,
+        "stake": 100
+      },
+      "safe": {
+        "minOdds": 1.5,
+        "maxOdds": 2.0,
+        "minProbability": 0.6,
+        "minLegProbability": 0.6,
+        "legs": 1,
+        "stake": 100
+      },
+      "algo": {
+        "minOdds": 2.0,
+        "maxOdds": 3.0,
+        "minProbability": 0.5,
+        "minLegProbability": 0.55,
+        "legs": 2,
+        "stake": 50
+      }
+    },
+    "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+    "codeHashes": {
+      "contextual_paper.py": "dbff9e487de1793d3aa422802fedafc689cbfb477afd3220273d2b9e0c42d6fc",
+      "contextual_probability.py": "5bb80937696df62503ae95d5e827aa7d6d3848ba1e5731145595050e9fba4d81",
+      "match_context.py": "dfd61791d7ae963852f0408978c804dbb659c29958bde3c7f95b1ec3379ae9ff",
+      "sports_probability.py": "8e7393924346580be8812fa390baf509695452e67a986d5a900ea7853d315399",
+      "sports_paper.py": "9e459ebb7b22cb79dc7125f53f698b5dd9ae56e37fe475eb14a17bd3c210eb1c",
+      "update_scores.py": "7b188eb09b2d5f0f508e9a48937bb19fe9a413c4ee721584c341edb2afaf8a38"
+    },
+    "startedAt": "2026-12-06T05:44:11.095346+00:00"
+  },
+  "records": []
+}
