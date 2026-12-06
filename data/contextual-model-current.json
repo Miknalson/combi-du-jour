@@ -3,11 +3,2304 @@
   "modelId": "sports-context-v2",
   "mode": "paper",
   "realMoneyEnabled": false,
-  "asOf": "2026-12-06T05:57:03.296411+00:00",
-  "historyMatches": 481,
+  "asOf": "2026-12-06T05:59:12.538774+00:00",
+  "historyMatches": 516,
   "conflictingMatches": 0,
   "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
   "status": "running",
-  "observations": [],
+  "observations": [
+    {
+      "matchId": "football-388c70bbc3bc49af4a2245b4caebd730",
+      "sport": "football",
+      "league": "SA",
+      "home": "Genoa",
+      "away": "Torino",
+      "kickoff": "2026-12-06T11:30:00Z",
+      "date": "2026-12-06",
+      "asOf": "2026-12-06T05:58:39Z",
+      "prices": [
+        2.15,
+        2.95,
+        3.15
+      ],
+      "probabilities": [
+        0.37819624008429104,
+        0.2754915300079429,
+        0.346312229907766
+      ],
+      "marketProbabilities": [
+        0.4247555017435913,
+        0.29816983067957004,
+        0.2770746675768387
+      ],
+      "features": [
+        1.0,
+        0.03504804285751618,
+        0.5552886316643361,
+        0.2333333333333333,
+        0.06666666666666667,
+        0.0
+      ],
+      "modelId": "sports-context-v2",
+      "gates": {
+        "0": [
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise",
+          "Équipe soutenue : au moins trois défaites dans les cinq dernières rencontres connues"
+        ],
+        "2": [
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise",
+          "Équipe soutenue : au moins trois défaites dans les cinq derniers matchs de championnat",
+          "Équipe soutenue : au moins trois défaites dans les cinq dernières rencontres connues"
+        ]
+      },
+      "context": {
+        "schemaVersion": 1,
+        "id": "context-8a0d1f7a641ed94c",
+        "matchId": "football-388c70bbc3bc49af4a2245b4caebd730",
+        "matchIds": [
+          "football-388c70bbc3bc49af4a2245b4caebd730"
+        ],
+        "home": "Genoa",
+        "away": "Torino",
+        "kickoff": "2026-12-06T11:30:00Z",
+        "league": "SA",
+        "generatedAt": "2026-12-06T05:59:12.538774+00:00",
+        "prospective": true,
+        "mode": "paper",
+        "realMoneyEnabled": false,
+        "status": "incomplète",
+        "refs": [],
+        "homeAnalysis": {
+          "name": "Genoa",
+          "lastFive": [
+            {
+              "kickoff": "2026-12-01T20:00Z",
+              "league": "ita.coppa_italia",
+              "opponent": "Internazionale",
+              "opponentAliases": [
+                "Internazionale",
+                "Inter Milan",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 1,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401912257",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-28T19:45Z",
+              "league": "SA",
+              "opponent": "Internazionale",
+              "opponentAliases": [
+                "Internazionale",
+                "Inter Milan",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 4,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874977",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 2,
+                "draws": 2,
+                "losses": 1,
+                "goalsFor": 11,
+                "goalsAgainst": 10,
+                "ppg": 1.6
+              }
+            },
+            {
+              "kickoff": "2026-11-22T14:00Z",
+              "league": "SA",
+              "opponent": "Sassuolo",
+              "opponentAliases": [
+                "Sassuolo",
+                "Sassuolo",
+                ""
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874960",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 8,
+                "wins": 1,
+                "draws": 2,
+                "losses": 5,
+                "goalsFor": 10,
+                "goalsAgainst": 21,
+                "ppg": 0.625
+              }
+            },
+            {
+              "kickoff": "2026-11-08T14:00Z",
+              "league": "SA",
+              "opponent": "AC Milan",
+              "opponentAliases": [
+                "AC Milan",
+                "Milan",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875018",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 10,
+                "wins": 6,
+                "draws": 3,
+                "losses": 1,
+                "goalsFor": 21,
+                "goalsAgainst": 12,
+                "ppg": 2.1
+              }
+            },
+            {
+              "kickoff": "2026-11-01T17:00Z",
+              "league": "SA",
+              "opponent": "Lecce",
+              "opponentAliases": [
+                "Lecce",
+                "Lecce",
+                ""
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874968",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 9,
+                "wins": 3,
+                "draws": 0,
+                "losses": 6,
+                "goalsFor": 10,
+                "goalsAgainst": 19,
+                "ppg": 1.0
+              }
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 2,
+            "draws": 0,
+            "losses": 3,
+            "goalsFor": 5,
+            "goalsAgainst": 8,
+            "ppg": 1.2
+          },
+          "venueForm": {
+            "matches": 5,
+            "wins": 4,
+            "draws": 0,
+            "losses": 1,
+            "goalsFor": 7,
+            "goalsAgainst": 3,
+            "ppg": 2.4
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-08T14:00Z",
+              "league": "SA",
+              "opponent": "AC Milan",
+              "opponentAliases": [
+                "AC Milan",
+                "Milan",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875018",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-28T19:45Z",
+              "league": "SA",
+              "opponent": "Juventus",
+              "opponentAliases": [
+                "Juventus",
+                "Juventus",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874988",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-25T14:00Z",
+              "league": "SA",
+              "opponent": "Venezia",
+              "opponentAliases": [
+                "Venezia",
+                "Venezia",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874952",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-10T13:00Z",
+              "league": "SA",
+              "opponent": "Fiorentina",
+              "opponentAliases": [
+                "Fiorentina",
+                "Fiorentina",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874947",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-09-15T16:00Z",
+              "league": "ita.coppa_italia",
+              "opponent": "Sudtirol",
+              "opponentAliases": [
+                "Sudtirol",
+                "Sudtirol",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401911654",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 13,
+            "wins": 5,
+            "draws": 1,
+            "losses": 7,
+            "goalsFor": 13,
+            "goalsAgainst": 20,
+            "ppg": 1.2307692307692308
+          },
+          "restHours": 111.5,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "awayAnalysis": {
+          "name": "Torino",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-28T17:00Z",
+              "league": "SA",
+              "opponent": "Lazio",
+              "opponentAliases": [
+                "Lazio",
+                "Lazio",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874826",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 12,
+                "wins": 10,
+                "draws": 2,
+                "losses": 0,
+                "goalsFor": 28,
+                "goalsAgainst": 9,
+                "ppg": 2.6666666666666665
+              }
+            },
+            {
+              "kickoff": "2026-11-21T19:45Z",
+              "league": "SA",
+              "opponent": "Napoli",
+              "opponentAliases": [
+                "Napoli",
+                "Napoli",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 1,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875067",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 6,
+                "wins": 3,
+                "draws": 2,
+                "losses": 1,
+                "goalsFor": 11,
+                "goalsAgainst": 7,
+                "ppg": 1.8333333333333333
+              }
+            },
+            {
+              "kickoff": "2026-11-07T14:00Z",
+              "league": "SA",
+              "opponent": "Lecce",
+              "opponentAliases": [
+                "Lecce",
+                "Lecce",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874811",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 10,
+                "wins": 3,
+                "draws": 0,
+                "losses": 7,
+                "goalsFor": 11,
+                "goalsAgainst": 21,
+                "ppg": 0.9
+              }
+            },
+            {
+              "kickoff": "2026-11-01T14:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone",
+                "Frosinone",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874782",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-10-27T19:45Z",
+              "league": "SA",
+              "opponent": "Como",
+              "opponentAliases": [
+                "Como",
+                "Como",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 3,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874786",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 0,
+            "draws": 1,
+            "losses": 4,
+            "goalsFor": 3,
+            "goalsAgainst": 9,
+            "ppg": 0.2
+          },
+          "venueForm": {
+            "matches": 5,
+            "wins": 2,
+            "draws": 1,
+            "losses": 2,
+            "goalsFor": 6,
+            "goalsAgainst": 5,
+            "ppg": 1.4
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-21T19:45Z",
+              "league": "SA",
+              "opponent": "Napoli",
+              "opponentAliases": [
+                "Napoli",
+                "Napoli",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 1,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875067",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-11-01T14:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone",
+                "Frosinone",
+                ""
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874782",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-19T18:45Z",
+              "league": "SA",
+              "opponent": "Parma",
+              "opponentAliases": [
+                "Parma",
+                "Parma",
+                ""
+              ],
+              "venue": "away",
+              "scored": 3,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874784",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-09-19T13:00Z",
+              "league": "SA",
+              "opponent": "Bologna",
+              "opponentAliases": [
+                "Bologna",
+                "Bologna",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874767",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-09-05T13:00Z",
+              "league": "SA",
+              "opponent": "Fiorentina",
+              "opponentAliases": [
+                "Fiorentina",
+                "Fiorentina",
+                ""
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874939",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 13,
+            "wins": 4,
+            "draws": 2,
+            "losses": 7,
+            "goalsFor": 16,
+            "goalsAgainst": 20,
+            "ppg": 1.0769230769230769
+          },
+          "restHours": 186.5,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "news": {
+          "verdict": "non_verifie",
+          "reason": "Absences et composition non vérifiées dans les données disponibles.",
+          "absents": [],
+          "sources": [],
+          "checkedAt": null,
+          "usable": false,
+          "officialLineup": false
+        },
+        "warnings": [
+          "Genoa : 3 défaites sur les cinq dernières rencontres connues.",
+          "Genoa : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Torino : 4 défaites sur les cinq dernières rencontres connues.",
+          "Torino : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+        ],
+        "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+        "probabilityAdjustment": null,
+        "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+        "markets": [
+          {
+            "code": "1",
+            "label": "Victoire Genoa",
+            "odds": 2.15,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "2",
+            "label": "Victoire Torino",
+            "odds": 3.15,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "X",
+            "label": "Match nul",
+            "odds": 2.95,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          }
+        ],
+        "selectionUse": "Contexte utilisé comme filtre avant les nouveaux tickets ; les coefficients sportifs sont appris séparément, sans ajustement arbitraire pour les absences."
+      }
+    },
+    {
+      "matchId": "football-7b643abf36a551631acaae1f1a8e01f6",
+      "sport": "football",
+      "league": "SA",
+      "home": "Lazio",
+      "away": "Atalanta BC",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "date": "2026-12-06",
+      "asOf": "2026-12-06T05:58:39Z",
+      "prices": [
+        1.88,
+        3.75,
+        3.15
+      ],
+      "probabilities": null,
+      "marketProbabilities": [
+        0.49401671274075054,
+        0.22843189218098991,
+        0.2775513950782596
+      ],
+      "features": null,
+      "modelId": "sports-context-v2",
+      "gates": {
+        "0": [
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ],
+        "2": [
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ]
+      },
+      "context": {
+        "schemaVersion": 1,
+        "id": "context-d948b3803cad8128",
+        "matchId": "football-7b643abf36a551631acaae1f1a8e01f6",
+        "matchIds": [
+          "football-7b643abf36a551631acaae1f1a8e01f6"
+        ],
+        "home": "Lazio",
+        "away": "Atalanta BC",
+        "kickoff": "2026-12-06T14:00:00Z",
+        "league": "SA",
+        "generatedAt": "2026-12-06T05:59:12.538774+00:00",
+        "prospective": true,
+        "mode": "paper",
+        "realMoneyEnabled": false,
+        "status": "incomplète",
+        "refs": [],
+        "homeAnalysis": {
+          "name": "Lazio",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-28T17:00Z",
+              "league": "SA",
+              "opponent": "Torino",
+              "opponentAliases": [
+                "Torino",
+                "Torino",
+                ""
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874826",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 12,
+                "wins": 4,
+                "draws": 2,
+                "losses": 6,
+                "goalsFor": 15,
+                "goalsAgainst": 18,
+                "ppg": 1.1666666666666667
+              }
+            },
+            {
+              "kickoff": "2026-11-21T14:00Z",
+              "league": "SA",
+              "opponent": "Lecce",
+              "opponentAliases": [
+                "Lecce",
+                "Lecce",
+                ""
+              ],
+              "venue": "home",
+              "scored": 3,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874981",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 11,
+                "wins": 3,
+                "draws": 1,
+                "losses": 7,
+                "goalsFor": 12,
+                "goalsAgainst": 22,
+                "ppg": 0.9090909090909091
+              }
+            },
+            {
+              "kickoff": "2026-11-08T11:30Z",
+              "league": "SA",
+              "opponent": "Napoli",
+              "opponentAliases": [
+                "Napoli",
+                "Napoli",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874810",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 3,
+                "draws": 1,
+                "losses": 1,
+                "goalsFor": 10,
+                "goalsAgainst": 6,
+                "ppg": 2.0
+              }
+            },
+            {
+              "kickoff": "2026-11-01T14:00Z",
+              "league": "SA",
+              "opponent": "Cagliari",
+              "opponentAliases": [
+                "Cagliari",
+                "Cagliari",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874983",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 9,
+                "wins": 4,
+                "draws": 1,
+                "losses": 4,
+                "goalsFor": 8,
+                "goalsAgainst": 13,
+                "ppg": 1.4444444444444444
+              }
+            },
+            {
+              "kickoff": "2026-10-27T17:30Z",
+              "league": "SA",
+              "opponent": "Sassuolo",
+              "opponentAliases": [
+                "Sassuolo",
+                "Sassuolo",
+                ""
+              ],
+              "venue": "away",
+              "scored": 6,
+              "conceded": 2,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874980",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 1,
+                "draws": 2,
+                "losses": 2,
+                "goalsFor": 6,
+                "goalsAgainst": 8,
+                "ppg": 1.0
+              }
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 4,
+            "draws": 1,
+            "losses": 0,
+            "goalsFor": 14,
+            "goalsAgainst": 5,
+            "ppg": 2.6
+          },
+          "venueForm": {
+            "matches": 5,
+            "wins": 4,
+            "draws": 1,
+            "losses": 0,
+            "goalsFor": 12,
+            "goalsAgainst": 5,
+            "ppg": 2.6
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-21T14:00Z",
+              "league": "SA",
+              "opponent": "Lecce",
+              "opponentAliases": [
+                "Lecce",
+                "Lecce",
+                ""
+              ],
+              "venue": "home",
+              "scored": 3,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874981",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-11-01T14:00Z",
+              "league": "SA",
+              "opponent": "Cagliari",
+              "opponentAliases": [
+                "Cagliari",
+                "Cagliari",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874983",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-24T18:45Z",
+              "league": "SA",
+              "opponent": "Parma",
+              "opponentAliases": [
+                "Parma",
+                "Parma",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874955",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-11T13:00Z",
+              "league": "SA",
+              "opponent": "Monza",
+              "opponentAliases": [
+                "Monza",
+                "Monza",
+                ""
+              ],
+              "venue": "home",
+              "scored": 3,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874951",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-09-12T16:00Z",
+              "league": "SA",
+              "opponent": "AC Milan",
+              "opponentAliases": [
+                "AC Milan",
+                "Milan",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 2,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874941",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 13,
+            "wins": 11,
+            "draws": 2,
+            "losses": 0,
+            "goalsFor": 30,
+            "goalsAgainst": 10,
+            "ppg": 2.6923076923076925
+          },
+          "restHours": 189.0,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "awayAnalysis": {
+          "name": "Atalanta BC",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-26T20:00Z",
+              "league": "UECL",
+              "opponent": "FK Borac Banja Luka",
+              "opponentAliases": [
+                "FK Borac Banja Luka"
+              ],
+              "venue": "away",
+              "scored": 3,
+              "conceded": 2,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-26.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-22T19:45Z",
+              "league": "SA",
+              "opponent": "Inter Milan",
+              "opponentAliases": [
+                "Inter Milan"
+              ],
+              "venue": "home",
+              "scored": 4,
+              "conceded": 4,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 7,
+                "wins": 5,
+                "draws": 1,
+                "losses": 1,
+                "goalsFor": 13,
+                "goalsAgainst": 7,
+                "ppg": 2.2857142857142856
+              }
+            },
+            {
+              "kickoff": "2026-11-08T14:00Z",
+              "league": "SA",
+              "opponent": "Monza",
+              "opponentAliases": [
+                "Monza"
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 6,
+                "wins": 1,
+                "draws": 0,
+                "losses": 5,
+                "goalsFor": 11,
+                "goalsAgainst": 15,
+                "ppg": 0.5
+              }
+            },
+            {
+              "kickoff": "2026-11-05T17:45Z",
+              "league": "UECL",
+              "opponent": "FC Kairat",
+              "opponentAliases": [
+                "FC Kairat"
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-05.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-02T19:45Z",
+              "league": "SA",
+              "opponent": "Parma",
+              "opponentAliases": [
+                "Parma"
+              ],
+              "venue": "home",
+              "scored": 0,
+              "conceded": 3,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-02.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 1,
+                "draws": 1,
+                "losses": 3,
+                "goalsFor": 3,
+                "goalsAgainst": 7,
+                "ppg": 0.8
+              }
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 2,
+            "draws": 2,
+            "losses": 1,
+            "goalsFor": 9,
+            "goalsAgainst": 10,
+            "ppg": 1.6
+          },
+          "venueForm": {
+            "matches": 3,
+            "wins": 2,
+            "draws": 1,
+            "losses": 0,
+            "goalsFor": 6,
+            "goalsAgainst": 4,
+            "ppg": 2.3333333333333335
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-26T20:00Z",
+              "league": "UECL",
+              "opponent": "FK Borac Banja Luka",
+              "opponentAliases": [
+                "FK Borac Banja Luka"
+              ],
+              "venue": "away",
+              "scored": 3,
+              "conceded": 2,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-26.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-11-08T14:00Z",
+              "league": "SA",
+              "opponent": "Monza",
+              "opponentAliases": [
+                "Monza"
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-10-29T19:45Z",
+              "league": "SA",
+              "opponent": "Fiorentina",
+              "opponentAliases": [
+                "Fiorentina"
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 2,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-29.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            }
+          ],
+          "competitionForm": {
+            "matches": 5,
+            "wins": 1,
+            "draws": 3,
+            "losses": 1,
+            "goalsFor": 11,
+            "goalsAgainst": 13,
+            "ppg": 1.2
+          },
+          "restHours": 234.0,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "news": {
+          "verdict": "non_verifie",
+          "reason": "Absences et composition non vérifiées dans les données disponibles.",
+          "absents": [],
+          "sources": [],
+          "checkedAt": null,
+          "usable": false,
+          "officialLineup": false
+        },
+        "warnings": [
+          "Lazio : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Atalanta BC : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+        ],
+        "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+        "probabilityAdjustment": null,
+        "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+        "markets": [
+          {
+            "code": "1",
+            "label": "Victoire Lazio",
+            "odds": 1.88,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "2",
+            "label": "Victoire Atalanta BC",
+            "odds": 3.15,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "X",
+            "label": "Match nul",
+            "odds": 3.75,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          }
+        ],
+        "selectionUse": "Contexte utilisé comme filtre avant les nouveaux tickets ; les coefficients sportifs sont appris séparément, sans ajustement arbitraire pour les absences."
+      }
+    },
+    {
+      "matchId": "football-7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+      "sport": "football",
+      "league": "SA",
+      "home": "Juventus",
+      "away": "Udinese",
+      "kickoff": "2026-12-06T17:00:00Z",
+      "date": "2026-12-06",
+      "asOf": "2026-12-06T05:58:39Z",
+      "prices": [
+        1.35,
+        4.6,
+        7.0
+      ],
+      "probabilities": [
+        0.5278574136899741,
+        0.2626830998007693,
+        0.20945948650925653
+      ],
+      "marketProbabilities": [
+        0.7119108381327998,
+        0.1776528488630107,
+        0.11043631300418962
+      ],
+      "features": [
+        1.0,
+        0.16134999732666302,
+        0.011188999968615897,
+        0.09999999999999999,
+        0.21666666666666667,
+        0.0
+      ],
+      "modelId": "sports-context-v2",
+      "gates": {
+        "0": [
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ],
+        "2": [
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ]
+      },
+      "context": {
+        "schemaVersion": 1,
+        "id": "context-dba0609accfecc5e",
+        "matchId": "football-7c5bfc26c8bcf7406d9ef8aa7dda19f1",
+        "matchIds": [
+          "football-7c5bfc26c8bcf7406d9ef8aa7dda19f1"
+        ],
+        "home": "Juventus",
+        "away": "Udinese",
+        "kickoff": "2026-12-06T17:00:00Z",
+        "league": "SA",
+        "generatedAt": "2026-12-06T05:59:12.538774+00:00",
+        "prospective": true,
+        "mode": "paper",
+        "realMoneyEnabled": false,
+        "status": "incomplète",
+        "refs": [],
+        "homeAnalysis": {
+          "name": "Juventus",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-29T19:45Z",
+              "league": "SA",
+              "opponent": "Como",
+              "opponentAliases": [
+                "Como"
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 3,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 7,
+                "wins": 5,
+                "draws": 1,
+                "losses": 1,
+                "goalsFor": 12,
+                "goalsAgainst": 4,
+                "ppg": 2.2857142857142856
+              }
+            },
+            {
+              "kickoff": "2026-11-26T20:00Z",
+              "league": "UEL",
+              "opponent": "Omonoia FC",
+              "opponentAliases": [
+                "Omonoia FC"
+              ],
+              "venue": "home",
+              "scored": 4,
+              "conceded": 1,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-26.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-22T11:30Z",
+              "league": "SA",
+              "opponent": "Venezia",
+              "opponentAliases": [
+                "Venezia"
+              ],
+              "venue": "home",
+              "scored": 4,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "observedAt": "2026-11-22T14:28:04.569466+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 8,
+                "wins": 1,
+                "draws": 0,
+                "losses": 7,
+                "goalsFor": 3,
+                "goalsAgainst": 14,
+                "ppg": 0.375
+              }
+            },
+            {
+              "kickoff": "2026-11-18T20:00Z",
+              "league": "UWCL",
+              "opponent": "Leuven W",
+              "opponentAliases": [
+                "Leuven W"
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-08T19:45Z",
+              "league": "SA",
+              "opponent": "Fiorentina",
+              "opponentAliases": [
+                "Fiorentina"
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 2,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 1,
+                "draws": 0,
+                "losses": 4,
+                "goalsFor": 7,
+                "goalsAgainst": 12,
+                "ppg": 0.6
+              }
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 3,
+            "draws": 1,
+            "losses": 1,
+            "goalsFor": 12,
+            "goalsAgainst": 6,
+            "ppg": 2.0
+          },
+          "venueForm": {
+            "matches": 5,
+            "wins": 4,
+            "draws": 0,
+            "losses": 1,
+            "goalsFor": 12,
+            "goalsAgainst": 4,
+            "ppg": 2.4
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-26T20:00Z",
+              "league": "UEL",
+              "opponent": "Omonoia FC",
+              "opponentAliases": [
+                "Omonoia FC"
+              ],
+              "venue": "home",
+              "scored": 4,
+              "conceded": 1,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-26.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-11-22T11:30Z",
+              "league": "SA",
+              "opponent": "Venezia",
+              "opponentAliases": [
+                "Venezia"
+              ],
+              "venue": "home",
+              "scored": 4,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "observedAt": "2026-11-22T14:28:04.569466+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-11-18T20:00Z",
+              "league": "UWCL",
+              "opponent": "Leuven W",
+              "opponentAliases": [
+                "Leuven W"
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-11-01T19:45Z",
+              "league": "SA",
+              "opponent": "Napoli",
+              "opponentAliases": [
+                "Napoli"
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-01.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-10-18T18:45Z",
+              "league": "SA",
+              "opponent": "Lazio",
+              "opponentAliases": [
+                "Lazio",
+                "Lazio",
+                ""
+              ],
+              "venue": "home",
+              "scored": 0,
+              "conceded": 3,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874765",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 10,
+            "wins": 4,
+            "draws": 3,
+            "losses": 3,
+            "goalsFor": 14,
+            "goalsAgainst": 12,
+            "ppg": 1.5
+          },
+          "restHours": 165.25,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "awayAnalysis": {
+          "name": "Udinese",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-29T11:30Z",
+              "league": "SA",
+              "opponent": "Fiorentina",
+              "opponentAliases": [
+                "Fiorentina"
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "observedAt": "2026-11-29T15:27:09.923149+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 7,
+                "wins": 1,
+                "draws": 1,
+                "losses": 5,
+                "goalsFor": 9,
+                "goalsAgainst": 17,
+                "ppg": 0.5714285714285714
+              }
+            },
+            {
+              "kickoff": "2026-11-22T14:00Z",
+              "league": "SA",
+              "opponent": "Bologna",
+              "opponentAliases": [
+                "Bologna",
+                "Bologna",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875047",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 11,
+                "wins": 5,
+                "draws": 2,
+                "losses": 4,
+                "goalsFor": 16,
+                "goalsAgainst": 14,
+                "ppg": 1.5454545454545454
+              }
+            },
+            {
+              "kickoff": "2026-11-06T19:45Z",
+              "league": "SA",
+              "opponent": "Venezia",
+              "opponentAliases": [
+                "Venezia"
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-06.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 7,
+                "wins": 0,
+                "draws": 0,
+                "losses": 7,
+                "goalsFor": 1,
+                "goalsAgainst": 13,
+                "ppg": 0.0
+              }
+            },
+            {
+              "kickoff": "2026-10-31T17:00Z",
+              "league": "SA",
+              "opponent": "AS Roma",
+              "opponentAliases": [
+                "AS Roma",
+                "AS Roma",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 5,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874990",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 9,
+                "wins": 6,
+                "draws": 3,
+                "losses": 0,
+                "goalsFor": 23,
+                "goalsAgainst": 8,
+                "ppg": 2.3333333333333335
+              }
+            },
+            {
+              "kickoff": "2026-10-28T17:30Z",
+              "league": "SA",
+              "opponent": "Parma",
+              "opponentAliases": [
+                "Parma"
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 0,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-28.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": null
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 1,
+            "draws": 2,
+            "losses": 2,
+            "goalsFor": 5,
+            "goalsAgainst": 8,
+            "ppg": 1.0
+          },
+          "venueForm": {
+            "matches": 4,
+            "wins": 0,
+            "draws": 2,
+            "losses": 2,
+            "goalsFor": 3,
+            "goalsAgainst": 5,
+            "ppg": 0.5
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-22T14:00Z",
+              "league": "SA",
+              "opponent": "Bologna",
+              "opponentAliases": [
+                "Bologna",
+                "Bologna",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 1,
+              "result": "N",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875047",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-11-06T19:45Z",
+              "league": "SA",
+              "opponent": "Venezia",
+              "opponentAliases": [
+                "Venezia"
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-06.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-10-28T17:30Z",
+              "league": "SA",
+              "opponent": "Parma",
+              "opponentAliases": [
+                "Parma"
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 0,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-28.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false
+            },
+            {
+              "kickoff": "2026-10-12T18:45Z",
+              "league": "SA",
+              "opponent": "Torino",
+              "opponentAliases": [
+                "Torino",
+                "Torino",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874763",
+              "observedAt": "2026-12-05T23:33:20.527607+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 10,
+            "wins": 1,
+            "draws": 2,
+            "losses": 7,
+            "goalsFor": 7,
+            "goalsAgainst": 18,
+            "ppg": 0.5
+          },
+          "restHours": 173.5,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "news": {
+          "verdict": "non_verifie",
+          "reason": "Absences et composition non vérifiées dans les données disponibles.",
+          "absents": [],
+          "sources": [],
+          "checkedAt": null,
+          "usable": false,
+          "officialLineup": false
+        },
+        "warnings": [
+          "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+        ],
+        "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+        "probabilityAdjustment": null,
+        "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+        "markets": [
+          {
+            "code": "1",
+            "label": "Victoire Juventus",
+            "odds": 1.35,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "2",
+            "label": "Victoire Udinese",
+            "odds": 7.0,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "X",
+            "label": "Match nul",
+            "odds": 4.6,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          }
+        ],
+        "selectionUse": "Contexte utilisé comme filtre avant les nouveaux tickets ; les coefficients sportifs sont appris séparément, sans ajustement arbitraire pour les absences."
+      }
+    },
+    {
+      "matchId": "football-c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport": "football",
+      "league": "SA",
+      "home": "AC Milan",
+      "away": "Parma",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "date": "2026-12-06",
+      "asOf": "2026-12-06T05:58:39Z",
+      "prices": [
+        1.14,
+        6.75,
+        12.0
+      ],
+      "probabilities": [
+        0.5686720358437811,
+        0.20515611336904363,
+        0.22617185078717525
+      ],
+      "marketProbabilities": [
+        0.852844178662042,
+        0.098294291921261,
+        0.04886152941669699
+      ],
+      "features": [
+        1.0,
+        0.25637279977460253,
+        0.24722383357610445,
+        0.19999999999999998,
+        0.15,
+        -0.12565721414045317
+      ],
+      "modelId": "sports-context-v2",
+      "gates": {
+        "0": [
+          "Parma : historique domicile/extérieur insuffisant",
+          "Parma : historique contradictoire ou ambigu",
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ],
+        "2": [
+          "Parma : historique domicile/extérieur insuffisant",
+          "Parma : historique contradictoire ou ambigu",
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise",
+          "Équipe soutenue : au moins trois défaites dans les cinq derniers matchs de championnat",
+          "Équipe soutenue : au moins trois défaites dans les cinq dernières rencontres connues"
+        ]
+      },
+      "context": {
+        "schemaVersion": 1,
+        "id": "context-26f35ca405e2a30d",
+        "matchId": "football-c392b1fa1b32963c5daf3a415a0dfc2a",
+        "matchIds": [
+          "football-c392b1fa1b32963c5daf3a415a0dfc2a"
+        ],
+        "home": "AC Milan",
+        "away": "Parma",
+        "kickoff": "2026-12-06T19:45:00Z",
+        "league": "SA",
+        "generatedAt": "2026-12-06T05:59:12.538774+00:00",
+        "prospective": true,
+        "mode": "paper",
+        "realMoneyEnabled": false,
+        "status": "incomplète",
+        "refs": [],
+        "homeAnalysis": {
+          "name": "AC Milan",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-30T19:45Z",
+              "league": "SA",
+              "opponent": "Cagliari",
+              "opponentAliases": [
+                "Cagliari",
+                "Cagliari",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 0,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875019",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 12,
+                "wins": 5,
+                "draws": 1,
+                "losses": 6,
+                "goalsFor": 10,
+                "goalsAgainst": 17,
+                "ppg": 1.3333333333333333
+              }
+            },
+            {
+              "kickoff": "2026-11-26T17:45Z",
+              "league": "UEL",
+              "opponent": "Olympiacos",
+              "opponentAliases": [
+                "Olympiacos",
+                "Olympiacos",
+                ""
+              ],
+              "venue": "away",
+              "scored": 4,
+              "conceded": 2,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915521",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-22T17:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone",
+                "Frosinone",
+                ""
+              ],
+              "venue": "home",
+              "scored": 5,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874989",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            },
+            {
+              "kickoff": "2026-11-08T14:00Z",
+              "league": "SA",
+              "opponent": "Genoa",
+              "opponentAliases": [
+                "Genoa",
+                "Genoa",
+                ""
+              ],
+              "venue": "away",
+              "scored": 2,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401875018",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 10,
+                "wins": 4,
+                "draws": 1,
+                "losses": 5,
+                "goalsFor": 10,
+                "goalsAgainst": 14,
+                "ppg": 1.3
+              }
+            },
+            {
+              "kickoff": "2026-11-05T17:45Z",
+              "league": "UEL",
+              "opponent": "Ferencvaros",
+              "opponentAliases": [
+                "Ferencvaros",
+                "Ferencvaros",
+                ""
+              ],
+              "venue": "home",
+              "scored": 0,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915534",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": null
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 4,
+            "draws": 0,
+            "losses": 1,
+            "goalsFor": 12,
+            "goalsAgainst": 6,
+            "ppg": 2.4
+          },
+          "venueForm": {
+            "matches": 5,
+            "wins": 3,
+            "draws": 0,
+            "losses": 2,
+            "goalsFor": 13,
+            "goalsAgainst": 10,
+            "ppg": 1.8
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-22T17:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone",
+                "Frosinone",
+                ""
+              ],
+              "venue": "home",
+              "scored": 5,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874989",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-11-05T17:45Z",
+              "league": "UEL",
+              "opponent": "Ferencvaros",
+              "opponentAliases": [
+                "Ferencvaros",
+                "Ferencvaros",
+                ""
+              ],
+              "venue": "home",
+              "scored": 0,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401915534",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-31T19:45Z",
+              "league": "SA",
+              "opponent": "Internazionale",
+              "opponentAliases": [
+                "Internazionale",
+                "Inter Milan",
+                ""
+              ],
+              "venue": "home",
+              "scored": 3,
+              "conceded": 1,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874795",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-28T17:30Z",
+              "league": "SA",
+              "opponent": "Bologna",
+              "opponentAliases": [
+                "Bologna",
+                "Bologna",
+                ""
+              ],
+              "venue": "home",
+              "scored": 2,
+              "conceded": 4,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874993",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-18T16:00Z",
+              "league": "SA",
+              "opponent": "Atalanta",
+              "opponentAliases": [
+                "Atalanta",
+                "Atalanta",
+                ""
+              ],
+              "venue": "home",
+              "scored": 3,
+              "conceded": 2,
+              "result": "V",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874978",
+              "observedAt": "2026-12-01T06:00:19.175503+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 13,
+            "wins": 9,
+            "draws": 3,
+            "losses": 1,
+            "goalsFor": 29,
+            "goalsAgainst": 14,
+            "ppg": 2.3076923076923075
+          },
+          "restHours": 144.0,
+          "conflictingMatches": 0,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "awayAnalysis": {
+          "name": "Parma",
+          "lastFive": [
+            {
+              "kickoff": "2026-11-28T14:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone"
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 3,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
+              "observedAt": "2026-11-28T16:23:20.786863+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 2,
+                "draws": 1,
+                "losses": 2,
+                "goalsFor": 9,
+                "goalsAgainst": 8,
+                "ppg": 1.4
+              }
+            },
+            {
+              "kickoff": "2026-11-21T17:00Z",
+              "league": "SA",
+              "opponent": "AS Roma",
+              "opponentAliases": [
+                "AS Roma",
+                "AS Roma",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 5,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874967",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 11,
+                "wins": 8,
+                "draws": 3,
+                "losses": 0,
+                "goalsFor": 31,
+                "goalsAgainst": 10,
+                "ppg": 2.4545454545454546
+              }
+            },
+            {
+              "kickoff": "2026-11-07T17:00Z",
+              "league": "SA",
+              "opponent": "Bologna",
+              "opponentAliases": [
+                "Bologna",
+                "Bologna",
+                ""
+              ],
+              "venue": "home",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874974",
+              "observedAt": "2026-12-04T07:01:50.708106+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 10,
+                "wins": 4,
+                "draws": 2,
+                "losses": 4,
+                "goalsFor": 14,
+                "goalsAgainst": 13,
+                "ppg": 1.4
+              }
+            },
+            {
+              "kickoff": "2026-10-28T17:30Z",
+              "league": "SA",
+              "opponent": "Udinese",
+              "opponentAliases": [
+                "Udinese"
+              ],
+              "venue": "home",
+              "scored": 0,
+              "conceded": 0,
+              "result": "N",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-28.json",
+              "observedAt": "2026-12-06T05:59:12.538774+00:00",
+              "availabilityKnown": false,
+              "opponentBeforeMatch": {
+                "matches": 5,
+                "wins": 0,
+                "draws": 0,
+                "losses": 5,
+                "goalsFor": 2,
+                "goalsAgainst": 10,
+                "ppg": 0.0
+              }
+            },
+            {
+              "kickoff": "2026-10-24T18:45Z",
+              "league": "SA",
+              "opponent": "Lazio",
+              "opponentAliases": [
+                "Lazio",
+                "Lazio",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874955",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true,
+              "opponentBeforeMatch": {
+                "matches": 7,
+                "wins": 6,
+                "draws": 1,
+                "losses": 0,
+                "goalsFor": 14,
+                "goalsAgainst": 4,
+                "ppg": 2.7142857142857144
+              }
+            }
+          ],
+          "form": {
+            "matches": 5,
+            "wins": 0,
+            "draws": 1,
+            "losses": 4,
+            "goalsFor": 3,
+            "goalsAgainst": 12,
+            "ppg": 0.2
+          },
+          "venueForm": {
+            "matches": 2,
+            "wins": 0,
+            "draws": 0,
+            "losses": 2,
+            "goalsFor": 1,
+            "goalsAgainst": 5,
+            "ppg": 0.0
+          },
+          "venueMatches": [
+            {
+              "kickoff": "2026-11-28T14:00Z",
+              "league": "SA",
+              "opponent": "Frosinone",
+              "opponentAliases": [
+                "Frosinone"
+              ],
+              "venue": "away",
+              "scored": 0,
+              "conceded": 3,
+              "result": "D",
+              "source": "Historique de l’application",
+              "sourceUrl": "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
+              "observedAt": "2026-11-28T16:23:20.786863+00:00",
+              "availabilityKnown": true
+            },
+            {
+              "kickoff": "2026-10-24T18:45Z",
+              "league": "SA",
+              "opponent": "Lazio",
+              "opponentAliases": [
+                "Lazio",
+                "Lazio",
+                ""
+              ],
+              "venue": "away",
+              "scored": 1,
+              "conceded": 2,
+              "result": "D",
+              "source": "ESPN",
+              "sourceUrl": "https://www.espn.com/soccer/match/_/gameId/401874955",
+              "observedAt": "2026-12-06T05:59:00.775098+00:00",
+              "availabilityKnown": true
+            }
+          ],
+          "competitionForm": {
+            "matches": 8,
+            "wins": 1,
+            "draws": 1,
+            "losses": 6,
+            "goalsFor": 5,
+            "goalsAgainst": 17,
+            "ppg": 0.5
+          },
+          "restHours": 197.75,
+          "conflictingMatches": 1,
+          "coverage": "au moins cinq rencontres retrouvées",
+          "xG": null,
+          "xGStatus": "Non collectés : aucune statistique inventée"
+        },
+        "news": {
+          "verdict": "non_verifie",
+          "reason": "Absences et composition non vérifiées dans les données disponibles.",
+          "absents": [],
+          "sources": [],
+          "checkedAt": null,
+          "usable": false,
+          "officialLineup": false
+        },
+        "warnings": [
+          "AC Milan : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Parma : 4 défaites sur les cinq dernières rencontres connues.",
+          "Parma : a encaissé dans au moins quatre des cinq dernières rencontres connues.",
+          "Parma : résultats contradictoires ou identités ambiguës exclus.",
+          "Actu non vérifiée : ne pas confondre absence d’information et absence de blessés."
+        ],
+        "conclusion": "Analyse encore incomplète ; aucune confiance élevée justifiée.",
+        "probabilityAdjustment": null,
+        "probabilityNote": "Cette fiche ne modifie pas les probabilités ni les sélections déjà figées. Les effets des absences ne sont pas chiffrés sans modèle validé.",
+        "markets": [
+          {
+            "code": "1",
+            "label": "Victoire AC Milan",
+            "odds": 1.14,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "2",
+            "label": "Victoire Parma",
+            "odds": 12.0,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          },
+          {
+            "code": "X",
+            "label": "Match nul",
+            "odds": 6.75,
+            "asOf": "2026-12-06T05:58:39Z",
+            "fresh": true,
+            "book": "Winamax France"
+          }
+        ],
+        "selectionUse": "Contexte utilisé comme filtre avant les nouveaux tickets ; les coefficients sportifs sont appris séparément, sans ajustement arbitraire pour les absences."
+      }
+    }
+  ],
   "reason": null
 }

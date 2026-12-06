@@ -66,7 +66,7 @@
       "safe-multi-engine.js": "d1cc0aa35535c25d91b7184408269fc885d4f57eff77f24a2afb54379cc54e07",
       "paper-multi-engine.js": "8f147c61fd4ca43388f80cbda5b132c494792c49eda21c263d7609527362c99b",
       "ticket-spread.js": "efea86dd934cac67ecb618175bbbe63e7cf1ceb1af0a0f4a5d022706ff2f9d3d",
-      "scripts/paper_multi_tests.cjs": "80f242124437d8c159f19de406283b8af1ffd71d0d60dcf6fe55fad40a688c72",
+      "scripts/paper_multi_tests.cjs": "620c350769f6f2b951cb27480515eecd0477f1ae28c079d8a3a7153b3eaf3ef8",
       "scripts/update_sports.py": "f44684c66fa1e71eb21d5df64132bcbe3200862036bd88dd7ede5ed3fb17966f"
     },
     "startedAt": "2026-11-28T06:16:58.923Z",
@@ -256,6 +256,14 @@
           "scripts/paper_multi_tests.cjs"
         ],
         "reason": "Correction : l’Algo victoires ne prend plus que des victoires (1 ou 2). Depuis l’ajout des marchés buts le 25/11 il prenait aussi des « Plus de 2,5 buts ». Fourchette 3 à 5, probabilités et mises inchangées."
+      },
+      {
+        "id": "2026-12-06-football-contextuel",
+        "appliedAt": "2026-12-06T05:59:12.422Z",
+        "files": [
+          "scripts/paper_multi_tests.cjs"
+        ],
+        "reason": "Les nouvelles propositions football passent dans contextual-paper-v2.json. Anciens tickets conservés et réglés ; autres sports inchangés."
       }
     ]
   },
