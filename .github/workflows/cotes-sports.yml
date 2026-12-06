@@ -62,6 +62,10 @@ on:
       - 'data/contextual-model-report.json'
       - 'data/football-model-policy.json'
       - 'contextual-study.js'
+      - 'scripts/daily_trends.py'
+      - 'daily-trends.js'
+      - 'tests/test_daily_trends.py'
+      - 'tests/daily-trends*'
       - 'tests/test_contextual*.py'
       - 'tests/contextual*.cjs'
       - 'scripts/sports_probability.py'
@@ -126,6 +130,8 @@ jobs:
           python -m unittest discover -s tests -p 'test_match_context.py'
           python -m unittest discover -s tests -p 'test_contextual_model.py'
           node tests/contextual-study.test.cjs
+          python -m unittest discover -s tests -p 'test_daily_trends.py'
+          node tests/daily-trends.test.cjs
           node tests/sports-study.test.cjs
           node tests/safe.test.cjs
           python -m unittest discover -s tests -p 'test_sports_model.py'
@@ -230,6 +236,8 @@ jobs:
         run: node scripts/basket_tennis.cjs
       - name: Consigner Safe et Algo sportifs en mises fictives uniquement
         run: python scripts/sports_paper.py
+      - name: Décrire tous les matchs du jour sans créer de ticket
+        run: python scripts/daily_trends.py
       - name: Notifier les propositions sans passer de pari
         if: github.event.schedule != '25 23 * * *' && github.event.schedule != '7,22,37,52 11-22 * * *' && !(github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Scores du '))
         id: notifications
@@ -246,10 +254,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Relevé de 15 min : ne publier que s'il y a un nouveau score ou un ticket réglé (pas seulement des horodatages).
-          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/basket-tennis-tests.json data/paper-tests-v2.json data/paper-tests-v1.json data/sports-paper-v1.json data/match-analyses.json data/contextual-paper-v2.json; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$LIVE_RUN" = "true" ] && git diff --quiet HEAD -- data/days data/oddspapi-budget.json data/tres-sur-tests.json data/safe-but-tests.json data/combi23-tests.json data/algo-mix-tests.json data/simu-tests.json data/basket-tennis-tests.json data/paper-tests-v2.json data/paper-tests-v1.json data/sports-paper-v1.json data/match-analyses.json data/contextual-paper-v2.json data/trends; then echo "pushed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git add data/sports/ data/days/ data/index.json
           git add data/sports-model-current.json data/sports-paper-v1.json
           git add data/match-history.json data/match-analyses.json
+          git add data/trends/
           git add data/contextual-paper-v2.json data/contextual-model-current.json data/contextual-candidates.json
           if [ -f data/football-market-coverage.json ]; then git add data/football-market-coverage.json; fi
           if [ -f data/quote-budget.json ]; then git add data/quote-budget.json; fi
