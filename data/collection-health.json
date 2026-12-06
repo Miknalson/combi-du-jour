@@ -1,20 +1,72 @@
 {
-  "updatedAt": "2026-12-06T06:21:40.217914+00:00",
-  "stage": "provider",
-  "status": "partial",
-  "competitions": 188,
-  "creditsRemaining": 307,
-  "message": "Collecte football prioritaire : victoires et totaux demandés à Winamax ; les marchés réellement transmis sont affichés.",
-  "requestCredits": {
-    "football_markets": 4
-  },
+  "updatedAt": "2026-12-06T07:53:32.159694+00:00",
+  "stage": "collection",
   "sports": [
     {
       "sport": "football",
       "status": "ok",
-      "matches": 150,
-      "partial": true,
-      "updatedAt": "2026-12-06T06:21:40.217914+00:00"
+      "matches": 156,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": true
+    },
+    {
+      "sport": "basket",
+      "status": "ok",
+      "matches": 9,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": true
+    },
+    {
+      "sport": "tennis",
+      "status": "inactive",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": false
+    },
+    {
+      "sport": "rugby_xv",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": false
+    },
+    {
+      "sport": "rugby_xiii",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": false
+    },
+    {
+      "sport": "football_us",
+      "status": "no_winamax",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": false
+    },
+    {
+      "sport": "hockey",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": true
+    },
+    {
+      "sport": "volley",
+      "status": "unsupported",
+      "matches": 0,
+      "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+      "partial": false
     }
-  ]
+  ],
+  "requestCredits": {
+    "catalog": 0,
+    "calendar": 0,
+    "market_inventory": 10,
+    "prices": 4
+  },
+  "deferredMarketInventories": 0,
+  "creditsRemaining": 280,
+  "status": "partial",
+  "message": "Collecte partielle : certains sports ou compétitions n’ont pas de cotes disponibles dans le budget de requêtes."
 }
