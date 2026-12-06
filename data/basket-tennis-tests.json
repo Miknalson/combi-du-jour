@@ -380,6 +380,58 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-06T04:02:14.398Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-06|basket",
+      "day": "2026-12-06",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-06T06:22:18.207Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.56,
+      "probability": 0.5980631818830799,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013277265442|2026-12-06T22:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013277265442",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Utah Jazz",
+          "away": "Milwaukee Bucks",
+          "kickoff": "2026-12-06T22:00:00Z",
+          "date": "2026-12-06",
+          "code": "1",
+          "label": "Victoire Utah Jazz",
+          "o": 1.56,
+          "p": 0.5980631818830799,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-06T06:21:49Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 7,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-06T06:21:40.523715+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 31
+        }
+      ]
     }
   ]
 }
