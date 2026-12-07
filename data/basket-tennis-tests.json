@@ -435,6 +435,58 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-07T01:18:21.878Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-07|basket",
+      "day": "2026-12-07",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-07T07:56:08.645Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.56,
+      "probability": 0.5980631818830799,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013277265458|2026-12-08T01:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013277265458",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Chicago Bulls",
+          "away": "Brooklyn Nets",
+          "kickoff": "2026-12-08T01:00:00Z",
+          "date": "2026-12-08",
+          "code": "1",
+          "label": "Victoire Chicago Bulls",
+          "o": 1.56,
+          "p": 0.5980631818830799,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 2,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-07T07:55:38.106065+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 7
+        }
+      ]
     }
   ]
 }

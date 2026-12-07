@@ -1,22 +1,22 @@
 {
   "sport": "basket",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-06T07:53:26.622841+00:00",
+  "updatedAt": "2026-12-07T07:55:38.106065+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "basket-028e5ee425462599c489905e1781f155",
+      "id": "basket-oddspapi-id1100051973495572",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T20:40:00Z",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
+      "league": "Turkiye · Super Lig",
+      "kickoff": "2026-12-07T16:00:00Z",
+      "home": "Bordo BK",
+      "away": "Besiktas JK",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.2,
-      "o2": 3.85,
+      "o1": 2.15,
+      "o2": 1.46,
       "markets": [
         {
           "id": "h2h||None",
@@ -26,46 +26,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Houston Rockets",
-              "odds": 1.2,
+              "label": "Victoire Bordo BK",
+              "odds": 2.15,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Phoenix Suns",
-              "odds": 3.85,
+              "label": "Victoire Besiktas JK",
+              "odds": 1.46,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||171.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 171.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||171.5|over",
+              "side": "over",
+              "label": "Plus de 171,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||171.5|under",
+              "side": "under",
+              "label": "Moins de 171,5 points",
+              "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "028e5ee425462599c489905e1781f155",
+      "sportKey": "oddspapi_519",
+      "eventId": "id1100051973495572",
       "gender": "unspecified",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-98ce6561f79a35dda6053e2004aa78fc",
+      "id": "basket-oddspapi-id1100023574131988",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T22:10:00Z",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
+      "league": "International · Liga ABA",
+      "kickoff": "2026-12-07T18:00:00Z",
+      "home": "KK Zadar",
+      "away": "KK Mega Basket Belgrade",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.62,
-      "o2": 2.1,
+      "o1": 1.24,
+      "o2": 2.95,
       "markets": [
         {
           "id": "h2h||None",
@@ -75,46 +102,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Utah Jazz",
-              "odds": 1.62,
+              "label": "Victoire KK Zadar",
+              "odds": 1.24,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Milwaukee Bucks",
-              "odds": 2.1,
+              "label": "Victoire KK Mega Basket Belgrade",
+              "odds": 2.95,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||165.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 165.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||165.5|over",
+              "side": "over",
+              "label": "Plus de 165,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||165.5|under",
+              "side": "under",
+              "label": "Moins de 165,5 points",
+              "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "98ce6561f79a35dda6053e2004aa78fc",
+      "sportKey": "oddspapi_235",
+      "eventId": "id1100023574131988",
       "gender": "unspecified",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-a0f9e8fe2bf16915a30b5f5033b2a519",
+      "id": "basket-oddspapi-id1100022773451912",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T23:10:00Z",
-      "home": "Cleveland Cavaliers",
-      "away": "Orlando Magic",
+      "league": "Germany · BBL",
+      "kickoff": "2026-12-07T19:00:00Z",
+      "home": "Ulm Basketball",
+      "away": "Bamberg Baskets",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.68,
-      "o2": 1.98,
+      "o1": 1.42,
+      "o2": 2.25,
       "markets": [
         {
           "id": "h2h||None",
@@ -124,46 +178,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Cleveland Cavaliers",
-              "odds": 1.68,
+              "label": "Victoire Ulm Basketball",
+              "odds": 1.42,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Orlando Magic",
-              "odds": 1.98,
+              "label": "Victoire Bamberg Baskets",
+              "odds": 2.25,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||171.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 171.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||171.5|over",
+              "side": "over",
+              "label": "Plus de 171,5 points",
+              "odds": 1.76,
+              "participant": ""
+            },
+            {
+              "code": "totals||171.5|under",
+              "side": "under",
+              "label": "Moins de 171,5 points",
+              "odds": 1.7,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "sportKey": "oddspapi_227",
+      "eventId": "id1100022773451912",
       "gender": "unspecified",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-882987ed4060bb57d0b0e2304d93d5fd",
+      "id": "basket-oddspapi-id1100026273432190",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-06T23:10:00Z",
-      "home": "New York Knicks",
-      "away": "Washington Wizards",
+      "league": "Italy · Serie A",
+      "kickoff": "2026-12-07T19:00:00Z",
+      "home": "Universo Treviso Basket",
+      "away": "Virtus Bologna",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.17,
-      "o2": 4.2,
+      "o1": 2.6,
+      "o2": 1.32,
       "markets": [
         {
           "id": "h2h||None",
@@ -173,46 +254,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire New York Knicks",
-              "odds": 1.17,
+              "label": "Victoire Universo Treviso Basket",
+              "odds": 2.6,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Washington Wizards",
-              "odds": 4.2,
+              "label": "Victoire Virtus Bologna",
+              "odds": 1.32,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||184.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 184.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||184.5|over",
+              "side": "over",
+              "label": "Plus de 184,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||184.5|under",
+              "side": "under",
+              "label": "Moins de 184,5 points",
+              "odds": 1.76,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "882987ed4060bb57d0b0e2304d93d5fd",
+      "sportKey": "oddspapi_262",
+      "eventId": "id1100026273432190",
       "gender": "unspecified",
       "availableMarkets": [
-        "h2h"
+        "h2h",
+        "totals"
       ],
       "uncollectedMarkets": []
     },
     {
-      "id": "basket-2f5dbee524f4b57f556d1f8f755f9fb5",
+      "id": "basket-oddspapi-id1100013277265454",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-07T00:10:00Z",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Clippers",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-08T00:00:00Z",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.3,
-      "o2": 3.1,
+      "o1": 1.78,
+      "o2": 1.88,
       "markets": [
         {
           "id": "h2h||None",
@@ -222,42 +330,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Minnesota Timberwolves",
-              "odds": 1.3,
+              "label": "Victoire Indiana Pacers",
+              "odds": 1.78,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Los Angeles Clippers",
-              "odds": 3.1,
+              "label": "Victoire Miami Heat",
+              "odds": 1.88,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||236.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 236.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||236.5|over",
+              "side": "over",
+              "label": "Plus de 236,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||236.5|under",
+              "side": "under",
+              "label": "Moins de 236,5 points",
+              "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "2f5dbee524f4b57f556d1f8f755f9fb5",
-      "gender": "unspecified"
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013277265454",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "id": "basket-4e4abcf8e47129e452d8e536f709a7bb",
+      "id": "basket-oddspapi-id1100013277265456",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-07T00:10:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Los Angeles Lakers",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-08T00:30:00Z",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 2.05,
-      "o2": 1.64,
+      "o1": 1.36,
+      "o2": 2.8,
       "markets": [
         {
           "id": "h2h||None",
@@ -267,42 +406,73 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Oklahoma City Thunder",
-              "odds": 2.05,
+              "label": "Victoire Toronto Raptors",
+              "odds": 1.36,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Los Angeles Lakers",
-              "odds": 1.64,
+              "label": "Victoire Charlotte Hornets",
+              "odds": 2.8,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||209.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 209.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-07T07:55:49Z",
+          "outcomes": [
+            {
+              "code": "totals||209.5|over",
+              "side": "over",
+              "label": "Plus de 209,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||209.5|under",
+              "side": "under",
+              "label": "Moins de 209,5 points",
+              "odds": 1.76,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "4e4abcf8e47129e452d8e536f709a7bb",
-      "gender": "unspecified"
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013277265456",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "id": "basket-c7bd9abc529347daa96b4268f0fa8c77",
+      "id": "basket-oddspapi-id1100013277265458",
       "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-07T02:10:00Z",
-      "home": "Denver Nuggets",
-      "away": "Sacramento Kings",
+      "league": "USA · NBA",
+      "kickoff": "2026-12-08T01:00:00Z",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
+      "asOf": "2026-12-07T07:55:49Z",
       "market": "h2h",
-      "o1": 1.08,
-      "o2": 5.8,
+      "o1": 1.56,
+      "o2": 2.2,
       "markets": [
         {
           "id": "h2h||None",
@@ -312,191 +482,62 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Denver Nuggets",
-              "odds": 1.08,
+              "label": "Victoire Chicago Bulls",
+              "odds": 1.56,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Sacramento Kings",
-              "odds": 5.8,
+              "label": "Victoire Brooklyn Nets",
+              "odds": 2.2,
               "participant": ""
             }
           ]
-        }
-      ],
-      "sportKey": "basketball_nba",
-      "eventId": "c7bd9abc529347daa96b4268f0fa8c77",
-      "gender": "unspecified"
-    },
-    {
-      "id": "basket-d227a4aed470de9d15141e0e5fd3191e",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-09T00:10:00Z",
-      "home": "Atlanta Hawks",
-      "away": "Boston Celtics",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
-      "market": "h2h",
-      "o1": 2.0,
-      "o2": 1.5,
-      "markets": [
+        },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
+          "id": "totals||230.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 230.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
+          "asOf": "2026-12-07T07:55:49Z",
           "outcomes": [
             {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Atlanta Hawks",
-              "odds": 2.0,
+              "code": "totals||230.5|over",
+              "side": "over",
+              "label": "Plus de 230,5 points",
+              "odds": 1.76,
               "participant": ""
             },
             {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Boston Celtics",
-              "odds": 1.5,
+              "code": "totals||230.5|under",
+              "side": "under",
+              "label": "Moins de 230,5 points",
+              "odds": 1.7,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "d227a4aed470de9d15141e0e5fd3191e",
-      "gender": "unspecified"
-    },
-    {
-      "id": "basket-c3b57d1696c9a70238a581ec77f73205",
-      "sport": "basket",
-      "league": "NBA",
-      "kickoff": "2026-12-09T02:40:00Z",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-06T07:52:35Z",
-      "market": "h2h",
-      "o1": 2.7,
-      "o2": 1.25,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-06T07:52:35Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Memphis Grizzlies",
-              "odds": 2.7,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire San Antonio Spurs",
-              "odds": 1.25,
-              "participant": ""
-            }
-          ]
-        }
+      "sportKey": "oddspapi_132",
+      "eventId": "id1100013277265458",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
       ],
-      "sportKey": "basketball_nba",
-      "eventId": "c3b57d1696c9a70238a581ec77f73205",
-      "gender": "unspecified"
+      "uncollectedMarkets": []
     }
   ],
-  "leaguesQueried": 1,
-  "leaguesAvailable": 3,
-  "partial": true,
-  "competitions": [
-    {
-      "key": "basketball_euroleague",
-      "title": "Basketball Euroleague",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba",
-      "title": "NBA",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_all_stars",
-      "title": "NBA All Star",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_championship_winner",
-      "title": "NBA Championship Winner",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_preseason",
-      "title": "NBA Preseason",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nba_summer_league",
-      "title": "NBA Summer League",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_nbl",
-      "title": "NBL",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_ncaab",
-      "title": "NCAAB",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_ncaab_championship_winner",
-      "title": "NCAAB Championship Winner",
-      "active": true,
-      "gender": "unspecified"
-    },
-    {
-      "key": "basketball_wnba",
-      "title": "WNBA",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "basketball_wncaab",
-      "title": "WNCAAB",
-      "active": false,
-      "gender": "women"
-    }
-  ],
-  "winamaxUnavailableLeagues": 1,
+  "source": "OddsPapi (Winamax FR)",
+  "partial": false,
   "femaleMatches": 0
 }
