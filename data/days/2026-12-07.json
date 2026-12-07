@@ -1,7 +1,7 @@
 {
  "date": "2026-12-07",
- "updatedAt": "2026-12-06T07:53:26.622841+00:00",
- "source": "Winamax France et archives des marchés",
+ "updatedAt": "2026-12-07T07:48:57Z",
+ "source": "The Odds API (moyenne des bookmakers européens)",
  "matches": [
   {
    "id": "ukr-veres-rivne-livyi-bereg",
@@ -49,9 +49,43 @@
    "kickoff": "2026-12-07T15:15Z",
    "home": "Burgos CF",
    "away": "Cádiz CF",
-   "o1": 1.8,
-   "oX": 3.6,
-   "o2": 4.5
+   "o1": 1.893,
+   "oX": 3.285,
+   "o2": 3.905,
+   "best": {
+    "1": {
+     "odds": 2.06,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 4.2,
+     "book": "Unibet (NL)"
+    },
+    "X": {
+     "odds": 3.55,
+     "book": "1xBet"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-07T07:42:30Z",
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-07T07:48:50Z",
+    "o1": 2.06,
+    "oX": 3.39,
+    "o2": 3.99,
+    "ou": {}
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-07T07:47:52Z",
+    "o1": 1.86,
+    "oX": 3.1,
+    "o2": 3.45,
+    "ou": {}
+   }
   },
   {
    "id": "srb-ofk-beograd-cukaricki",
@@ -74,71 +108,103 @@
    "o2": 2.65
   },
   {
-   "id": "liga2-cordoba-las-palmas",
-   "league": "LIGA2",
-   "kickoff": "2026-12-07T17:30Z",
-   "home": "Córdoba",
-   "away": "Las Palmas",
-   "o1": 1.76,
-   "oX": 4.1,
-   "o2": 4.3
-  },
-  {
    "id": "sa-venezia-sassuolo",
    "league": "SA",
    "kickoff": "2026-12-07T17:30Z",
    "home": "Venezia",
    "away": "Sassuolo",
-   "o1": 2.161,
-   "oX": 3.442,
-   "o2": 3.261,
+   "o1": 2.237,
+   "oX": 3.382,
+   "o2": 3.174,
    "best": {
     "2": {
-     "odds": 3.44,
-     "book": "1xBet"
+     "odds": 3.3,
+     "book": "Pinnacle"
     },
     "1": {
-     "odds": 2.26,
+     "odds": 2.36,
      "book": "1xBet"
     },
     "X": {
-     "odds": 3.7,
+     "odds": 3.6,
      "book": "Unibet (SE)"
     }
    },
    "books": 20,
-   "referenceAt": "2026-12-06T07:46:37Z",
+   "referenceAt": "2026-12-07T07:46:40Z",
    "ou": {
     "2.5": {
-     "o": 1.761,
-     "u": 2.041
+     "o": 1.822,
+     "u": 1.966
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-06T07:48:17Z",
-    "o1": 2.22,
-    "oX": 3.48,
-    "o2": 3.42,
+    "asOf": "2026-12-07T07:48:41Z",
+    "o1": 2.31,
+    "oX": 3.4,
+    "o2": 3.3,
     "ou": {
      "2.75": {
-      "o": 2.1,
-      "u": 1.81
+      "o": 2.13,
+      "u": 1.79
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-06T07:51:47Z",
-    "o1": 2.1,
-    "oX": 3.3,
+    "asOf": "2026-12-07T07:48:43Z",
+    "o1": 2.15,
+    "oX": 3.2,
     "o2": 2.95,
     "ou": {}
+   }
+  },
+  {
+   "id": "liga2-cordoba-las-palmas",
+   "league": "LIGA2",
+   "kickoff": "2026-12-07T17:30Z",
+   "home": "Córdoba",
+   "away": "Las Palmas",
+   "o1": 1.694,
+   "oX": 3.959,
+   "o2": 4.059,
+   "best": {
+    "1": {
+     "odds": 1.78,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 4.35,
+     "book": "Unibet (SE)"
+    },
+    "X": {
+     "odds": 4.23,
+     "book": "1xBet"
+    }
    },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   "books": 16,
+   "referenceAt": "2026-12-07T07:42:30Z",
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-07T07:48:50Z",
+    "o1": 1.78,
+    "oX": 4.22,
+    "o2": 4.24,
+    "ou": {}
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-07T07:47:52Z",
+    "o1": 1.64,
+    "oX": 3.8,
+    "o2": 3.6,
+    "ou": {}
+   }
   },
   {
    "id": "den-viborg-ff-sonderjyske",
@@ -192,71 +258,103 @@
    "o2": 3.8
   },
   {
-   "id": "l2-rodez-af-stade-de-reims",
-   "league": "L2",
-   "kickoff": "2026-12-07T19:45Z",
-   "home": "Rodez AF",
-   "away": "Stade de Reims",
-   "o1": 3.0,
-   "oX": 3.6,
-   "o2": 2.2
-  },
-  {
    "id": "sa-fiorentina-cagliari",
    "league": "SA",
    "kickoff": "2026-12-07T19:45Z",
    "home": "Fiorentina",
    "away": "Cagliari",
-   "o1": 1.656,
-   "oX": 3.96,
-   "o2": 4.919,
+   "o1": 1.696,
+   "oX": 3.881,
+   "o2": 4.778,
    "best": {
     "2": {
-     "odds": 5.6,
+     "odds": 5.3,
      "book": "Unibet (SE)"
     },
     "1": {
-     "odds": 1.74,
+     "odds": 1.78,
      "book": "1xBet"
     },
     "X": {
-     "odds": 4.25,
+     "odds": 4.1,
      "book": "Unibet (SE)"
     }
    },
    "books": 20,
-   "referenceAt": "2026-12-06T07:46:37Z",
+   "referenceAt": "2026-12-07T07:46:40Z",
    "ou": {
     "2.5": {
-     "o": 1.717,
-     "u": 2.097
+     "o": 1.734,
+     "u": 2.071
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-06T07:48:17Z",
-    "o1": 1.72,
-    "oX": 4.04,
-    "o2": 4.88,
+    "asOf": "2026-12-07T07:48:41Z",
+    "o1": 1.75,
+    "oX": 3.92,
+    "o2": 4.81,
     "ou": {
      "2.75": {
-      "o": 1.99,
-      "u": 1.9
+      "o": 2.02,
+      "u": 1.88
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-06T07:51:47Z",
-    "o1": 1.6,
-    "oX": 3.8,
-    "o2": 4.3,
+    "asOf": "2026-12-07T07:48:43Z",
+    "o1": 1.64,
+    "oX": 3.75,
+    "o2": 4.2,
+    "ou": {}
+   }
+  },
+  {
+   "id": "l2-rodez-af-stade-de-reims",
+   "league": "L2",
+   "kickoff": "2026-12-07T19:45Z",
+   "home": "Rodez AF",
+   "away": "Stade de Reims",
+   "o1": 2.826,
+   "oX": 3.414,
+   "o2": 2.261,
+   "best": {
+    "1": {
+     "odds": 2.99,
+     "book": "Pinnacle"
+    },
+    "2": {
+     "odds": 2.36,
+     "book": "Pinnacle"
+    },
+    "X": {
+     "odds": 3.6,
+     "book": "Coolbet"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-07T07:47:01Z",
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-07T07:48:42Z",
+    "o1": 2.99,
+    "oX": 3.53,
+    "o2": 2.36,
     "ou": {}
    },
-   "leagueTitle": "SA",
-   "gender": "unspecified"
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-07T07:48:31Z",
+    "o1": 2.65,
+    "oX": 3.4,
+    "o2": 2.2,
+    "ou": {}
+   }
   },
   {
    "id": "liga-sevilla-malaga",
@@ -265,37 +363,37 @@
    "home": "Sevilla",
    "away": "Málaga",
    "o1": 1.434,
-   "oX": 4.527,
-   "o2": 7.068,
+   "oX": 4.563,
+   "o2": 7.164,
    "best": {
     "2": {
-     "odds": 7.75,
-     "book": "Coolbet"
+     "odds": 8.0,
+     "book": "Unibet (NL)"
     },
     "1": {
      "odds": 1.5,
      "book": "1xBet"
     },
     "X": {
-     "odds": 4.8,
+     "odds": 4.9,
      "book": "Unibet (SE)"
     }
    },
    "books": 16,
-   "referenceAt": "2026-12-06T07:47:17Z",
+   "referenceAt": "2026-12-07T07:45:53Z",
    "ou": {
     "2.5": {
-     "o": 1.746,
-     "u": 2.076
+     "o": 1.755,
+     "u": 2.058
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-06T07:48:20Z",
-    "o1": 1.47,
-    "oX": 4.62,
-    "o2": 7.28,
+    "asOf": "2026-12-07T07:48:46Z",
+    "o1": 1.48,
+    "oX": 4.51,
+    "o2": 7.3,
     "ou": {
      "2.5": {
       "o": 1.83,
@@ -304,16 +402,14 @@
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-06T07:48:29Z",
-    "o1": 1.39,
-    "oX": 4.3,
-    "o2": 5.9,
+    "asOf": "2026-12-07T07:48:34Z",
+    "o1": 1.38,
+    "oX": 4.4,
+    "o2": 6.0,
     "ou": {}
-   },
-   "leagueTitle": "LIGA",
-   "gender": "unspecified"
+   }
   },
   {
    "id": "por-alverca-moreirense-fc",
@@ -321,9 +417,58 @@
    "kickoff": "2026-12-07T20:15Z",
    "home": "Alverca",
    "away": "Moreirense FC",
-   "o1": 1.93,
-   "oX": 3.4,
-   "o2": 4.0
+   "o1": 1.814,
+   "oX": 3.385,
+   "o2": 4.171,
+   "best": {
+    "1": {
+     "odds": 1.93,
+     "book": "BetOnline.ag"
+    },
+    "2": {
+     "odds": 4.56,
+     "book": "Pinnacle"
+    },
+    "X": {
+     "odds": 3.54,
+     "book": "GTbets"
+    }
+   },
+   "books": 15,
+   "referenceAt": "2026-12-07T07:48:04Z",
+   "ou": {
+    "2.25": {
+     "o": 1.91,
+     "u": 1.9
+    },
+    "2.5": {
+     "o": 2.011,
+     "u": 1.715
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-07T07:48:44Z",
+    "o1": 1.88,
+    "oX": 3.46,
+    "o2": 4.56,
+    "ou": {
+     "2.25": {
+      "o": 1.93,
+      "u": 1.94
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-07T07:48:28Z",
+    "o1": 1.76,
+    "oX": 3.3,
+    "o2": 3.9,
+    "ou": {}
+   }
   }
  ],
  "marketsUpdatedAt": "2026-12-06T07:53:26.451343+00:00"
