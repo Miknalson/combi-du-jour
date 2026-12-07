@@ -392,7 +392,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.56,
@@ -418,7 +418,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -431,7 +432,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 31
         }
-      ]
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-07T01:18:21.878Z"
     }
   ]
 }
