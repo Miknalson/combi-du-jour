@@ -1,8 +1,28 @@
 {
  "date": "2026-12-14",
- "updatedAt": "2026-12-08T07:47:59Z",
- "source": "The Odds API (moyenne des bookmakers européens)",
+ "updatedAt": "2026-12-08T07:50:59.570066+00:00",
+ "source": "Winamax France et archives des marchés",
  "matches": [
+  {
+   "id": "rou-otelul-petrolul",
+   "league": "ROU",
+   "kickoff": "2026-12-14T15:00Z",
+   "home": "Otelul",
+   "away": "Petrolul",
+   "o1": 2.1,
+   "oX": 3.4,
+   "o2": 3.25
+  },
+  {
+   "id": "tur-gazisehir-gaziantep-besiktas-jk",
+   "league": "TUR",
+   "kickoff": "2026-12-14T17:00Z",
+   "home": "Gazişehir Gaziantep",
+   "away": "Besiktas JK",
+   "o1": 6.0,
+   "oX": 4.75,
+   "o2": 1.48
+  },
   {
    "id": "sa-atalanta-bc-genoa",
    "league": "SA",
@@ -49,14 +69,16 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-08T07:47:50Z",
     "o1": 1.72,
     "oX": 3.75,
     "o2": 3.85,
     "ou": {}
-   }
+   },
+   "leagueTitle": "SA",
+   "gender": "unspecified"
   },
   {
    "id": "pol-piast-gliwice-zaglebie-lubin",
@@ -67,6 +89,36 @@
    "o1": 2.0,
    "oX": 3.5,
    "o2": 3.3
+  },
+  {
+   "id": "por2-benfica-b-vizela",
+   "league": "POR2",
+   "kickoff": "2026-12-14T18:00Z",
+   "home": "Benfica B",
+   "away": "Vizela",
+   "o1": 2.05,
+   "oX": 3.4,
+   "o2": 3.3
+  },
+  {
+   "id": "rou-fc-arges-univ-craiova",
+   "league": "ROU",
+   "kickoff": "2026-12-14T18:00Z",
+   "home": "FC Arges",
+   "away": "Univ. Craiova",
+   "o1": 5.5,
+   "oX": 3.7,
+   "o2": 1.58
+  },
+  {
+   "id": "por2-felgueiras-torreense",
+   "league": "POR2",
+   "kickoff": "2026-12-14T18:45Z",
+   "home": "Felgueiras",
+   "away": "Torreense",
+   "o1": 2.45,
+   "oX": 3.2,
+   "o2": 2.75
   },
   {
    "id": "liga2-cd-eldense-andorra-cf",
@@ -94,14 +146,16 @@
    "books": 11,
    "referenceAt": "2026-12-08T07:39:32Z",
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-08T07:47:13Z",
     "o1": 2.2,
     "oX": 3.1,
     "o2": 2.55,
     "ou": {}
-   }
+   },
+   "leagueTitle": "LIGA2",
+   "gender": "unspecified"
   },
   {
    "id": "sa-juventus-monza",
@@ -149,14 +203,26 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-08T07:47:50Z",
     "o1": 1.35,
     "oX": 4.75,
     "o2": 6.25,
     "ou": {}
-   }
+   },
+   "leagueTitle": "SA",
+   "gender": "unspecified"
+  },
+  {
+   "id": "l2-sochaux-montpellier",
+   "league": "L2",
+   "kickoff": "2026-12-14T19:45Z",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "o1": 3.5,
+   "oX": 3.4,
+   "o2": 2.0
   },
   {
    "id": "pl-hull-city-tottenham-hotspur",
@@ -204,14 +270,16 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-08T07:47:19Z",
     "o1": 4.1,
     "oX": 3.7,
     "o2": 1.68,
     "ou": {}
-   }
+   },
+   "leagueTitle": "PL",
+   "gender": "unspecified"
   },
   {
    "id": "liga-espanyol-celta-vigo",
@@ -259,74 +327,16 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-08T07:47:03Z",
     "o1": 2.45,
     "oX": 3.15,
     "o2": 2.6,
     "ou": {}
-   }
-  },
-  {
-   "id": "por2-benfica-b-vizela",
-   "league": "POR2",
-   "kickoff": "2026-12-14T18:00Z",
-   "home": "Benfica B",
-   "away": "Vizela",
-   "o1": 2.05,
-   "oX": 3.4,
-   "o2": 3.3
-  },
-  {
-   "id": "por2-felgueiras-torreense",
-   "league": "POR2",
-   "kickoff": "2026-12-14T18:45Z",
-   "home": "Felgueiras",
-   "away": "Torreense",
-   "o1": 2.45,
-   "oX": 3.2,
-   "o2": 2.75
-  },
-  {
-   "id": "por2-chaves-fc-porto-b",
-   "league": "POR2",
-   "kickoff": "2026-12-14T20:45Z",
-   "home": "Chaves",
-   "away": "FC Porto B",
-   "o1": 1.9,
-   "oX": 3.5,
-   "o2": 3.6
-  },
-  {
-   "id": "rou-otelul-petrolul",
-   "league": "ROU",
-   "kickoff": "2026-12-14T15:00Z",
-   "home": "Otelul",
-   "away": "Petrolul",
-   "o1": 2.1,
-   "oX": 3.4,
-   "o2": 3.25
-  },
-  {
-   "id": "rou-fc-arges-univ-craiova",
-   "league": "ROU",
-   "kickoff": "2026-12-14T18:00Z",
-   "home": "FC Arges",
-   "away": "Univ. Craiova",
-   "o1": 5.5,
-   "oX": 3.7,
-   "o2": 1.58
-  },
-  {
-   "id": "tur-gazisehir-gaziantep-besiktas-jk",
-   "league": "TUR",
-   "kickoff": "2026-12-14T17:00Z",
-   "home": "Gazişehir Gaziantep",
-   "away": "Besiktas JK",
-   "o1": 6.0,
-   "oX": 4.75,
-   "o2": 1.48
+   },
+   "leagueTitle": "LIGA",
+   "gender": "unspecified"
   },
   {
    "id": "por-benfica-braga",
@@ -339,14 +349,14 @@
    "o2": 7.0
   },
   {
-   "id": "l2-sochaux-montpellier",
-   "league": "L2",
-   "kickoff": "2026-12-14T19:45Z",
-   "home": "Sochaux",
-   "away": "Montpellier",
-   "o1": 3.5,
-   "oX": 3.4,
-   "o2": 2.0
+   "id": "por2-chaves-fc-porto-b",
+   "league": "POR2",
+   "kickoff": "2026-12-14T20:45Z",
+   "home": "Chaves",
+   "away": "FC Porto B",
+   "o1": 1.9,
+   "oX": 3.5,
+   "o2": 3.6
   }
  ]
 }
