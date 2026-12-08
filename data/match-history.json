@@ -55224,7 +55224,7 @@
   },
   "budget": {
     "day": "2026-12-08",
-    "requests": 35
+    "requests": 36
   },
   "failures": {
     "https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/teams?limit=100": {
@@ -55233,16 +55233,10 @@
       "error": "HTTPError"
     }
   },
-  "updatedAt": "2026-12-08T07:51:19.221322+00:00",
+  "updatedAt": "2026-12-08T08:19:24.390131+00:00",
   "lastRun": {
-    "requests": 11,
-    "failures": [
-      {
-        "at": "2026-12-08T07:51:19.221322+00:00",
-        "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.2/teams?limit=100",
-        "error": "HTTPError"
-      }
-    ],
+    "requests": 1,
+    "failures": [],
     "networkEnabled": true
   }
 }
