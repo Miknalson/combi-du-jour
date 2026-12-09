@@ -502,7 +502,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.7608,
@@ -528,7 +528,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         },
         {
           "id": "basket|basket-oddspapi-id1100013277536118|2026-12-09T00:00:00Z|2",
@@ -550,7 +551,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -563,7 +565,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 25
         }
-      ]
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-09T06:51:30.036Z"
     },
     {
       "id": "basket-tennis-v1|2026-12-08|tennis",
@@ -591,6 +595,109 @@
           "updatedAt": "2026-12-08T07:51:06.687765+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 1
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-09|basket",
+      "day": "2026-12-09",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-09T06:51:30.036Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "candidates": 0,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-09T06:51:05.582485+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 34
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-09|tennis",
+      "day": "2026-12-09",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-09T06:51:30.036Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.6496999999999997,
+      "probability": 0.5461601644516668,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477611222|2026-12-09T13:00:00Z|1",
+          "matchId": "tennis-oddspapi-id1201475477611222",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Kouame, Moise",
+          "away": "Basile, Pierluigi",
+          "kickoff": "2026-12-09T13:00:00Z",
+          "date": "2026-12-09",
+          "code": "1",
+          "label": "Victoire Kouame, Moise",
+          "o": 1.17,
+          "p": 0.8222920626052158,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:15Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477611306|2026-12-09T19:40:00Z|1",
+          "matchId": "tennis-oddspapi-id1201475477611306",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Landaluce, Martin",
+          "away": "Schwaerzler, Joel",
+          "kickoff": "2026-12-09T19:40:00Z",
+          "date": "2026-12-09",
+          "code": "1",
+          "label": "Victoire Landaluce, Martin",
+          "o": 1.41,
+          "p": 0.6641924314838966,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:15Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-09T06:51:05.582485+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 4
         }
       ]
     }

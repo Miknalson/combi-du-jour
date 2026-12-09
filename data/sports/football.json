@@ -1,83 +1,52 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-08T07:51:06.687765+00:00",
+  "updatedAt": "2026-12-09T06:51:05.582485+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "football-85c1782488b30523109ebc391efbd6b0",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T17:45:00Z",
-      "home": "Viking FK",
-      "away": "Feyenoord",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 2.05,
-      "o2": 2.65,
-      "oX": 3.8,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Viking FK",
-              "odds": 2.05,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Feyenoord",
-              "odds": 2.65,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.8,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "85c1782488b30523109ebc391efbd6b0",
+      "id": "ukr-kolos-kovalivka-polissya-zhytomyr",
+      "league": "UKR",
+      "leagueCode": "UKR",
+      "kickoff": "2026-12-09T11:00Z",
+      "home": "Kolos Kovalivka",
+      "away": "Polissya Zhytomyr",
       "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-0e4ac9baa85b97d437b08b2f6a66e633",
+      "eventId": "id1000021877350348",
       "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T17:45:00Z",
-      "home": "Villarreal",
-      "away": "Sabah FK",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 1.12,
-      "o2": 11.5,
-      "oX": 8.75,
+      "quoteSource": "oddspapi",
       "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.66,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.8,
+              "participant": ""
+            }
+          ]
+        },
         {
           "id": "h2h||None",
           "family": "h2h",
@@ -86,464 +55,52 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Villarreal",
-              "odds": 1.12,
+              "label": "Victoire Kolos Kovalivka",
+              "odds": 6.5,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Sabah FK",
-              "odds": 11.5,
+              "label": "Victoire Polissya Zhytomyr",
+              "odds": 1.31,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 8.75,
+              "odds": 4.4,
               "participant": ""
             }
           ]
         }
       ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "0e4ac9baa85b97d437b08b2f6a66e633",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
+      "o1": 6.5,
+      "oX": 4.4,
+      "o2": 1.31
     },
     {
-      "id": "football-9aeb221243f84003c1857479e76c7c09",
-      "sport": "football",
+      "id": "ucl-real-betis-como",
       "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 2.45,
-      "o2": 2.4,
-      "oX": 3.4,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire AEK Athens",
-              "odds": 2.45,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Galatasaray",
-              "odds": 2.4,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.4,
-              "participant": ""
-            }
-          ]
-        }
-      ],
       "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "9aeb221243f84003c1857479e76c7c09",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-c9c3058395e023c35505d79c505f7c23",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "AS Roma",
-      "away": "Sporting Lisbon",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.42,
-      "o2": 5.25,
-      "oX": 4.7,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire AS Roma",
-              "odds": 1.42,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Sporting Lisbon",
-              "odds": 5.25,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.7,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "c9c3058395e023c35505d79c505f7c23",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-c37eddcccf96c6e365db48d92361243e",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "Aston Villa",
-      "away": "Paris Saint Germain",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 3.25,
-      "o2": 1.85,
-      "oX": 3.85,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Aston Villa",
-              "odds": 3.25,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Paris Saint Germain",
-              "odds": 1.85,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.85,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "c37eddcccf96c6e365db48d92361243e",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-2f13c5da1a2d2a94e4ceb59feca66992",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "Barcelona",
-      "away": "Manchester City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.85,
-      "o2": 2.9,
-      "oX": 4.5,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Barcelona",
-              "odds": 1.85,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Manchester City",
-              "odds": 2.9,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.5,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "2f13c5da1a2d2a94e4ceb59feca66992",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-87632464088d5ba058a6778feb2dc1a7",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "Bayern Munich",
-      "away": "Slavia Praha",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.13,
-      "o2": 11.5,
-      "oX": 8.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Bayern Munich",
-              "odds": 1.13,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Slavia Praha",
-              "odds": 11.5,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 8.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "87632464088d5ba058a6778feb2dc1a7",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-be2b45def43d95fa2344420b4290e22c",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.7,
-      "o2": 3.45,
-      "oX": 4.2,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Napoli",
-              "odds": 1.7,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Club Brugge",
-              "odds": 3.45,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.2,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "be2b45def43d95fa2344420b4290e22c",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "h2h_3_way"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "football-afc6d69dfe736e86d3cab235f91c2c27",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-08T20:00:00Z",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.88,
-      "o2": 3.0,
-      "oX": 4.1,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Manchester United",
-              "odds": 1.88,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire RB Leipzig",
-              "odds": 3.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.1,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "afc6d69dfe736e86d3cab235f91c2c27",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-8742d72bd33f03a724809542a766f7d4",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T17:45:00Z",
+      "kickoff": "2026-12-09T17:45Z",
       "home": "Real Betis",
       "away": "Como",
+      "gender": "unspecified",
+      "eventId": "id1000000774166068",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 2.4,
-      "o2": 2.35,
-      "oX": 3.7,
+      "quoteSource": "oddspapi",
       "markets": [
         {
           "id": "h2h||None",
@@ -553,20 +110,20 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
               "label": "Victoire Real Betis",
-              "odds": 2.4,
+              "odds": 2.35,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
               "label": "Victoire Como",
-              "odds": 2.35,
+              "odds": 2.4,
               "participant": ""
             },
             {
@@ -577,28 +134,81 @@
               "participant": ""
             }
           ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.46,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.35,
+              "participant": ""
+            }
+          ]
         }
       ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "8742d72bd33f03a724809542a766f7d4",
-      "gender": "unspecified"
+      "o1": 2.35,
+      "oX": 3.7,
+      "o2": 2.4
     },
     {
-      "id": "football-02ef18ded1d7ed2c53c83802f1b260a4",
-      "sport": "football",
+      "id": "ucl-sk-slovan-bratislava-shakhtar-donetsk",
       "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T17:45:00Z",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T17:45Z",
       "home": "ŠK Slovan Bratislava",
       "away": "Shakhtar Donetsk",
+      "gender": "unspecified",
+      "eventId": "id1000000774166070",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 4.6,
-      "o2": 1.54,
-      "oX": 4.0,
+      "quoteSource": "oddspapi",
       "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.64,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.0,
+              "participant": ""
+            }
+          ]
+        },
         {
           "id": "h2h||None",
           "family": "h2h",
@@ -607,7 +217,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
@@ -620,307 +230,7 @@
               "code": "2",
               "side": "2",
               "label": "Victoire Shakhtar Donetsk",
-              "odds": 1.54,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "02ef18ded1d7ed2c53c83802f1b260a4",
-      "gender": "unspecified"
-    },
-    {
-      "id": "cha-derby-county-bristol-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-09T19:45Z",
-      "home": "Derby County",
-      "away": "Bristol City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.4,
-      "oX": 3.15,
-      "o2": 2.4,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.4,
-              "label": "Victoire Derby County"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.15,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.4,
-              "label": "Victoire Bristol City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-lincoln-city-stoke-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-09T19:45Z",
-      "home": "Lincoln City",
-      "away": "Stoke City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.75,
-      "oX": 3.1,
-      "o2": 2.15,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.75,
-              "label": "Victoire Lincoln City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.15,
-              "label": "Victoire Stoke City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-preston-north-end-portsmouth",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-09T19:45Z",
-      "home": "Preston North End",
-      "away": "Portsmouth",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.7,
-      "oX": 3.05,
-      "o2": 2.2,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.7,
-              "label": "Victoire Preston North End"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.05,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.2,
-              "label": "Victoire Portsmouth"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "football-90941f0ac4b961cf3e119d5dce65ccfa",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 2.05,
-      "o2": 2.65,
-      "oX": 4.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Arsenal",
-              "odds": 2.05,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Real Madrid",
-              "odds": 2.65,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "90941f0ac4b961cf3e119d5dce65ccfa",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-30e99708798a975dc6d3c7ae8f72062f",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "home": "PSV Eindhoven",
-      "away": "Atlético Madrid",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 3.0,
-      "o2": 1.9,
-      "oX": 3.85,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire PSV Eindhoven",
-              "odds": 3.0,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Atlético Madrid",
-              "odds": 1.9,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.85,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "30e99708798a975dc6d3c7ae8f72062f",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-a0b196dc9126e2ff5b24e07f0b7cbad1",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 2.1,
-      "o2": 2.6,
-      "oX": 3.9,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire RC Lens",
-              "odds": 2.1,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Bodø/Glimt",
-              "odds": 2.6,
+              "odds": 1.56,
               "participant": ""
             },
             {
@@ -933,25 +243,26 @@
           ]
         }
       ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "a0b196dc9126e2ff5b24e07f0b7cbad1",
-      "gender": "unspecified"
+      "o1": 4.6,
+      "oX": 3.9,
+      "o2": 1.56
     },
     {
-      "id": "football-035ff956c73ea2a9700fef5aaa880268",
+      "id": "cha-derby-county-bristol-city",
+      "league": "CHA",
+      "leagueCode": "CHA",
+      "kickoff": "2026-12-09T19:45Z",
+      "home": "Derby County",
+      "away": "Bristol City",
+      "gender": "unspecified",
+      "eventId": "id1000001872340144",
       "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "home": "Borussia Dortmund",
-      "away": "Inter Milan",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 2.3,
-      "o2": 2.4,
-      "oX": 3.65,
+      "quoteSource": "oddspapi",
       "markets": [
         {
           "id": "h2h||None",
@@ -961,7 +272,331 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Derby County",
+              "odds": 2.5,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Bristol City",
+              "odds": 2.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.2,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.82,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.64,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.5,
+      "oX": 3.2,
+      "o2": 2.5
+    },
+    {
+      "id": "cha-lincoln-city-stoke-city",
+      "league": "CHA",
+      "leagueCode": "CHA",
+      "kickoff": "2026-12-09T19:45Z",
+      "home": "Lincoln City",
+      "away": "Stoke City",
+      "gender": "unspecified",
+      "eventId": "id1000001872340146",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.86,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.58,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Lincoln City",
+              "odds": 2.9,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Stoke City",
+              "odds": 2.15,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.15,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.9,
+      "oX": 3.15,
+      "o2": 2.15
+    },
+    {
+      "id": "cha-preston-north-end-portsmouth",
+      "league": "CHA",
+      "leagueCode": "CHA",
+      "kickoff": "2026-12-09T19:45Z",
+      "home": "Preston North End",
+      "away": "Portsmouth",
+      "gender": "unspecified",
+      "eventId": "id1000001872340148",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.94,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.54,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Preston North End",
+              "odds": 2.7,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Portsmouth",
+              "odds": 2.3,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.15,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.7,
+      "oX": 3.15,
+      "o2": 2.3
+    },
+    {
+      "id": "ucl-arsenal-real-madrid",
+      "league": "UEFA Champions League",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "gender": "unspecified",
+      "eventId": "id1000000774166072",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Arsenal",
+              "odds": 2.05,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Real Madrid",
+              "odds": 2.7,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.1,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.5,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.25,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.05,
+      "oX": 4.1,
+      "o2": 2.7
+    },
+    {
+      "id": "ucl-borussia-dortmund-inter-milan",
+      "league": "UEFA Champions League",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "Borussia Dortmund",
+      "away": "Inter Milan",
+      "gender": "unspecified",
+      "eventId": "id1000000774166074",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
@@ -985,27 +620,54 @@
               "participant": ""
             }
           ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.43,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.5,
+              "participant": ""
+            }
+          ]
         }
       ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "035ff956c73ea2a9700fef5aaa880268",
-      "gender": "unspecified"
+      "o1": 2.3,
+      "oX": 3.65,
+      "o2": 2.4
     },
     {
-      "id": "football-1acb765b628f5ee04071df556d5fe842",
-      "sport": "football",
+      "id": "ucl-lask-fenerbahce",
       "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
       "home": "LASK",
       "away": "Fenerbahce",
+      "gender": "unspecified",
+      "eventId": "id1000000774166076",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 2.65,
-      "o2": 2.15,
-      "oX": 3.55,
+      "quoteSource": "oddspapi",
       "markets": [
         {
           "id": "h2h||None",
@@ -1015,106 +677,105 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
               "label": "Victoire LASK",
-              "odds": 2.65,
+              "odds": 2.6,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
               "label": "Victoire Fenerbahce",
-              "odds": 2.15,
+              "odds": 2.2,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 3.55,
+              "odds": 3.65,
               "participant": ""
             }
           ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "1acb765b628f5ee04071df556d5fe842",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-2de9daab886f1298c62e23c7439b5a81",
-      "sport": "football",
-      "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
-      "home": "VfB Stuttgart",
-      "away": "Lille",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
-      "market": "h2h",
-      "o1": 1.7,
-      "o2": 3.6,
-      "oX": 4.0,
-      "markets": [
+        },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire VfB Stuttgart",
-              "odds": 1.7,
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.43,
               "participant": ""
             },
             {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Lille",
-              "odds": 3.6,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.5,
               "participant": ""
             }
           ]
         }
       ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "2de9daab886f1298c62e23c7439b5a81",
-      "gender": "unspecified"
+      "o1": 2.6,
+      "oX": 3.65,
+      "o2": 2.2
     },
     {
-      "id": "football-d4ac366d8f949adc772695474ea5487e",
-      "sport": "football",
+      "id": "ucl-liverpool-porto",
       "league": "UEFA Champions League",
-      "kickoff": "2026-12-09T20:00:00Z",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
       "home": "Liverpool",
       "away": "Porto",
+      "gender": "unspecified",
+      "eventId": "id1000000774166078",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:43Z",
       "market": "h2h",
-      "o1": 1.4,
-      "o2": 5.5,
-      "oX": 4.6,
+      "quoteSource": "oddspapi",
       "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.5,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.25,
+              "participant": ""
+            }
+          ]
+        },
         {
           "id": "h2h||None",
           "family": "h2h",
@@ -1123,13 +784,13 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:43Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
               "label": "Victoire Liverpool",
-              "odds": 1.4,
+              "odds": 1.41,
               "participant": ""
             },
             {
@@ -1143,4378 +804,54 @@
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 4.6,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UCL",
-      "sportKey": "soccer_uefa_champs_league",
-      "eventId": "d4ac366d8f949adc772695474ea5487e",
-      "gender": "unspecified"
-    },
-    {
-      "id": "cha-southampton-burnley",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-09T20:00Z",
-      "home": "Southampton",
-      "away": "Burnley",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.56,
-      "oX": 3.95,
-      "o2": 4.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.56,
-              "label": "Victoire Southampton"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.95,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.0,
-              "label": "Victoire Burnley"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-andorra-cf-mallorca",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-09T20:00Z",
-      "home": "Andorra CF",
-      "away": "Mallorca",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.25,
-      "oX": 3.1,
-      "o2": 2.6,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.25,
-              "label": "Victoire Andorra CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.6,
-              "label": "Victoire Mallorca"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-cd-castellon-sd-eibar",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-09T20:00Z",
-      "home": "CD Castellón",
-      "away": "SD Eibar",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.5,
-      "oX": 3.95,
-      "o2": 4.4,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.5,
-              "label": "Victoire CD Castellón"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.95,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.4,
-              "label": "Victoire SD Eibar"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-granada-cf-tenerife",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-09T20:00Z",
-      "home": "Granada CF",
-      "away": "Tenerife",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.84,
-      "oX": 3.1,
-      "o2": 3.5,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.84,
-              "label": "Victoire Granada CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.5,
-              "label": "Victoire Tenerife"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "football-29b7977e60b22e9a6f53559a55d5c4e9",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "AZ Alkmaar",
-      "away": "SK Sturm Graz",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.35,
-      "o2": 5.9,
-      "oX": 4.9,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire AZ Alkmaar",
-              "odds": 1.35,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire SK Sturm Graz",
-              "odds": 5.9,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.9,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "29b7977e60b22e9a6f53559a55d5c4e9",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-62756acb4634f1b47e135cca1ca7f96e",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Anderlecht",
-      "away": "TSG Hoffenheim",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 2.4,
-      "o2": 2.35,
-      "oX": 3.6,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Anderlecht",
-              "odds": 2.4,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire TSG Hoffenheim",
-              "odds": 2.35,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.6,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "62756acb4634f1b47e135cca1ca7f96e",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-2e5ea90c709ce99730ba75eede871274",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Marseille",
-      "away": "Celta Vigo",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 2.25,
-      "o2": 2.85,
-      "oX": 3.35,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Marseille",
-              "odds": 2.25,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Celta Vigo",
-              "odds": 2.85,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.35,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "2e5ea90c709ce99730ba75eede871274",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-b6223a8630a2bb549b8b0b92db3a673d",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Omonoia FC",
-      "away": "Celtic",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 2.8,
-      "o2": 2.1,
-      "oX": 3.55,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Omonoia FC",
-              "odds": 2.8,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Celtic",
-              "odds": 2.1,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.55,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "b6223a8630a2bb549b8b0b92db3a673d",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-7a3ee787c3b9e721e3198a75f1c73f6c",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Jagiellonia Białystok",
-      "away": "Crystal Palace",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 4.1,
-      "o2": 1.6,
-      "oX": 4.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Jagiellonia Białystok",
-              "odds": 4.1,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Crystal Palace",
-              "odds": 1.6,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "7a3ee787c3b9e721e3198a75f1c73f6c",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-8db8757f07e81f9737b3023f4f23a6c7",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Rennes",
-      "away": "Dinamo Zagreb",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.68,
-      "o2": 4.0,
-      "oX": 4.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Rennes",
-              "odds": 1.68,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Dinamo Zagreb",
-              "odds": 4.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "8db8757f07e81f9737b3023f4f23a6c7",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-edbdd61fe8779811320eb3fccbaa7c04",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "FC Ararat-Armenia",
-      "away": "NEC Nijmegen",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 5.6,
-      "o2": 1.35,
-      "oX": 5.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire FC Ararat-Armenia",
-              "odds": 5.6,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire NEC Nijmegen",
-              "odds": 1.35,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 5.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "edbdd61fe8779811320eb3fccbaa7c04",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-0a39ca511dc2a00eddcfdbdef9235655",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "Hapoel Be'er Sheva",
-      "away": "Juventus",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 8.5,
-      "o2": 1.2,
-      "oX": 6.25,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Hapoel Be'er Sheva",
-              "odds": 8.5,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Juventus",
-              "odds": 1.2,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 6.25,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "0a39ca511dc2a00eddcfdbdef9235655",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-d53edd76832cb10e01dc73412241d3f4",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T17:45:00Z",
-      "home": "NK Celje",
-      "away": "Olympiakos Piraeus",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 4.9,
-      "o2": 1.49,
-      "oX": 4.1,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire NK Celje",
-              "odds": 4.9,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Olympiakos Piraeus",
-              "odds": 1.49,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.1,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "d53edd76832cb10e01dc73412241d3f4",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-53e8fe5cddc0274fa5b093aa1c31b239",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "AC Milan",
-      "away": "Sunderland",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.68,
-      "o2": 4.0,
-      "oX": 3.65,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire AC Milan",
-              "odds": 1.68,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Sunderland",
-              "odds": 4.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.65,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "53e8fe5cddc0274fa5b093aa1c31b239",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-125a811d4892638eccd0ef01051664c9",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Bayer Leverkusen",
-      "away": "Besiktas JK",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.48,
-      "o2": 4.6,
-      "oX": 4.5,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Bayer Leverkusen",
-              "odds": 1.48,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Besiktas JK",
-              "odds": 4.6,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
               "odds": 4.5,
               "participant": ""
             }
           ]
         }
       ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "125a811d4892638eccd0ef01051664c9",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-1d860010d70f018a5ea87b50f00d44de",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Benfica",
-      "away": "OFI Crete",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.1,
-      "o2": 12.5,
-      "oX": 9.0,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Benfica",
-              "odds": 1.1,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire OFI Crete",
-              "odds": 12.5,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 9.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "1d860010d70f018a5ea87b50f00d44de",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-d62405187df08a62c8248b1e99618f92",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Bournemouth",
-      "away": "Viktoria Plzeň",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.16,
-      "o2": 9.0,
-      "oX": 6.75,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Bournemouth",
-              "odds": 1.16,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Viktoria Plzeň",
-              "odds": 9.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 6.75,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "d62405187df08a62c8248b1e99618f92",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-6c9201a6b009c1ef18018ccbaf9c8e58",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Lech Poznań",
-      "away": "Ferencváros TC",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 2.6,
-      "o2": 2.3,
-      "oX": 3.35,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Lech Poznań",
-              "odds": 2.6,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Ferencváros TC",
-              "odds": 2.3,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.35,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "6c9201a6b009c1ef18018ccbaf9c8e58",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-6e75fd0183488ce2a880e4f6d750f38a",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "PFC Levski Sofia",
-      "away": "Lillestrom",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.66,
-      "o2": 4.2,
-      "oX": 3.65,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire PFC Levski Sofia",
-              "odds": 1.66,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Lillestrom",
-              "odds": 4.2,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.65,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "6e75fd0183488ce2a880e4f6d750f38a",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-41c7087b2fc732932a7f4fb1fbe9c949",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Lyon",
-      "away": "Union Saint-Gilloise",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 2.15,
-      "o2": 2.95,
-      "oX": 3.4,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Lyon",
-              "odds": 2.15,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Union Saint-Gilloise",
-              "odds": 2.95,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.4,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "41c7087b2fc732932a7f4fb1fbe9c949",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-e0e928315b7daa85f25d40219a120598",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Real Sociedad",
-      "away": "Torreense",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.14,
-      "o2": 13.0,
-      "oX": 6.5,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Real Sociedad",
-              "odds": 1.14,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Torreense",
-              "odds": 13.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 6.5,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "e0e928315b7daa85f25d40219a120598",
-      "gender": "unspecified"
-    },
-    {
-      "id": "football-ab3c975c1f43f7ba6b479dc06b2d2394",
-      "sport": "football",
-      "league": "UEFA Europa League",
-      "kickoff": "2026-12-10T20:00:00Z",
-      "home": "Salzburg",
-      "away": "Sparta Prague",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:50:53Z",
-      "market": "h2h",
-      "o1": 1.92,
-      "o2": 3.15,
-      "oX": 3.6,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:50:53Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Salzburg",
-              "odds": 1.92,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Sparta Prague",
-              "odds": 3.15,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.6,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "leagueCode": "UEL",
-      "sportKey": "soccer_uefa_europa_league",
-      "eventId": "ab3c975c1f43f7ba6b479dc06b2d2394",
-      "gender": "unspecified"
-    },
-    {
-      "id": "liga2-almeria-albacete",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-11T19:30Z",
-      "home": "Almería",
-      "away": "Albacete",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.62,
-      "oX": 3.55,
-      "o2": 3.85,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.62,
-              "label": "Victoire Almería"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.55,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.85,
-              "label": "Victoire Albacete"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-udinese-frosinone",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-11T19:45Z",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.9,
-      "oX": 3.7,
-      "o2": 2.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.9,
-              "label": "Victoire Udinese"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.7,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.0,
-              "label": "Victoire Frosinone"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-bolton-wanderers-wrexham-afc",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-11T20:00Z",
-      "home": "Bolton Wanderers",
-      "away": "Wrexham AFC",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.65,
-      "oX": 3.3,
-      "o2": 2.05,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.65,
-              "label": "Victoire Bolton Wanderers"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.3,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.05,
-              "label": "Victoire Wrexham AFC"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-elche-cf-sevilla",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-11T20:00Z",
-      "home": "Elche CF",
-      "away": "Sevilla",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.2,
-      "oX": 3.35,
-      "o2": 2.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 3.2,
-              "label": "Victoire Elche CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.35,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.0,
-              "label": "Victoire Sevilla"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-preston-north-end-middlesbrough",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T12:30Z",
-      "home": "Preston North End",
-      "away": "Middlesbrough",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 4.6,
-      "oX": 4.1,
-      "o2": 1.42,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 4.6,
-              "label": "Victoire Preston North End"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.42,
-              "label": "Victoire Middlesbrough"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-queens-park-rangers-watford",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T12:30Z",
-      "home": "Queens Park Rangers",
-      "away": "Watford",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.45,
-      "oX": 3.9,
-      "o2": 4.6,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.45,
-              "label": "Victoire Queens Park Rangers"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.9,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.6,
-              "label": "Victoire Watford"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-stoke-city-west-bromwich-albion",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T12:30Z",
-      "home": "Stoke City",
-      "away": "West Bromwich Albion",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.35,
-      "oX": 3.05,
-      "o2": 2.4,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.35,
-              "label": "Victoire Stoke City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.05,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.4,
-              "label": "Victoire West Bromwich Albion"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-leganes-ad-ceuta-fc",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-12T13:00Z",
-      "home": "Leganés",
-      "away": "AD Ceuta FC",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.74,
-      "oX": 3.4,
-      "o2": 3.5,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.74,
-              "label": "Victoire Leganés"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.4,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.5,
-              "label": "Victoire AD Ceuta FC"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-levante-alaves",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-12T13:00Z",
-      "home": "Levante",
-      "away": "Alavés",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.4,
-      "oX": 3.3,
-      "o2": 2.55,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.4,
-              "label": "Victoire Levante"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.3,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.55,
-              "label": "Victoire Alavés"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-cagliari-venezia",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-12T14:00Z",
-      "home": "Cagliari",
-      "away": "Venezia",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.35,
-      "oX": 3.2,
-      "o2": 2.65,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.35,
-              "label": "Victoire Cagliari"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.2,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.65,
-              "label": "Victoire Venezia"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-portsmouth-birmingham-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Portsmouth",
-      "away": "Birmingham City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.75,
-      "oX": 3.15,
-      "o2": 2.05,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.75,
-              "label": "Victoire Portsmouth"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.15,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.05,
-              "label": "Victoire Birmingham City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-blackburn-rovers-derby-county",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Blackburn Rovers",
-      "away": "Derby County",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.94,
-      "oX": 3.15,
-      "o2": 2.95,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.94,
-              "label": "Victoire Blackburn Rovers"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.15,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.95,
-              "label": "Victoire Derby County"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-west-ham-united-bristol-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "West Ham United",
-      "away": "Bristol City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.33,
-      "oX": 4.4,
-      "o2": 5.4,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.33,
-              "label": "Victoire West Ham United"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.4,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 5.4,
-              "label": "Victoire Bristol City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-sheffield-united-burnley",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Sheffield United",
-      "away": "Burnley",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.76,
-      "oX": 3.45,
-      "o2": 3.25,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.76,
-              "label": "Victoire Sheffield United"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.45,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.25,
-              "label": "Victoire Burnley"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-cardiff-city-southampton",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Cardiff City",
-      "away": "Southampton",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.75,
-      "oX": 3.65,
-      "o2": 1.88,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.75,
-              "label": "Victoire Cardiff City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.65,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.88,
-              "label": "Victoire Southampton"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-charlton-athletic-swansea-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Charlton Athletic",
-      "away": "Swansea City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.9,
-      "oX": 3.2,
-      "o2": 1.96,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.9,
-              "label": "Victoire Charlton Athletic"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.2,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.96,
-              "label": "Victoire Swansea City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-wolverhampton-wanderers-millwall",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Wolverhampton Wanderers",
-      "away": "Millwall",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
       "o1": 1.41,
-      "oX": 4.0,
-      "o2": 4.8,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.41,
-              "label": "Victoire Wolverhampton Wanderers"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.8,
-              "label": "Victoire Millwall"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-fulham-brentford",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Fulham",
-      "away": "Brentford",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.7,
-      "oX": 3.45,
-      "o2": 2.25,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.7,
-              "label": "Victoire Fulham"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.45,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.25,
-              "label": "Victoire Brentford"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-ipswich-town-newcastle-united",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.3,
-      "oX": 3.5,
-      "o2": 1.94,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 3.3,
-              "label": "Victoire Ipswich Town"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.94,
-              "label": "Victoire Newcastle United"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-liverpool-leeds-united",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-12T15:00Z",
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.7,
-      "oX": 3.75,
-      "o2": 3.8,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.7,
-              "label": "Victoire Liverpool"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.75,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.8,
-              "label": "Victoire Leeds United"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-cadiz-cf-sabadell-fc",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-12T15:15Z",
-      "home": "Cádiz CF",
-      "away": "Sabadell FC",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.6,
-      "oX": 2.95,
-      "o2": 2.25,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.6,
-              "label": "Victoire Cádiz CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 2.95,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.25,
-              "label": "Victoire Sabadell FC"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-villarreal-rayo-vallecano",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-12T15:15Z",
-      "home": "Villarreal",
-      "away": "Rayo Vallecano",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.58,
-      "oX": 4.1,
-      "o2": 4.3,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.58,
-              "label": "Victoire Villarreal"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.3,
-              "label": "Victoire Rayo Vallecano"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-lecce-sassuolo",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-12T17:00Z",
-      "home": "Lecce",
-      "away": "Sassuolo",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.4,
-      "oX": 3.35,
-      "o2": 2.55,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.4,
-              "label": "Victoire Lecce"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.35,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.55,
-              "label": "Victoire Sassuolo"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-oviedo-real-sociedad-b",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-12T17:30Z",
-      "home": "Oviedo",
-      "away": "Real Sociedad B",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.78,
-      "oX": 3.3,
-      "o2": 3.4,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.78,
-              "label": "Victoire Oviedo"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.3,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.4,
-              "label": "Victoire Real Sociedad B"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-manchester-city-chelsea",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-12T17:30Z",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.48,
       "oX": 4.5,
-      "o2": 4.5,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.48,
-              "label": "Victoire Manchester City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.5,
-              "label": "Victoire Chelsea"
-            }
-          ]
-        }
-      ]
+      "o2": 5.5
     },
     {
-      "id": "liga-malaga-barcelona",
+      "id": "ucl-psv-eindhoven-atletico-madrid",
+      "league": "UEFA Champions League",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "PSV Eindhoven",
+      "away": "Atlético Madrid",
+      "gender": "unspecified",
+      "eventId": "id1000000774166080",
       "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-12T17:30Z",
-      "home": "Málaga",
-      "away": "Barcelona",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
       "market": "h2h",
-      "o1": 11.5,
-      "oX": 9.5,
-      "o2": 1.1,
+      "quoteSource": "oddspapi",
       "markets": [
         {
-          "id": "h2h|archive",
+          "id": "h2h||None",
           "family": "h2h",
+          "key": "h2h",
           "unit": "match",
+          "line": null,
+          "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "odds": 11.5,
-              "label": "Victoire Málaga"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 9.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.1,
-              "label": "Victoire Barcelona"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-como-bologna",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-12T19:45Z",
-      "home": "Como",
-      "away": "Bologna",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.5,
-      "oX": 3.9,
-      "o2": 5.2,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.5,
-              "label": "Victoire Como"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.9,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 5.2,
-              "label": "Victoire Bologna"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-las-palmas-celta-fortuna",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-12T20:00Z",
-      "home": "Las Palmas",
-      "away": "Celta Fortuna",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.54,
-      "oX": 3.75,
-      "o2": 4.2,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.54,
-              "label": "Victoire Las Palmas"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.75,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.2,
-              "label": "Victoire Celta Fortuna"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-real-betis-real-racing-club-de-santander",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-12T20:00Z",
-      "home": "Real Betis",
-      "away": "Real Racing Club de Santander",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.32,
-      "oX": 5.5,
-      "o2": 6.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.32,
-              "label": "Victoire Real Betis"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 5.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 6.0,
-              "label": "Victoire Real Racing Club de Santander"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-lazio-as-roma",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-13T11:30Z",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.2,
-      "oX": 3.45,
-      "o2": 1.96,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 3.2,
-              "label": "Victoire Lazio"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.45,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.96,
-              "label": "Victoire AS Roma"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-sd-eibar-sporting-gijon",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-13T13:00Z",
-      "home": "SD Eibar",
-      "away": "Sporting Gijón",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.62,
-      "oX": 3.4,
-      "o2": 4.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.62,
-              "label": "Victoire SD Eibar"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.4,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.0,
-              "label": "Victoire Sporting Gijón"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-atletico-madrid-valencia",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-13T13:00Z",
-      "home": "Atlético Madrid",
-      "away": "Valencia",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.25,
-      "oX": 5.5,
-      "o2": 8.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.25,
-              "label": "Victoire Atlético Madrid"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 5.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 8.0,
-              "label": "Victoire Valencia"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cha-lincoln-city-norwich-city",
-      "sport": "football",
-      "league": "CHA",
-      "kickoff": "2026-12-13T14:00Z",
-      "home": "Lincoln City",
-      "away": "Norwich City",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:46:59Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.3,
-      "oX": 3.35,
-      "o2": 1.74,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:46:59Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
+              "label": "Victoire PSV Eindhoven",
               "odds": 3.3,
-              "label": "Victoire Lincoln City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.35,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.74,
-              "label": "Victoire Norwich City"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-arsenal-bournemouth",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-13T14:00Z",
-      "home": "Arsenal",
-      "away": "Bournemouth",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.5,
-      "oX": 4.0,
-      "o2": 5.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.5,
-              "label": "Victoire Arsenal"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 5.0,
-              "label": "Victoire Bournemouth"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-brighton-and-hove-albion-everton",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-13T14:00Z",
-      "home": "Brighton and Hove Albion",
-      "away": "Everton",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.58,
-      "oX": 4.0,
-      "o2": 4.5,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.58,
-              "label": "Victoire Brighton and Hove Albion"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 4.5,
-              "label": "Victoire Everton"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-sunderland-nottingham-forest",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-13T14:00Z",
-      "home": "Sunderland",
-      "away": "Nottingham Forest",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.95,
-      "oX": 3.0,
-      "o2": 2.3,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.95,
-              "label": "Victoire Sunderland"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.3,
-              "label": "Victoire Nottingham Forest"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-inter-milan-torino",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-13T14:00Z",
-      "home": "Inter Milan",
-      "away": "Torino",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.16,
-      "oX": 7.0,
-      "o2": 9.5,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.16,
-              "label": "Victoire Inter Milan"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 7.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 9.5,
-              "label": "Victoire Torino"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-granada-cf-girona-fc",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-13T15:15Z",
-      "home": "Granada CF",
-      "away": "Girona FC",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.6,
-      "oX": 3.2,
-      "o2": 2.15,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.6,
-              "label": "Victoire Granada CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.2,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.15,
-              "label": "Victoire Girona FC"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-deportivo-la-coruna-athletic-bilbao",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-13T15:15Z",
-      "home": "Deportivo La Coruña",
-      "away": "Athletic Bilbao",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.95,
-      "oX": 3.35,
-      "o2": 2.1,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.95,
-              "label": "Victoire Deportivo La Coruña"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.35,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.1,
-              "label": "Victoire Athletic Bilbao"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-coventry-city-aston-villa",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-13T16:30Z",
-      "home": "Coventry City",
-      "away": "Aston Villa",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.4,
-      "oX": 3.7,
-      "o2": 1.82,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 3.4,
-              "label": "Victoire Coventry City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.7,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.82,
-              "label": "Victoire Aston Villa"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-parma-fiorentina",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-13T17:00Z",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 4.4,
-      "oX": 3.9,
-      "o2": 1.62,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 4.4,
-              "label": "Victoire Parma"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.9,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.62,
-              "label": "Victoire Fiorentina"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-mallorca-burgos-cf",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-13T17:30Z",
-      "home": "Mallorca",
-      "away": "Burgos CF",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.45,
-      "oX": 3.65,
-      "o2": 5.2,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.45,
-              "label": "Victoire Mallorca"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.65,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 5.2,
-              "label": "Victoire Burgos CF"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-cordoba-cd-castellon",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-13T17:30Z",
-      "home": "Córdoba",
-      "away": "CD Castellón",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.5,
-      "oX": 3.5,
-      "o2": 2.1,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.5,
-              "label": "Victoire Córdoba"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.5,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.1,
-              "label": "Victoire CD Castellón"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-real-sociedad-getafe",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-13T17:30Z",
-      "home": "Real Sociedad",
-      "away": "Getafe",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.52,
-      "oX": 4.1,
-      "o2": 5.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.52,
-              "label": "Victoire Real Sociedad"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 5.0,
-              "label": "Victoire Getafe"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-crystal-palace-manchester-united",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-13T19:00Z",
-      "home": "Crystal Palace",
-      "away": "Manchester United",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 3.05,
-      "oX": 3.65,
-      "o2": 1.98,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 3.05,
-              "label": "Victoire Crystal Palace"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.65,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.98,
-              "label": "Victoire Manchester United"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-napoli-ac-milan",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-13T19:45Z",
-      "home": "Napoli",
-      "away": "AC Milan",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.15,
-      "oX": 3.35,
-      "o2": 2.85,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.15,
-              "label": "Victoire Napoli"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.35,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.85,
-              "label": "Victoire AC Milan"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-real-valladolid-cf-tenerife",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-13T20:00Z",
-      "home": "Real Valladolid CF",
-      "away": "Tenerife",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.84,
-      "oX": 3.1,
-      "o2": 3.3,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.84,
-              "label": "Victoire Real Valladolid CF"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.3,
-              "label": "Victoire Tenerife"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-real-madrid-ca-osasuna",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-13T20:00Z",
-      "home": "Real Madrid",
-      "away": "CA Osasuna",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.1,
-      "oX": 9.0,
-      "o2": 13.0,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.1,
-              "label": "Victoire Real Madrid"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 9.0,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 13.0,
-              "label": "Victoire CA Osasuna"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-atalanta-bc-genoa",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-14T17:30Z",
-      "home": "Atalanta BC",
-      "away": "Genoa",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.72,
-      "oX": 3.75,
-      "o2": 3.85,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.72,
-              "label": "Victoire Atalanta BC"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.75,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 3.85,
-              "label": "Victoire Genoa"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga2-cd-eldense-andorra-cf",
-      "sport": "football",
-      "league": "LIGA2",
-      "kickoff": "2026-12-14T19:30Z",
-      "home": "CD Eldense",
-      "away": "Andorra CF",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:13Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.2,
-      "oX": 3.1,
-      "o2": 2.55,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:13Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.2,
-              "label": "Victoire CD Eldense"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.1,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.55,
-              "label": "Victoire Andorra CF"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sa-juventus-monza",
-      "sport": "football",
-      "league": "SA",
-      "kickoff": "2026-12-14T19:45Z",
-      "home": "Juventus",
-      "away": "Monza",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:50Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 1.35,
-      "oX": 4.75,
-      "o2": 6.25,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:50Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 1.35,
-              "label": "Victoire Juventus"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 4.75,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 6.25,
-              "label": "Victoire Monza"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "pl-hull-city-tottenham-hotspur",
-      "sport": "football",
-      "league": "PL",
-      "kickoff": "2026-12-14T20:00Z",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:19Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 4.1,
-      "oX": 3.7,
-      "o2": 1.68,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:19Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 4.1,
-              "label": "Victoire Hull City"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.7,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 1.68,
-              "label": "Victoire Tottenham Hotspur"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "liga-espanyol-celta-vigo",
-      "sport": "football",
-      "league": "LIGA",
-      "kickoff": "2026-12-14T20:00Z",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-08T07:47:03Z",
-      "gender": "unspecified",
-      "market": "h2h",
-      "o1": 2.45,
-      "oX": 3.15,
-      "o2": 2.6,
-      "markets": [
-        {
-          "id": "h2h|archive",
-          "family": "h2h",
-          "unit": "match",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:47:03Z",
-          "quoteSource": "api-archive",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "odds": 2.45,
-              "label": "Victoire Espanyol"
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "odds": 3.15,
-              "label": "Match nul"
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "odds": 2.6,
-              "label": "Victoire Celta Vigo"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ucl-viking-fk-feyenoord",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T17:45Z",
-      "home": "Viking FK",
-      "away": "Feyenoord",
-      "gender": "unspecified",
-      "eventId": "id1000000774166050",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Viking FK",
-              "odds": 2.05,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Feyenoord",
-              "odds": 2.65,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.8,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.3,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 3.1,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 2.05,
-      "oX": 3.8,
-      "o2": 2.65
-    },
-    {
-      "id": "ucl-villarreal-sabah-fk",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T17:45Z",
-      "home": "Villarreal",
-      "away": "Sabah FK",
-      "gender": "unspecified",
-      "eventId": "id1000000774166052",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.22,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 3.85,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Villarreal",
-              "odds": 1.12,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Sabah FK",
-              "odds": 11.5,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 8.75,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.12,
-      "oX": 8.75,
-      "o2": 11.5
-    },
-    {
-      "id": "cha-blackburn-rovers-norwich-city",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "Blackburn Rovers",
-      "away": "Norwich City",
-      "gender": "unspecified",
-      "eventId": "id1000001872340130",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Blackburn Rovers",
-              "odds": 2.9,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Norwich City",
-              "odds": 1.98,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.35,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.58,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.9,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 2.9,
-      "oX": 3.35,
-      "o2": 1.98
-    },
-    {
-      "id": "cha-millwall-sheffield-united",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "Millwall",
-      "away": "Sheffield United",
-      "gender": "unspecified",
-      "eventId": "id1000001872340132",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Millwall",
-              "odds": 2.25,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Sheffield United",
-              "odds": 2.55,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.15,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.74,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.72,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 2.25,
-      "oX": 3.15,
-      "o2": 2.55
-    },
-    {
-      "id": "cha-queens-park-rangers-wolverhampton-wanderers",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "Queens Park Rangers",
-      "away": "Wolverhampton Wanderers",
-      "gender": "unspecified",
-      "eventId": "id1000001872340134",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.7,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.76,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Queens Park Rangers",
-              "odds": 2.85,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Wolverhampton Wanderers",
-              "odds": 2.05,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.2,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 2.85,
-      "oX": 3.2,
-      "o2": 2.05
-    },
-    {
-      "id": "cha-swansea-city-bolton-wanderers",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "Swansea City",
-      "away": "Bolton Wanderers",
-      "gender": "unspecified",
-      "eventId": "id1000001872340136",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Swansea City",
-              "odds": 1.56,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Bolton Wanderers",
-              "odds": 4.3,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.5,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 2.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.56,
-      "oX": 4.0,
-      "o2": 4.3
-    },
-    {
-      "id": "cha-west-bromwich-albion-cardiff-city",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "gender": "unspecified",
-      "eventId": "id1000001872340138",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.38,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 2.25,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire West Bromwich Albion",
-              "odds": 1.52,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Cardiff City",
-              "odds": 4.4,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.2,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.52,
-      "oX": 4.2,
-      "o2": 4.4
-    },
-    {
-      "id": "cha-wrexham-afc-charlton-athletic",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T19:45Z",
-      "home": "Wrexham AFC",
-      "away": "Charlton Athletic",
-      "gender": "unspecified",
-      "eventId": "id1000001872340142",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Wrexham AFC",
-              "odds": 1.66,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Charlton Athletic",
-              "odds": 4.0,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.4,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.82,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.64,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.66,
-      "oX": 3.4,
-      "o2": 4.0
-    },
-    {
-      "id": "ucl-aek-athens-galatasaray",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "gender": "unspecified",
-      "eventId": "id1000000774166054",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.54,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 2.15,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire AEK Athens",
-              "odds": 2.45,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Galatasaray",
-              "odds": 2.4,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.4,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 2.45,
-      "oX": 3.4,
-      "o2": 2.4
-    },
-    {
-      "id": "ucl-aston-villa-paris-saint-germain",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Aston Villa",
-      "away": "Paris Saint Germain",
-      "gender": "unspecified",
-      "eventId": "id1000000774166058",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Aston Villa",
-              "odds": 3.25,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Paris Saint Germain",
+              "label": "Victoire Atlético Madrid",
               "odds": 1.8,
               "participant": ""
             },
@@ -5522,7 +859,7 @@
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 4.1,
+              "odds": 3.85,
               "participant": ""
             }
           ]
@@ -5535,7 +872,250 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.42,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.5,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 3.3,
+      "oX": 3.85,
+      "o2": 1.8
+    },
+    {
+      "id": "ucl-rc-lens-bod-glimt",
+      "league": "UEFA Champions League",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "RC Lens",
+      "away": "Bodø/Glimt",
+      "gender": "unspecified",
+      "eventId": "id1000000774166082",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire RC Lens",
+              "odds": 2.2,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Bodø/Glimt",
+              "odds": 2.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.85,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.4,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.55,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 2.2,
+      "oX": 3.85,
+      "o2": 2.5
+    },
+    {
+      "id": "ucl-vfb-stuttgart-lille",
+      "league": "UEFA Champions League",
+      "leagueCode": "UCL",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "gender": "unspecified",
+      "eventId": "id1000000774166084",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.45,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire VfB Stuttgart",
+              "odds": 1.78,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Lille",
+              "odds": 3.4,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.9,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "o1": 1.78,
+      "oX": 3.9,
+      "o2": 3.4
+    },
+    {
+      "id": "cha-southampton-burnley",
+      "league": "CHA",
+      "leagueCode": "CHA",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "Southampton",
+      "away": "Burnley",
+      "gender": "unspecified",
+      "eventId": "id1000001872340150",
+      "sport": "football",
+      "sportKey": "oddspapi_football",
+      "asOf": "2026-12-09T06:51:07Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "quoteSource": "oddspapi",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Southampton",
+              "odds": 1.56,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Burnley",
+              "odds": 4.0,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.95,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "O2.5",
@@ -5548,28 +1128,28 @@
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 2.55,
+              "odds": 2.2,
               "participant": ""
             }
           ]
         }
       ],
-      "o1": 3.25,
-      "oX": 4.1,
-      "o2": 1.8
+      "o1": 1.56,
+      "oX": 3.95,
+      "o2": 4.0
     },
     {
-      "id": "ucl-barcelona-manchester-city",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Barcelona",
-      "away": "Manchester City",
+      "id": "liga2-cd-castellon-sd-eibar",
+      "league": "LIGA2",
+      "leagueCode": "LIGA2",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "CD Castellón",
+      "away": "SD Eibar",
       "gender": "unspecified",
-      "eventId": "id1000000774166060",
+      "eventId": "id1000005476775186",
       "sport": "football",
       "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
       "market": "h2h",
@@ -5583,28 +1163,28 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Barcelona",
-              "odds": 1.85,
+              "label": "Victoire CD Castellón",
+              "odds": 1.52,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Manchester City",
-              "odds": 2.9,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
+              "label": "Victoire SD Eibar",
               "odds": 4.5,
               "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.8,
+              "participant": ""
             }
           ]
         },
@@ -5616,41 +1196,41 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.27,
+              "odds": 1.64,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 3.35,
+              "odds": 1.82,
               "participant": ""
             }
           ]
         }
       ],
-      "o1": 1.85,
-      "oX": 4.5,
-      "o2": 2.9
+      "o1": 1.52,
+      "oX": 3.8,
+      "o2": 4.5
     },
     {
-      "id": "ucl-bayern-munich-slavia-praha",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Bayern Munich",
-      "away": "Slavia Praha",
+      "id": "liga2-andorra-cf-mallorca",
+      "league": "LIGA2",
+      "leagueCode": "LIGA2",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "Andorra CF",
+      "away": "Mallorca",
       "gender": "unspecified",
-      "eventId": "id1000000774166062",
+      "eventId": "id1000005476775200",
       "sport": "football",
       "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
       "market": "h2h",
@@ -5664,20 +1244,20 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.21,
+              "odds": 1.92,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 3.9,
+              "odds": 1.54,
               "participant": ""
             }
           ]
@@ -5690,135 +1270,87 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Bayern Munich",
-              "odds": 1.1,
+              "label": "Victoire Andorra CF",
+              "odds": 2.35,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Slavia Praha",
-              "odds": 13.5,
+              "label": "Victoire Mallorca",
+              "odds": 2.5,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 9.5,
+              "odds": 3.05,
               "participant": ""
             }
           ]
         }
       ],
-      "o1": 1.1,
-      "oX": 9.5,
-      "o2": 13.5
+      "o1": 2.35,
+      "oX": 3.05,
+      "o2": 2.5
     },
     {
-      "id": "ucl-manchester-united-rb-leipzig",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Manchester United",
-      "away": "RB Leipzig",
+      "id": "liga2-granada-cf-tenerife",
+      "league": "LIGA2",
+      "leagueCode": "LIGA2",
+      "kickoff": "2026-12-09T20:00Z",
+      "home": "Granada CF",
+      "away": "Tenerife",
       "gender": "unspecified",
-      "eventId": "id1000000774166064",
+      "eventId": "id1000005476897228",
       "sport": "football",
       "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
+      "asOf": "2026-12-09T06:51:07Z",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
       "market": "h2h",
       "quoteSource": "oddspapi",
       "markets": [
         {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.29,
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Granada CF",
+              "odds": 1.82,
               "participant": ""
             },
             {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Tenerife",
+              "odds": 3.6,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
               "odds": 3.15,
               "participant": ""
             }
           ]
         },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Manchester United",
-              "odds": 1.84,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire RB Leipzig",
-              "odds": 3.05,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.1,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.84,
-      "oX": 4.1,
-      "o2": 3.05
-    },
-    {
-      "id": "ucl-napoli-club-brugge",
-      "league": "UEFA Champions League",
-      "leagueCode": "UCL",
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "gender": "unspecified",
-      "eventId": "id1000000774166066",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
           "id": "totals||2.5",
           "family": "totals",
           "key": "totals",
@@ -5826,223 +1358,28 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
+          "asOf": "2026-12-09T06:51:07Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.3,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 3.1,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Napoli",
-              "odds": 1.7,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Club Brugge",
-              "odds": 3.45,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.2,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.7,
-      "oX": 4.2,
-      "o2": 3.45
-    },
-    {
-      "id": "cha-birmingham-city-watford",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "Birmingham City",
-      "away": "Watford",
-      "gender": "unspecified",
-      "eventId": "id1000001872340128",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.52,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.98,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Birmingham City",
-              "odds": 1.39,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Watford",
-              "odds": 5.2,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.2,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "o1": 1.39,
-      "oX": 4.2,
-      "o2": 5.2
-    },
-    {
-      "id": "cha-west-ham-united-middlesbrough",
-      "league": "CHA",
-      "leagueCode": null,
-      "kickoff": "2026-12-08T20:00Z",
-      "home": "West Ham United",
-      "away": "Middlesbrough",
-      "gender": "unspecified",
-      "eventId": "id1000001872340140",
-      "sport": "football",
-      "sportKey": "oddspapi_football",
-      "asOf": "2026-12-08T07:51:08Z",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "market": "h2h",
-      "quoteSource": "oddspapi",
-      "markets": [
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.47,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
               "odds": 2.0,
               "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-08T07:51:08Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire West Ham United",
-              "odds": 2.15,
-              "participant": ""
             },
             {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Middlesbrough",
-              "odds": 2.55,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.45,
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.5,
               "participant": ""
             }
           ]
         }
       ],
-      "o1": 2.15,
-      "oX": 3.45,
-      "o2": 2.55
+      "o1": 1.82,
+      "oX": 3.15,
+      "o2": 3.6
     }
   ],
   "leaguesQueried": 2,
@@ -6950,5 +2287,5 @@
   ],
   "calendarStatus": "ok",
   "horizonDays": 14,
-  "winnersSource": "The Odds API + OddsPapi (Winamax FR)"
+  "winnersSource": "OddsPapi (Winamax FR)"
 }
