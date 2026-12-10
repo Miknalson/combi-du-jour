@@ -7,6 +7,10 @@ Réel, Très sûr ancien, Combiné très sûr, BTTS ancien ni Simulation automat
 La simulation personnelle manuelle demeure indépendante ; elle n'est pas une prédiction
 de ce nouveau modèle. Les autres sports continuent leur protocole existant.
 
+**10 décembre 2026, choix de Nano :** Réel, Très sûr et BTTS Oui sont de nouveau créés chaque
+matin (avant le modèle contextuel, qui continue en test). Liste dans
+`data/football-model-policy.json` (`legacyMethods`), lue par la page Tickets.
+
 ## Ordre effectif
 
 1. Relever les cotes et scores avec les collecteurs existants.
