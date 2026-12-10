@@ -509,6 +509,80 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "btts-v1|2026-12-10|football",
+      "day": "2026-12-10",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-10T10:55:00.752Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.863,
+      "probability": 0.44179419058347386,
+      "legs": [
+        {
+          "id": "football|uel-anderlecht-tsg-hoffenheim|2026-12-10T17:45Z|btts|BTTS_Y",
+          "matchId": "uel-anderlecht-tsg-hoffenheim",
+          "sport": "football",
+          "league": "UEFA Europa League",
+          "home": "Anderlecht",
+          "away": "TSG Hoffenheim",
+          "kickoff": "2026-12-10T17:45Z",
+          "date": "2026-12-10",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.35,
+          "p": 0.6743261509443256,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uel-salzburg-sparta-prague|2026-12-10T20:00Z|btts|BTTS_Y",
+          "matchId": "uel-salzburg-sparta-prague",
+          "sport": "football",
+          "league": "UEFA Europa League",
+          "home": "Salzburg",
+          "away": "Sparta Prague",
+          "kickoff": "2026-12-10T20:00Z",
+          "date": "2026-12-10",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.38,
+          "p": 0.6551639588124912,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-10T10:54:36.547757+00:00",
+          "matches": 30
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-10T10:54:36.547757+00:00",
+          "matches": 30
+        }
+      ]
     }
   ]
 }

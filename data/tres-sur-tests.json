@@ -628,6 +628,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-12-10|football",
+      "day": "2026-12-10",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-10T10:55:00.691Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5301,
+      "probability": 0.6160659155200412,
+      "legs": [
+        {
+          "id": "football|uel-benfica-ofi-crete|2026-12-10T20:00Z|h2h||None|1",
+          "matchId": "uel-benfica-ofi-crete",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UEFA Europa League",
+          "home": "Benfica",
+          "away": "OFI Crete",
+          "kickoff": "2026-12-10T20:00Z",
+          "date": "2026-12-10",
+          "code": "1",
+          "label": "Victoire Benfica",
+          "o": 1.07,
+          "p": 0.919420273200396,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-brighton-and-hove-albion-as-monaco|2026-12-10T20:00Z|h2h||None|1",
+          "matchId": "uecl-brighton-and-hove-albion-as-monaco",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "Brighton and Hove Albion",
+          "away": "AS Monaco",
+          "kickoff": "2026-12-10T20:00Z",
+          "date": "2026-12-10",
+          "code": "1",
+          "label": "Victoire Brighton and Hove Albion",
+          "o": 1.43,
+          "p": 0.6700590942764256,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-10T10:54:36.547757+00:00",
+          "partial": true,
+          "matches": 32
+        }
+      ]
     }
   ]
 }

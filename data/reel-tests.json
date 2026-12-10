@@ -407,6 +407,89 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2026-12-10|football",
+      "day": "2026-12-10",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-10T10:55:00.639Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.512,
+      "probability": 0.6183528144951993,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|uel-hapoel-be-er-sheva-juventus|2026-12-10T17:45Z|h2h||None|2",
+          "matchId": "uel-hapoel-be-er-sheva-juventus",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UEFA Europa League",
+          "home": "Hapoel Be'er Sheva",
+          "away": "Juventus",
+          "kickoff": "2026-12-10T17:45Z",
+          "date": "2026-12-10",
+          "code": "2",
+          "label": "Victoire Juventus",
+          "o": 1.2,
+          "p": 0.8102944153398535,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-lincoln-red-imps-fc-fc-midtjylland|2026-12-10T17:45Z|h2h||None|2",
+          "matchId": "uecl-lincoln-red-imps-fc-fc-midtjylland",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "Lincoln Red Imps FC",
+          "away": "FC Midtjylland",
+          "kickoff": "2026-12-10T17:45Z",
+          "date": "2026-12-10",
+          "code": "2",
+          "label": "Victoire FC Midtjylland",
+          "o": 1.26,
+          "p": 0.7631211603943363,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T10:54:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-10T10:54:36.547757+00:00",
+          "matches": 34,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-10T10:54:36.547757+00:00",
+          "matches": 34,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }
