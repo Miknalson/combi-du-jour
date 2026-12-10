@@ -640,7 +640,7 @@
       "unitStake": 1,
       "simulatedStake": 100,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 1.7,
       "odds": 1.5301,
@@ -703,7 +703,9 @@
           "partial": true,
           "matches": 32
         }
-      ]
+      ],
+      "resultSource": "application-football-score",
+      "resultHistory": []
     }
   ]
 }
