@@ -35,7 +35,8 @@ with sync_playwright() as p:
     page.goto('https://combi.test/tickets.html');page.locator('#todayTickets .tt-card').wait_for()
     assert page.locator('#todayTickets .tt-card').count()==1
     assert 'Alpha' in page.locator('#todayTickets').text_content()
-    assert page.locator('#dailyTrends,#contextualStudy,#sportsStudy,#matchAnalyses,#todayBilan,#ticketsHistory,#aiToggle,#realBets').count()==0
+    assert page.locator('#dailyTrends,#contextualStudy,#sportsStudy,#matchAnalyses,#todayBilan,#ticketsHistory,#realBets').count()==0
+    page.locator('#aiToggle a.mc-btn').wait_for();assert 'filtre IA' in page.locator('#aiToggle').text_content()
     assert page.locator('form').count()==0
     assert page.locator('nav[aria-label="Pages"] a').count()==4
     before=page.evaluate('localStorage.getItem("cdj.proposals")')
