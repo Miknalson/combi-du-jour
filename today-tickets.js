@@ -132,7 +132,8 @@ function renderToday(records,m){
   if(!box)return;
   if(nextTicketRefresh)clearTimeout(nextTicketRefresh);
   var today=parisDay(new Date()),now=Date.now();
-  records=records.filter(function(r){return r.day===today&&(r.sport!=='football'||r.modelId===(POLICY&&POLICY.activeModel||'sports-context-v2'));});
+  var LEGACY=(POLICY&&POLICY.legacyMethods)||[];
+  records=records.filter(function(r){return r.day===today&&(r.sport!=='football'||r.modelId===(POLICY&&POLICY.activeModel||'sports-context-v2')||(!r.modelId&&LEGACY.indexOf(r.method)>=0));});
   var retained=records.filter(function(r){return r.status!=='no_pick'&&r.legs&&r.legs.length;});
   var upcoming=retained.filter(function(r){return outcome(r,m).status==='pending'&&r.legs.every(function(l){return Date.parse(l.kickoff)>now;});})
     .sort(function(a,b){return ORDER.indexOf(a.method)-ORDER.indexOf(b.method);});
@@ -140,7 +141,7 @@ function renderToday(records,m){
   var next=upcoming.reduce(function(t,r){return Math.min(t,...r.legs.map(function(l){return Date.parse(l.kickoff);}));},Infinity);
   if(Number.isFinite(next))nextTicketRefresh=setTimeout(function(){renderToday(records,m);},Math.max(1,next-now+50));
   var head='<div class="tt-title"><h2>À venir</h2><span class="tt-date">'+esc(longDay(today))+'</span></div>';
-  var footNo=records.some(function(r){return r.modelId==='sports-context-v2'&&r.status==='no_pick';});
+  var footNo=records.some(function(r){return r.modelId==='sports-context-v2'&&r.status==='no_pick';})&&!retained.some(function(r){return r.sport==='football';});
   box.innerHTML=head+(upcoming.length?'<div class="tt-grid">'+upcoming.map(function(r){return card(r,outcome(r,m),today);}).join('')+'</div>':'<div class="empty ticket-empty"><h3>Aucun ticket retenu à venir</h3><p>'+ (closed?'Les tickets de ce jour ont déjà commencé ou sont terminés.':'Les prochaines sélections apparaîtront après une collecte admissible.')+'</p></div>')+
     (footNo?'<p class="ticket-abstention">Aucun ticket football retenu aujourd’hui. <a href="./#contextualStudy">Voir les raisons dans Analyse</a>.</p>':'')+
     (closed?'<p class="ticket-abstention">'+closed+' ticket'+(closed>1?'s':'')+' commencé'+(closed>1?'s':'')+' ou terminé'+(closed>1?'s':'')+' · <a href="historique.html">Voir dans Historique</a>.</p>':'');

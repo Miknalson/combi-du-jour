@@ -59,16 +59,16 @@ function pendingLegs(sports,dayDoc,list,journals){
   let used=Spread.legsOf([].concat(...Object.values(journals).map(j=>j&&j.records||[])),today);
   const take=t=>{if(t){legs.push(...t.legs);used=used.concat(Spread.ticketLegs(t));}};
   const foot=d=>Spread.apply(d,used);
+  // 10/12/2026 (choix de Nano) : seuls Réel, Très sûr et BTTS Oui reviennent en football, dans cet ordre (comme le workflow).
+  // Combiné très sûr, Très sûr 1,20, Combiné 2 à 3 et Algo restent arrêtés.
   if(!journals.jour.records.some(r=>r.day===today&&r.method==='reel'))take(J.build([foot(f('football')),foot(N.apply(goals,list,'football'))],now).ticket);
-  if(!journals.csur.records.some(r=>r.day===today&&r.method==='combi_sur'))take(CS.build(foot(f('football')),now).ticket);
   if(!journals.tres.records.some(r=>r.id===T.rules.version+'|'+today+'|football'))take(T.build(foot(f('football')),now).ticket);
-  if(!journals.bas.records.some(r=>r.day===today&&r.method==='tres_sur_bas'))take(TB.build(foot(f('football')),now).ticket);
-  const built=P.build(Safe.SPORTS.map(f),now,used);
-  built.slots.forEach(slot=>{const id=P.rules.version+'|'+built.day+'|'+slot.method+'|'+slot.sport;if(slot.ticket&&!journals.v2.records.some(r=>r.id===id))take(slot.ticket);});
-  // Ticket Combiné 2 à 3 retiré le 29/11/2026 à la demande de Nano.
   if(!journals.but.records.some(r=>r.id===B.rules.version+'|'+today+'|football'))take(B.build([foot(N.apply(goals,list,'football')),foot(f('football'))],now).ticket);
-  // Ticket Algo (victoires + buts, cote 3 à 5) retiré le 29/11/2026 à la demande de Nano (0 gagné sur 4).
-  return contextCandidates===null?legs:contextCandidates.concat(legs.filter(l=>l.sport&&l.sport!=='football'));
+  const legacyFoot=legs.slice();
+  // Autres sports : le football n'y passe plus depuis le 6/12 (paper_multi_tests.cjs).
+  const built=P.build(Safe.SPORTS.map(s=>s==='football'?null:f(s)),now,used);
+  built.slots.forEach(slot=>{const id=P.rules.version+'|'+built.day+'|'+slot.method+'|'+slot.sport;if(slot.ticket&&!journals.v2.records.some(r=>r.id===id))take(slot.ticket);});
+  return contextCandidates===null?legs:contextCandidates.concat(legacyFoot,legs.slice(legacyFoot.length));
 }
 
 (async()=>{

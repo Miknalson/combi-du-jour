@@ -25,7 +25,7 @@ with sync_playwright() as p:
             doc=dict(records=[rr])
         elif path=='data/contextual-model-current.json':doc=current
         elif path=='data/tres-sur-tests.json':doc=dict(records=[old])
-        elif path=='data/basket-tennis-tests.json':doc=dict(records=[])
+        elif path in ('data/basket-tennis-tests.json','data/paper-tests-v2.json','data/reel-tests.json','data/safe-but-tests.json','data/sports-paper-v1.json'):doc=dict(records=[])
         elif path=='data/match-analyses.json':doc=dict(schemaVersion=1,entries={'browser':snapshot})
         if doc is not None:r.fulfill(status=200,content_type='application/json',body=json.dumps(doc));return
         if not file.is_file():r.fulfill(status=404,body='');return

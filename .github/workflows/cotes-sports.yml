@@ -227,7 +227,17 @@ jobs:
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: node scripts/news_filter.cjs
-      - name: Régler les anciens tickets football sans en créer de nouveaux
+      # 10/12/2026, choix de Nano : Réel, Très sûr et BTTS Oui reviennent (ordre = priorité, ticket-spread.js).
+      - name: Consigner le ticket Réel (le plus sûr, cote 1,50 à 3)
+        continue-on-error: true
+        run: node scripts/reel.cjs
+      - name: Consigner le ticket Très sûr fictif (cote 1,50 à 1,70)
+        continue-on-error: true
+        run: node scripts/tres_sur.cjs
+      - name: Consigner le ticket BTTS Oui fictif
+        continue-on-error: true
+        run: node scripts/safe_but.cjs
+      - name: Régler les autres anciens tickets football sans en créer de nouveaux
         run: node scripts/settle_legacy_football.cjs
       - name: Poursuivre les tests fictifs des autres sports
         continue-on-error: true
