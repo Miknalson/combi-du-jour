@@ -193,7 +193,7 @@ function renderHistory(records,m,money){
       var o=outcome(r,m),st=STATUS[o.status]||STATUS.pending,stake=Number(r.simulatedStake)||0;
       var gain=o.status==='won'?stake*((Number(o.odds)||r.odds)-1):o.status==='lost'?-stake:null;
       return '<li class="'+KINDS[r.method].tone+'"><div class="hist-top"><span class="mono">'+esc(r.day.slice(8)+'/'+r.day.slice(5,7))+'</span><strong>'+esc(KINDS[r.method].name)+'</strong><span class="mono">cote '+num(r.odds)+' · '+stake+' €</span><span class="tt-status '+st[1]+'">'+st[0]+(gain!==null?' '+money(gain):'')+'</span></div>'+
-        '<ul class="hist-legs">'+r.legs.map(function(l){return '<li>'+esc(hour(l.kickoff)+' '+l.home+' – '+l.away+' : '+l.label+' ('+(l.est?'≈':'')+num(l.o)+')')+' '+scoreBadge(l)+'</li>';}).join('')+'</ul></li>';
+        '<ul class="hist-legs">'+r.legs.map(function(l){return '<li>'+esc(hour(l.kickoff)+' '+l.home+' – '+l.away+' : '+l.label+' ('+(l.est?'≈':'')+num(l.o)+')')+' '+scoreBadge(l)+'</li>';}).join('')+'</ul>'+(o.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+'</li>';
     }).join('')+'</ul>';
   el.onclick=function(e){var b=e.target.closest('[data-hist]');if(!b)return;el.dataset.filter=b.dataset.hist;renderHistory(records,m,money);};
 }
