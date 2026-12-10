@@ -2198,7 +2198,7 @@
       "away": "FK Jablonec",
       "league": "UECL",
       "kickoff": "2026-12-10T17:45Z",
-      "generatedAt": "2026-12-09T23:32:43.823152+00:00",
+      "generatedAt": "2026-12-10T01:26:19.464474+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -2277,7 +2277,7 @@
         "lastMatchAt": "2026-12-06T16:00Z",
         "conflictingMatches": 2,
         "sources": [
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+          "https://www.espn.com/soccer/match/_/gameId/401888366",
           "https://www.espn.com/soccer/match/_/gameId/401888239",
           "https://www.espn.com/soccer/match/_/gameId/401888249",
           "https://www.espn.com/soccer/match/_/gameId/401888254",
@@ -2333,7 +2333,153 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-0049c7f33e16e523",
+          "matchId": "uecl-trabzonspor-fk-jablonec",
+          "home": "Trabzonspor",
+          "away": "FK Jablonec",
+          "league": "UECL",
+          "kickoff": "2026-12-10T17:45Z",
+          "generatedAt": "2026-12-09T23:32:43.823152+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "cc4f487cbaf98c108846c29ab869b2c51dc7b53a5afb42937b048375807da057",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.6821692927720078,
+            0.1835001269475169,
+            0.13433058028047534
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.424,
+              4.792,
+              6.393
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Trabzonspor",
+            "form": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 1,
+              "ppg": 2.4
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 1,
+              "ppg": 2.4
+            },
+            "competitionForm": {
+              "matches": 3,
+              "wins": 2,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "restHours": 97.75,
+            "lastMatchAt": "2026-12-06T16:00Z",
+            "conflictingMatches": 2,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://www.espn.com/soccer/match/_/gameId/401888239",
+              "https://www.espn.com/soccer/match/_/gameId/401888249",
+              "https://www.espn.com/soccer/match/_/gameId/401888254",
+              "https://www.espn.com/soccer/match/_/gameId/401915825"
+            ]
+          },
+          "awayForm": {
+            "name": "FK Jablonec",
+            "form": {
+              "matches": 2,
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 3,
+              "goalsAgainst": 1,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 1,
+              "wins": 0,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 1,
+              "goalsAgainst": 1,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 2,
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 3,
+              "goalsAgainst": 1,
+              "ppg": 2.0
+            },
+            "restHours": 336.0,
+            "lastMatchAt": "2026-11-26T17:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401915812",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-05.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2026-12-10T17:45:00+00:00|getafe|interclubdescaldes": {
       "id": "trend-5778a93c72e98450",
@@ -5388,7 +5534,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-09T23:32:43.823152+00:00",
+  "updatedAt": "2026-12-10T01:26:19.464474+00:00",
   "historyMatches": 616,
   "conflictingMatches": 1
 }
