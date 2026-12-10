@@ -111,7 +111,7 @@ function card(r,res,today){
     '<ul class="tt-legs">'+legs+'</ul>'+
     ((r.modelId==='sports-goals-v1'||r.modelId==='sports-context-v2')?'<p class="tt-foot">Observation sportive : mise fictive uniquement. Aucun pari réel.</p>':r.method==='simu'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Les cotes avec ≈ sont estimées : notre source ne donne pas les handicaps Winamax. Vérifie la cote dans l’appli Winamax avant de jouer.</p>':r.method==='safe_but'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Cote moyenne du marché moins 5 % : notre source ne donne pas les cotes de buts Winamax. Vérifie la cote dans l’appli Winamax.</p>':asOf?'<p class="tt-foot">Cotes Winamax relevées à '+esc(hour(new Date(asOf).toISOString()))+'. Vérifie-les dans l’appli avant de jouer.</p>':'')+
     (r.modelId==='sports-context-v2'&&window.MatchContext?'<p class="tt-foot">Contexte figé ayant guidé ce ticket :</p>'+r.legs.map(function(l,i){if(!l.contextSnapshot)return '';var c=Object.assign({},l.contextSnapshot,{id:'frozen-'+r.id.replace(/[^a-zA-Z0-9]/g,'-')+'-'+i});return MatchContext.render(c);}).join(''):'')+
-    (view!=='today'&&res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
+    (res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
     '</article>';
 }
 
