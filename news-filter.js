@@ -17,7 +17,8 @@ function same(a,b){if(sportOf(a)!==sportOf(b)||paris(a.kickoff)!==paris(b.kickof
  var x=[norm(a.home),norm(a.away)],y=[norm(b.home),norm(b.away)];return x[0]===y[0]||x[1]===y[1];}
 // Écartés : les matchs douteux, et ceux que l'IA n'a toujours pas pu vérifier après maxTries essais (prudence).
 function final(c){return !!c&&(c.verdict==='douteux'||c.verdict==='non_verifie'&&(c.tries||1)>=RULES.maxTries);}
-function excluded(dayStore){return Object.keys(dayStore&&dayStore.checks||{}).map(function(k){return dayStore.checks[k];}).filter(final);}
+// Filtre arrêté par Nano (status 'off') : les verdicts déjà rendus ce jour-là ne retirent plus aucun match (10/12/2026).
+function excluded(dayStore){if(dayStore&&dayStore.status==='off')return [];return Object.keys(dayStore&&dayStore.checks||{}).map(function(k){return dayStore.checks[k];}).filter(final);}
 function isExcluded(m,list){return (list||[]).some(function(c){return same(m,c);});}
 // Copie du document (data/sports/*.json ou data/days/*.json) sans les matchs écartés.
 function apply(doc,list,sport){if(!doc||!Array.isArray(doc.matches)||!(list||[]).length)return doc;
