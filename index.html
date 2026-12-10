@@ -117,16 +117,7 @@
   <div class="manual-collect"><a class="mc-btn" href="https://github.com/Miknalson/combi-du-jour/actions/workflows/cotes-sports.yml" target="_blank" rel="noopener">⟳ Lancer la collecte maintenant</a><span class="mc-help">Sur GitHub : touche « Run workflow », puis encore « Run workflow ». Les tickets arrivent 3 à 5 min après, recharge la page.</span></div>
   <!-- Filtre IA (OpenAI) arrêt / réactivation, demandé par Nano le 29/11/2026. Même principe : ouvre le workflow GitHub, aucune clé dans la page.
        L'état est lu sur la branche main (raw.githubusercontent.com) pour être à jour sans attendre la publication du site. -->
-  <div class="manual-collect" id="aiToggle"><a class="mc-btn" id="aiBtn" href="https://github.com/Miknalson/combi-du-jour/actions/workflows/filtre-ia-off.yml" target="_blank" rel="noopener">⏸ Arrêter le filtre IA</a><span class="mc-help" id="aiState">Filtre IA (vérification de l’actu des matchs par OpenAI) : état en cours de lecture…</span></div>
-  <script>
-  (function(){var REPO='https://github.com/Miknalson/combi-du-jour/actions/workflows/';
-   function show(on,at){var b=document.getElementById('aiBtn'),t=document.getElementById('aiState');
-    b.href=REPO+(on?'filtre-ia-off.yml':'filtre-ia-on.yml');b.textContent=on?'⏸ Arrêter le filtre IA':'▶ Réactiver le filtre IA';
-    t.textContent='Filtre IA (actu des matchs par OpenAI) : '+(on?'ACTIF':'ARRÊTÉ, aucun crédit OpenAI dépensé')+(at?' · depuis le '+new Date(at).toLocaleString('fr-FR',{timeZone:'Europe/Paris',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'')+'. Sur GitHub, touche deux fois « Run workflow » ; l’état change ici en 1 à 5 min.';}
-   function get(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();});}
-   get('https://raw.githubusercontent.com/Miknalson/combi-du-jour/main/data/ai-filter.json?t='+Date.now()).catch(function(){return get('data/ai-filter.json');})
-    .then(function(d){show(d.enabled!==false,d.updatedAt);}).catch(function(){show(true,null);});})();
-  </script>
+  <div class="manual-collect" id="aiToggle" data-ai-toggle></div>
 </div></details>
   <details class="module-disclosure" id="protocolModule"><summary>Protocole fictif et état de la collecte</summary>
   <div class="disc-body">
@@ -605,6 +596,7 @@ TicketReference.bindCopy(document.getElementById('ticketArea'),function(id){retu
 
 <script src="contextual-study.js?v=2"></script>
 <script src="sports-study.js?v=1"></script>
+<script src="ai-toggle.js?v=1"></script>
 </body>
 </html>
 
