@@ -704,6 +704,132 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-09T22:44:30.446Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-10|basket",
+      "day": "2026-12-10",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-10T07:51:03.233Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5372,
+      "probability": 0.5972400502030499,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013277265482|2026-12-11T03:30:00Z|2",
+          "matchId": "basket-oddspapi-id1100013277265482",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "LA Clippers",
+          "away": "Houston Rockets",
+          "kickoff": "2026-12-11T03:30:00Z",
+          "date": "2026-12-11",
+          "code": "2",
+          "label": "Victoire Houston Rockets",
+          "o": 1.22,
+          "p": 0.7867277344213193,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T07:50:21Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013277265464|2026-12-11T00:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013277265464",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Orlando Magic",
+          "away": "Chicago Bulls",
+          "kickoff": "2026-12-11T00:00:00Z",
+          "date": "2026-12-11",
+          "code": "1",
+          "label": "Victoire Orlando Magic",
+          "o": 1.26,
+          "p": 0.7591445223961149,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T07:50:21Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 9,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-10T07:50:13.841295+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 24
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-10|tennis",
+      "day": "2026-12-10",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-10T07:51:03.233Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.6224215273465049,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477611286|2026-12-10T19:40:00Z|1",
+          "matchId": "tennis-oddspapi-id1201475477611286",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Landaluce, Martin",
+          "away": "Blanch, Darwin",
+          "kickoff": "2026-12-10T19:40:00Z",
+          "date": "2026-12-10",
+          "code": "1",
+          "label": "Victoire Landaluce, Martin",
+          "o": 1.5,
+          "p": 0.6224215273465049,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-10T07:50:25Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-10T07:50:13.841295+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 4
+        }
+      ]
     }
   ]
 }

@@ -2865,10 +2865,38 @@
       "updatedAt": "2026-12-09T22:44:29.840Z"
     },
     "2026-12-10": {
-      "checks": {},
-      "calls": [],
+      "checks": {
+        "tennis|2026-12-10|landaluce martin|blanch darwin": {
+          "sport": "tennis",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Landaluce, Martin",
+          "away": "Blanch, Darwin",
+          "kickoff": "2026-12-10T19:40:00Z",
+          "pick": "Victoire Landaluce, Martin",
+          "checkedAt": "2026-12-10T07:50:42.607Z",
+          "tries": 1,
+          "verdict": "ok",
+          "reason": "Aucune alerte blessure/forfait trouvée; Landaluce a gagné hier en 1h08 et est programmé ce soir.",
+          "absents": [],
+          "sources": [
+            "https://www.thestatszone.com/martin-landaluce-vs-darwin-blanch-preview-prediction-2026-next-gen-atp-finals-group-stage-249657",
+            "https://as.com/tenis/landaluce-ejerce-de-favorito-f202612-n/",
+            "https://www.tennis.com/tournaments/next-gen-atp-finals/matches/m-landaluce-vs-d-blanch-2026-12-10"
+          ]
+        }
+      },
+      "calls": [
+        {
+          "at": "2026-12-10T07:50:42.607Z",
+          "model": "gpt-5.5",
+          "matches": 1,
+          "input": 21742,
+          "output": 740,
+          "searches": 3
+        }
+      ],
       "status": "ok",
-      "updatedAt": "2026-12-09T23:32:42.807Z"
+      "updatedAt": "2026-12-10T07:50:42.607Z"
     }
   }
 }
