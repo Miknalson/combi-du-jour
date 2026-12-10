@@ -79,6 +79,10 @@ function pendingLegs(sports,dayDoc,list,journals){
   const journals={tres:read(path.join(root,'data/tres-sur-tests.json'),{records:[]}),v2:read(path.join(root,'data/paper-tests-v2.json'),{records:[]}),but:read(path.join(root,'data/safe-but-tests.json'),{records:[]}),mix:read(path.join(root,'data/algo-mix-tests.json'),{records:[]}),c23:read(path.join(root,'data/combi23-tests.json'),{records:[]}),jour:read(path.join(root,'data/reel-tests.json'),{records:[]}),bas:read(path.join(root,'data/tres-sur-bas-tests.json'),{records:[]}),csur:read(path.join(root,'data/combi-sur-tests.json'),{records:[]})};
   goals=read(path.join(root,'data/sports/football-goals.json'),null);
   const key=process.env.OPENAI_API_KEY;
+  if(read(path.join(root,'data/ai-filter.json'),{enabled:true}).enabled===false){
+    day.status='off';day.updatedAt=new Date(now).toISOString();store.days[today]=day;fs.writeFileSync(storeFile,JSON.stringify(store,null,2)+'\n');
+    console.log('Filtre actu : arrêté par Nano (data/ai-filter.json), aucun appel OpenAI, aucun match écarté.');return;
+  }
   for(let round=0;round<N.rules.maxRounds;round++){
     const list=N.toCheck(pendingLegs(sports,dayDoc,N.excluded(day),journals),day,now);
     if(!list.length){day.status='ok';break;}

@@ -206,6 +206,8 @@ jobs:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           # Lancement à la main : relevé tout de suite, même avant 7 h (Paris).
           ODDSPAPI_MANUAL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          # Bouton « Lancer la collecte » : relevé Winamax refait même si celui du matin est déjà fait (cotes de moins d'une heure pour les tickets).
+          ODDSPAPI_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python scripts/collect_oddspapi.py
       - name: Actualiser les scores de football terminés
         id: scores
