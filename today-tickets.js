@@ -111,7 +111,7 @@ function card(r,res,today){
     '<ul class="tt-legs">'+legs+'</ul>'+
     ((r.modelId==='sports-goals-v1'||r.modelId==='sports-context-v2')?'<p class="tt-foot">Observation sportive : mise fictive uniquement. Aucun pari réel.</p>':r.method==='simu'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Les cotes avec ≈ sont estimées : notre source ne donne pas les handicaps Winamax. Vérifie la cote dans l’appli Winamax avant de jouer.</p>':r.method==='safe_but'&&r.legs.some(function(l){return l.est;})?'<p class="tt-foot">Cote moyenne du marché moins 5 % : notre source ne donne pas les cotes de buts Winamax. Vérifie la cote dans l’appli Winamax.</p>':asOf?'<p class="tt-foot">Cotes Winamax relevées à '+esc(hour(new Date(asOf).toISOString()))+'. Vérifie-les dans l’appli avant de jouer.</p>':'')+
     (r.modelId==='sports-context-v2'&&window.MatchContext?'<p class="tt-foot">Contexte figé ayant guidé ce ticket :</p>'+r.legs.map(function(l,i){if(!l.contextSnapshot)return '';var c=Object.assign({},l.contextSnapshot,{id:'frozen-'+r.id.replace(/[^a-zA-Z0-9]/g,'-')+'-'+i});return MatchContext.render(c);}).join(''):'')+
-    (view!=='today'&&res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
+    (res.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+
     '</article>';
 }
 
@@ -193,7 +193,7 @@ function renderHistory(records,m,money){
       var o=outcome(r,m),st=STATUS[o.status]||STATUS.pending,stake=Number(r.simulatedStake)||0;
       var gain=o.status==='won'?stake*((Number(o.odds)||r.odds)-1):o.status==='lost'?-stake:null;
       return '<li class="'+KINDS[r.method].tone+'"><div class="hist-top"><span class="mono">'+esc(r.day.slice(8)+'/'+r.day.slice(5,7))+'</span><strong>'+esc(KINDS[r.method].name)+'</strong><span class="mono">cote '+num(r.odds)+' · '+stake+' €</span><span class="tt-status '+st[1]+'">'+st[0]+(gain!==null?' '+money(gain):'')+'</span></div>'+
-        '<ul class="hist-legs">'+r.legs.map(function(l){return '<li>'+esc(hour(l.kickoff)+' '+l.home+' – '+l.away+' : '+l.label+' ('+(l.est?'≈':'')+num(l.o)+')')+' '+scoreBadge(l)+'</li>';}).join('')+'</ul></li>';
+        '<ul class="hist-legs">'+r.legs.map(function(l){return '<li>'+esc(hour(l.kickoff)+' '+l.home+' – '+l.away+' : '+l.label+' ('+(l.est?'≈':'')+num(l.o)+')')+' '+scoreBadge(l)+'</li>';}).join('')+'</ul>'+(o.status==='pending'&&r.method!=='safe_sport'&&r.method!=='algo_sport'&&r.modelId!=='sports-context-v2'?playForm(r):'')+'</li>';
     }).join('')+'</ul>';
   el.onclick=function(e){var b=e.target.closest('[data-hist]');if(!b)return;el.dataset.filter=b.dataset.hist;renderHistory(records,m,money);};
 }

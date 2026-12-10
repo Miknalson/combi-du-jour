@@ -6,7 +6,8 @@
 - **Tickets** (`tickets.html`) : seulement les tickets retenus de la journée dont toutes
   les rencontres sont à venir et dont le résultat est encore en attente. Les matchs,
   sélections, horaires et cotes enregistrées sont affichés. Pas de tendances générales,
-  étude statistique, bilan, formulaire de mise réelle ni réglage technique sur cette page.
+  étude statistique ni bilan sur cette page. Depuis le 10/12/2026 : « J’ai joué ce ticket chez Winamax »
+  (suivi sur l’appareil), et les boutons « Lancer la collecte » et filtre IA, à la demande de Nano.
   Une abstention reste explicite ; aucun ancien ticket n'est affiché pour remplir le vide.
 - **Historique** (`historique.html`) : bilans fictifs, résultats et anciens tickets,
   y compris les anciens moteurs, plus les données personnelles déjà présentes sur
