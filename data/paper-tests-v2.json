@@ -4279,6 +4279,65 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-11|safe|tennis",
+      "day": "2026-12-11",
+      "method": "safe",
+      "sport": "tennis",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-11T07:53:48.214Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.5,
+      "probability": 0.6265869652458832,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477611288|2026-12-11T19:40:00Z|h2h||None|1",
+          "matchId": "tennis-oddspapi-id1201475477611288",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Blanch, Darwin",
+          "away": "Schwaerzler, Joel",
+          "kickoff": "2026-12-11T19:40:00Z",
+          "date": "2026-12-11",
+          "code": "1",
+          "label": "Victoire Blanch, Darwin",
+          "o": 1.5,
+          "p": 0.6265869652458832,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-11T07:53:27Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-11T07:53:14.051927+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-11T07:53:14.051927+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
