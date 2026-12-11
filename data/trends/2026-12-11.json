@@ -160,7 +160,7 @@
       "away": "Raków Częstochowa",
       "league": "POL",
       "kickoff": "2026-12-11T17:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -186,13 +186,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -203,7 +197,7 @@
         "asOf": "2026-12-11T00:37:10Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Wisła Płock",
@@ -354,6 +348,162 @@
             "source": "calendar_unverified",
             "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
             "fresh": false
+          },
+          "homeForm": {
+            "name": "Wisła Płock",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 7,
+              "goalsAgainst": 9,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "N",
+              "D",
+              "D",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 3,
+              "wins": 1,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 3,
+              "ppg": 1.3333333333333333
+            },
+            "competitionForm": {
+              "matches": 6,
+              "wins": 1,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 7,
+              "goalsAgainst": 10,
+              "ppg": 0.6666666666666666
+            },
+            "restHours": 95.0,
+            "lastMatchAt": "2026-12-07T18:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-27.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-31.json"
+            ]
+          },
+          "awayForm": {
+            "name": "Raków Częstochowa",
+            "form": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 16,
+              "goalsAgainst": 6,
+              "ppg": 2.4
+            },
+            "sequence": [
+              "V",
+              "V",
+              "V",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 3,
+              "wins": 2,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 10,
+              "goalsAgainst": 4,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 6,
+              "wins": 4,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 17,
+              "goalsAgainst": 8,
+              "ppg": 2.0
+            },
+            "restHours": 125.75,
+            "lastMatchAt": "2026-12-06T11:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-27.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-02.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        },
+        {
+          "id": "trend-4d7202285985f94a",
+          "matchId": "pol-wisla-plock-rakow-czestochowa",
+          "home": "Wisła Płock",
+          "away": "Raków Częstochowa",
+          "league": "POL",
+          "kickoff": "2026-12-11T17:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.2773110440154853,
+            0.24473870177033125,
+            0.4779502542141835
+          ],
+          "source": "market_only",
+          "pick": "2",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              3.05,
+              3.4,
+              1.9
+            ],
+            "asOf": "2026-12-11T00:37:10Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
           },
           "homeForm": {
             "name": "Wisła Płock",
@@ -918,7 +1068,7 @@
       "away": "Annecy FC",
       "league": "L2",
       "kickoff": "2026-12-11T19:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -944,13 +1094,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -961,7 +1105,7 @@
         "asOf": "2026-12-11T00:37:07Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Nantes",
@@ -1216,6 +1360,162 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-59a1797e4d3a002d",
+          "matchId": "l2-nantes-annecy-fc",
+          "home": "Nantes",
+          "away": "Annecy FC",
+          "league": "L2",
+          "kickoff": "2026-12-11T19:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.613029683091784,
+            0.2138663702915913,
+            0.17310394661662482
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              1.54,
+              3.9,
+              4.7
+            ],
+            "asOf": "2026-12-11T00:37:07Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Nantes",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 15,
+              "goalsAgainst": 4,
+              "ppg": 2.2
+            },
+            "sequence": [
+              "V",
+              "V",
+              "V",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 4,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 14,
+              "wins": 4,
+              "draws": 4,
+              "losses": 6,
+              "goalsFor": 16,
+              "goalsAgainst": 19,
+              "ppg": 1.1428571428571428
+            },
+            "restHours": 150.0,
+            "lastMatchAt": "2026-12-05T13:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-05.json",
+              "https://www.espn.com/soccer/match/_/gameId/401876676",
+              "https://www.espn.com/soccer/match/_/gameId/401934486",
+              "https://www.espn.com/soccer/match/_/gameId/401876686",
+              "https://www.espn.com/soccer/match/_/gameId/401932855"
+            ]
+          },
+          "awayForm": {
+            "name": "Annecy FC",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 0,
+              "losses": 3,
+              "goalsFor": 7,
+              "goalsAgainst": 11,
+              "ppg": 1.2
+            },
+            "sequence": [
+              "D",
+              "V",
+              "D",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 8,
+              "goalsAgainst": 8,
+              "ppg": 1.8
+            },
+            "competitionForm": {
+              "matches": 12,
+              "wins": 5,
+              "draws": 1,
+              "losses": 6,
+              "goalsFor": 14,
+              "goalsAgainst": 18,
+              "ppg": 1.3333333333333333
+            },
+            "restHours": 315.0,
+            "lastMatchAt": "2026-11-28T16:00Z",
+            "conflictingMatches": 2,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401934518",
+              "https://www.espn.com/soccer/match/_/gameId/401876700",
+              "https://www.espn.com/soccer/match/_/gameId/401876709",
+              "https://www.espn.com/soccer/match/_/gameId/401876710",
+              "https://www.espn.com/soccer/match/_/gameId/401876727"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1226,7 +1526,7 @@
       "away": "Rodez AF",
       "league": "L2",
       "kickoff": "2026-12-11T19:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -1252,13 +1552,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -1269,7 +1563,7 @@
         "asOf": "2026-12-11T00:37:07Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Boulogne",
@@ -1524,6 +1818,162 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-f120217a66f6b352",
+          "matchId": "l2-boulogne-rodez-af",
+          "home": "Boulogne",
+          "away": "Rodez AF",
+          "league": "L2",
+          "kickoff": "2026-12-11T19:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.447053974064319,
+            0.26663032104166484,
+            0.2863157048940161
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              2.05,
+              3.25,
+              3.05
+            ],
+            "asOf": "2026-12-11T00:37:07Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Boulogne",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 7,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "N",
+              "V",
+              "D",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 10,
+              "goalsAgainst": 7,
+              "ppg": 1.6
+            },
+            "competitionForm": {
+              "matches": 13,
+              "wins": 3,
+              "draws": 7,
+              "losses": 3,
+              "goalsFor": 15,
+              "goalsAgainst": 12,
+              "ppg": 1.2307692307692308
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-04T19:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401876681",
+              "https://www.espn.com/soccer/match/_/gameId/401876688",
+              "https://www.espn.com/soccer/match/_/gameId/401932830",
+              "https://www.espn.com/soccer/match/_/gameId/401876700",
+              "https://www.espn.com/soccer/match/_/gameId/401876718"
+            ]
+          },
+          "awayForm": {
+            "name": "Rodez AF",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "V",
+              "V",
+              "D",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 3,
+              "wins": 2,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 5,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "restHours": 95.25,
+            "lastMatchAt": "2026-12-07T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-24.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1534,7 +1984,7 @@
       "away": "Clermont",
       "league": "L2",
       "kickoff": "2026-12-11T19:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -1560,13 +2010,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -1577,7 +2021,7 @@
         "asOf": "2026-12-11T00:37:07Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Nancy",
@@ -1828,6 +2272,160 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-d783d579c66c8da1",
+          "matchId": "l2-nancy-clermont",
+          "home": "Nancy",
+          "away": "Clermont",
+          "league": "L2",
+          "kickoff": "2026-12-11T19:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.6368482223809449,
+            0.20833197076335483,
+            0.15481980685570038
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              1.49,
+              4.0,
+              5.2
+            ],
+            "asOf": "2026-12-11T00:37:07Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Nancy",
+            "form": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 2,
+              "ppg": 2.6
+            },
+            "sequence": [
+              "V",
+              "V",
+              "V",
+              "V",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 3,
+              "ppg": 1.8
+            },
+            "competitionForm": {
+              "matches": 10,
+              "wins": 5,
+              "draws": 2,
+              "losses": 3,
+              "goalsFor": 10,
+              "goalsAgainst": 6,
+              "ppg": 1.7
+            },
+            "restHours": 143.25,
+            "lastMatchAt": "2026-12-05T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-05.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://www.espn.com/soccer/match/_/gameId/401876692",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-02.json",
+              "https://www.espn.com/soccer/match/_/gameId/401876727"
+            ]
+          },
+          "awayForm": {
+            "name": "Clermont",
+            "form": {
+              "matches": 4,
+              "wins": 1,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "N",
+              "V",
+              "D",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 2,
+              "wins": 0,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 5,
+              "ppg": 0.5
+            },
+            "competitionForm": {
+              "matches": 4,
+              "wins": 1,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-04T19:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-04.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1838,7 +2436,7 @@
       "away": "Dijon",
       "league": "L2",
       "kickoff": "2026-12-11T19:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -1864,13 +2462,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -1881,7 +2473,7 @@
         "asOf": "2026-12-11T00:37:07Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Guingamp",
@@ -2136,6 +2728,162 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-cf3ee8d016db436c",
+          "matchId": "l2-guingamp-dijon",
+          "home": "Guingamp",
+          "away": "Dijon",
+          "league": "L2",
+          "kickoff": "2026-12-11T19:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.43595986655255187,
+            0.2542678343853901,
+            0.3097722990620581
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              2.1,
+              3.4,
+              2.85
+            ],
+            "asOf": "2026-12-11T00:37:07Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Guingamp",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 8,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "D",
+              "D",
+              "V",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 10,
+              "goalsAgainst": 9,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 12,
+              "wins": 5,
+              "draws": 2,
+              "losses": 5,
+              "goalsFor": 18,
+              "goalsAgainst": 16,
+              "ppg": 1.4166666666666667
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-04T19:00Z",
+            "conflictingMatches": 2,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401876677",
+              "https://www.espn.com/soccer/match/_/gameId/401876707",
+              "https://www.espn.com/soccer/match/_/gameId/401876717",
+              "https://www.espn.com/soccer/match/_/gameId/401876725",
+              "https://www.espn.com/soccer/match/_/gameId/401876732"
+            ]
+          },
+          "awayForm": {
+            "name": "Dijon",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 5,
+              "goalsAgainst": 4,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "D",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 2,
+              "ppg": 1.5
+            },
+            "competitionForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 5,
+              "goalsAgainst": 4,
+              "ppg": 1.4
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-04T19:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-04.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-24.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -2146,7 +2894,7 @@
       "away": "USL Dunkerque",
       "league": "L2",
       "kickoff": "2026-12-11T19:00Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -2172,13 +2920,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -2189,7 +2931,7 @@
         "asOf": "2026-12-11T00:37:07Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Stade Lavallois",
@@ -2436,6 +3178,158 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-0b7b482c00311e1f",
+          "matchId": "l2-stade-lavallois-usl-dunkerque",
+          "home": "Stade Lavallois",
+          "away": "USL Dunkerque",
+          "league": "L2",
+          "kickoff": "2026-12-11T19:00Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.4241908648482498,
+            0.2538467271180947,
+            0.3219624080336556
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              2.15,
+              3.4,
+              2.75
+            ],
+            "asOf": "2026-12-11T00:37:07Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Stade Lavallois",
+            "form": {
+              "matches": 4,
+              "wins": 2,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 5,
+              "goalsAgainst": 5,
+              "ppg": 1.75
+            },
+            "sequence": [
+              "V",
+              "D",
+              "V",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "goalsFor": 2,
+              "goalsAgainst": 0,
+              "ppg": 3.0
+            },
+            "competitionForm": {
+              "matches": 4,
+              "wins": 2,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 5,
+              "goalsAgainst": 5,
+              "ppg": 1.75
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-04T19:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-04.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-21.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json"
+            ]
+          },
+          "awayForm": {
+            "name": "USL Dunkerque",
+            "form": {
+              "matches": 4,
+              "wins": 3,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 2.25
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 3,
+              "ppg": 1.5
+            },
+            "competitionForm": {
+              "matches": 4,
+              "wins": 3,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 2.25
+            },
+            "restHours": 150.0,
+            "lastMatchAt": "2026-12-05T13:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-05.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-23.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -2446,7 +3340,7 @@
       "away": "Pogoń Szczecin",
       "league": "POL",
       "kickoff": "2026-12-11T19:30Z",
-      "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+      "generatedAt": "2026-12-11T04:20:05.214234+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -2472,13 +3366,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -2489,7 +3377,7 @@
         "asOf": "2026-12-11T00:37:10Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Legia Warszawa",
@@ -2640,6 +3528,162 @@
             "source": "calendar_unverified",
             "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
             "fresh": false
+          },
+          "homeForm": {
+            "name": "Legia Warszawa",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 5,
+              "ppg": 1.6
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "V",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 3,
+              "wins": 1,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 5,
+              "goalsAgainst": 6,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 6,
+              "wins": 2,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 7,
+              "ppg": 1.3333333333333333
+            },
+            "restHours": 144.25,
+            "lastMatchAt": "2026-12-05T19:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-05.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-22.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-08.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-10-30.json"
+            ]
+          },
+          "awayForm": {
+            "name": "Pogoń Szczecin",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 0,
+              "losses": 4,
+              "goalsFor": 5,
+              "goalsAgainst": 10,
+              "ppg": 0.6
+            },
+            "sequence": [
+              "D",
+              "D",
+              "D",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 3,
+              "wins": 1,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 6,
+              "wins": 2,
+              "draws": 0,
+              "losses": 4,
+              "goalsFor": 9,
+              "goalsAgainst": 13,
+              "ppg": 1.0
+            },
+            "restHours": 125.75,
+            "lastMatchAt": "2026-12-06T13:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-02.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        },
+        {
+          "id": "trend-d71e95f90a4c4189",
+          "matchId": "pol-legia-warszawa-pogon-szczecin",
+          "home": "Legia Warszawa",
+          "away": "Pogoń Szczecin",
+          "league": "POL",
+          "kickoff": "2026-12-11T19:30Z",
+          "generatedAt": "2026-12-11T00:37:45.933248+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "30f5789d24fe1e96ebd4b403046215d57d11ceb13f7e82c11492dbf05655f3ef",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.5267040149685273,
+            0.24255957354233507,
+            0.23073641148913776
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              1.74,
+              3.4,
+              3.55
+            ],
+            "asOf": "2026-12-11T00:37:10Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
           },
           "homeForm": {
             "name": "Legia Warszawa",
@@ -4764,7 +5808,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-11T00:37:45.933248+00:00",
+  "updatedAt": "2026-12-11T04:20:05.214234+00:00",
   "historyMatches": 627,
   "conflictingMatches": 1
 }
