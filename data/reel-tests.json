@@ -503,7 +503,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 3,
       "odds": 1.54,
@@ -540,6 +540,35 @@
           "status": "ok",
           "updatedAt": "2026-12-11T00:37:25.079871+00:00",
           "matches": 68,
+          "source": null
+        }
+      ],
+      "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2026-12-12|football",
+      "day": "2026-12-12",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-11T23:16:33.362Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": null,
+      "probability": null,
+      "step": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-11T23:16:14.963103+00:00",
+          "matches": 24,
           "source": null
         }
       ]
