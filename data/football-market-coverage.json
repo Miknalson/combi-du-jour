@@ -1,19 +1,24 @@
 {
   "version": "football-paired-markets-v1",
-  "updatedAt": "2026-12-10T22:26:54.362674+00:00",
-  "day": "2026-12-10",
-  "status": "daily_budget",
-  "message": "Budget de cotes du jour déjà utilisé. Aucune requête supplémentaire facturée.",
-  "creditsRemaining": 170,
+  "updatedAt": "2026-12-11T00:37:24.913384+00:00",
+  "day": "2026-12-11",
+  "status": "provider_missing_totals",
+  "message": "Winamax ne fournit aucune paire de cotes de total de buts dans la réponse du fournisseur pour cette compétition. Aucun total inventé.",
+  "creditsRemaining": 168,
   "dailyAllowance": 8,
-  "alreadyUsedToday": 16,
+  "alreadyUsedToday": 0,
+  "league": "soccer_france_ligue_two",
+  "requestedMarkets": "h2h,totals",
+  "matches": 5,
+  "totalLines": 0,
+  "creditsUsed": 2,
   "sourceResult": {
     "status": "provider_missing_totals",
     "message": "Winamax ne fournit aucune paire de cotes de total de buts dans la réponse du fournisseur pour cette compétition. Aucun total inventé.",
-    "updatedAt": "2026-12-10T07:50:05.089615+00:00",
-    "league": "soccer_uefa_europa_league",
+    "updatedAt": "2026-12-11T00:37:24.913384+00:00",
+    "league": "soccer_france_ligue_two",
     "requestedMarkets": "h2h,totals",
-    "matches": 18,
+    "matches": 5,
     "totalLines": 0
   }
 }

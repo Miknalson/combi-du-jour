@@ -491,6 +491,58 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2026-12-11|football",
+      "day": "2026-12-11",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-11T00:37:45.052Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.54,
+      "probability": 0.613029683091784,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|l2-nantes-annecy-fc|2026-12-11T19:00Z|h2h|archive|1",
+          "matchId": "l2-nantes-annecy-fc",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "L2",
+          "home": "Nantes",
+          "away": "Annecy FC",
+          "kickoff": "2026-12-11T19:00Z",
+          "date": "2026-12-11",
+          "code": "1",
+          "label": "Victoire Nantes",
+          "o": 1.54,
+          "p": 0.613029683091784,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-11T00:37:07Z",
+          "marketId": "h2h|archive",
+          "marketFamily": "h2h",
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-11T00:37:25.079871+00:00",
+          "matches": 68,
+          "source": null
+        }
+      ]
     }
   ]
 }

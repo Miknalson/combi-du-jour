@@ -1,315 +1,332 @@
 {
   "sport": "tennis",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-10T10:54:36.547757+00:00",
-  "status": "ok",
-  "matches": [
+  "updatedAt": "2026-12-11T00:37:25.079871+00:00",
+  "status": "inactive",
+  "matches": [],
+  "leaguesQueried": 0,
+  "leaguesAvailable": 0,
+  "partial": false,
+  "competitions": [
     {
-      "id": "tennis-oddspapi-id1201475477611054",
-      "sport": "tennis",
-      "league": "Next Gen ATP Finals Men Singles",
-      "kickoff": "2026-12-10T13:00:00Z",
-      "home": "Sakamoto, Rei",
-      "away": "Basile, Pierluigi",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-10T10:54:47Z",
-      "market": "h2h",
-      "o1": 1.28,
-      "o2": 3.15,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Sakamoto, Rei",
-              "odds": 1.28,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Basile, Pierluigi",
-              "odds": 3.15,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||21.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 21.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "totals||21.5|over",
-              "side": "over",
-              "label": "Plus de 21,5 jeux",
-              "odds": 1.7,
-              "participant": ""
-            },
-            {
-              "code": "totals||21.5|under",
-              "side": "under",
-              "label": "Moins de 21,5 jeux",
-              "odds": 1.76,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_14754",
-      "eventId": "id1201475477611054",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
+      "key": "tennis_atp_aus_open_singles",
+      "title": "ATP Australian Open",
+      "active": false,
+      "gender": "unspecified"
     },
     {
-      "id": "tennis-oddspapi-id1201475477613768",
-      "sport": "tennis",
-      "league": "Next Gen ATP Finals Men Singles",
-      "kickoff": "2026-12-10T14:10:00Z",
-      "home": "Kouame, Moise",
-      "away": "Kumstat, Jan",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-10T10:54:47Z",
-      "market": "h2h",
-      "o1": 1.9,
-      "o2": 1.78,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Kouame, Moise",
-              "odds": 1.9,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Kumstat, Jan",
-              "odds": 1.78,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||23.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 23.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "totals||23.5|over",
-              "side": "over",
-              "label": "Plus de 23,5 jeux",
-              "odds": 1.7,
-              "participant": ""
-            },
-            {
-              "code": "totals||23.5|under",
-              "side": "under",
-              "label": "Moins de 23,5 jeux",
-              "odds": 1.76,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_14754",
-      "eventId": "id1201475477613768",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
+      "key": "tennis_atp_barcelona_open",
+      "title": "ATP Barcelona Open",
+      "active": false,
+      "gender": "unspecified"
     },
     {
-      "id": "tennis-oddspapi-id1201475477611258",
-      "sport": "tennis",
-      "league": "Next Gen ATP Finals Men Singles",
-      "kickoff": "2026-12-10T18:30:00Z",
-      "home": "Cina, Federico",
-      "away": "Schwaerzler, Joel",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-10T10:54:47Z",
-      "market": "h2h",
-      "o1": 1.52,
-      "o2": 2.35,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Cina, Federico",
-              "odds": 1.52,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Schwaerzler, Joel",
-              "odds": 2.35,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||23.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 23.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "totals||23.5|over",
-              "side": "over",
-              "label": "Plus de 23,5 jeux",
-              "odds": 1.64,
-              "participant": ""
-            },
-            {
-              "code": "totals||23.5|under",
-              "side": "under",
-              "label": "Moins de 23,5 jeux",
-              "odds": 1.8,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_14754",
-      "eventId": "id1201475477611258",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
+      "key": "tennis_atp_canadian_open",
+      "title": "ATP Canadian Open",
+      "active": false,
+      "gender": "unspecified"
     },
     {
-      "id": "tennis-oddspapi-id1201475477611286",
-      "sport": "tennis",
-      "league": "Next Gen ATP Finals Men Singles",
-      "kickoff": "2026-12-10T19:40:00Z",
-      "home": "Landaluce, Martin",
-      "away": "Blanch, Darwin",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-10T10:54:47Z",
-      "market": "h2h",
-      "o1": 1.5,
-      "o2": 2.35,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Landaluce, Martin",
-              "odds": 1.5,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Blanch, Darwin",
-              "odds": 2.35,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||23.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 23.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-10T10:54:47Z",
-          "outcomes": [
-            {
-              "code": "totals||23.5|over",
-              "side": "over",
-              "label": "Plus de 23,5 jeux",
-              "odds": 1.68,
-              "participant": ""
-            },
-            {
-              "code": "totals||23.5|under",
-              "side": "under",
-              "label": "Moins de 23,5 jeux",
-              "odds": 1.78,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_14754",
-      "eventId": "id1201475477611286",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
+      "key": "tennis_atp_china_open",
+      "title": "ATP China Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_cincinnati_open",
+      "title": "ATP Cincinnati Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_dubai",
+      "title": "ATP Dubai",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_finals",
+      "title": "ATP Finals",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_french_open",
+      "title": "ATP French Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_halle_open",
+      "title": "ATP Halle Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_hamburg_open",
+      "title": "ATP Hamburg Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_indian_wells",
+      "title": "ATP Indian Wells",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_italian_open",
+      "title": "ATP Italian Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_japan_open",
+      "title": "ATP Japan Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_madrid_open",
+      "title": "ATP Madrid Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_miami_open",
+      "title": "ATP Miami Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_monte_carlo_masters",
+      "title": "ATP Monte-Carlo Masters",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_munich",
+      "title": "ATP Munich",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_paris_masters",
+      "title": "ATP Paris Masters",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_qatar_open",
+      "title": "ATP Qatar Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_queens_club_champ",
+      "title": "ATP Queen's Club Championships",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_shanghai_masters",
+      "title": "ATP Shanghai Masters",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_swiss_indoors",
+      "title": "ATP Swiss Indoors Basel",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_us_open",
+      "title": "ATP US Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_vienna_open",
+      "title": "ATP Vienna Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_washington_open",
+      "title": "ATP Washington Open",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_atp_wimbledon",
+      "title": "ATP Wimbledon",
+      "active": false,
+      "gender": "unspecified"
+    },
+    {
+      "key": "tennis_wta_aus_open_singles",
+      "title": "WTA Australian Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_bad_homburg_open",
+      "title": "WTA Bad Homburg Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_canadian_open",
+      "title": "WTA Canadian Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_charleston_open",
+      "title": "WTA Charleston Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_china_open",
+      "title": "WTA China Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_cincinnati_open",
+      "title": "WTA Cincinnati Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_dubai",
+      "title": "WTA Dubai Championships",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_finals",
+      "title": "WTA Finals",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_french_open",
+      "title": "WTA French Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_german_open",
+      "title": "WTA German Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_guadalajara_open",
+      "title": "WTA Guadalajara Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_indian_wells",
+      "title": "WTA Indian Wells",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_italian_open",
+      "title": "WTA Italian Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_madrid_open",
+      "title": "WTA Madrid Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_miami_open",
+      "title": "WTA Miami Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_monterrey_open",
+      "title": "WTA Monterrey Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_ningbo_open",
+      "title": "WTA Ningbo Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_pan_pacific_open",
+      "title": "WTA Pan Pacific Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_qatar_open",
+      "title": "WTA Qatar Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_queens_club_champ",
+      "title": "WTA Queen's Club Championships",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_singapore_open",
+      "title": "WTA Singapore Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_strasbourg",
+      "title": "WTA Internationaux de Strasbourg",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_stuttgart_open",
+      "title": "WTA Stuttgart Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_us_open",
+      "title": "WTA US Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_washington_open",
+      "title": "WTA Washington Open",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_wimbledon",
+      "title": "WTA Wimbledon",
+      "active": false,
+      "gender": "women"
+    },
+    {
+      "key": "tennis_wta_wuhan_open",
+      "title": "WTA Wuhan Open",
+      "active": false,
+      "gender": "women"
     }
   ],
-  "source": "OddsPapi (Winamax FR)",
-  "partial": false,
+  "winamaxUnavailableLeagues": 0,
   "femaleMatches": 0
 }
