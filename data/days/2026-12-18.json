@@ -2,6 +2,29 @@
  "date": "2026-12-18",
  "matches": [
   {
+   "id": "football-d1f98c3fc3a70c5b287e38df88abfb23",
+   "league": "TUR",
+   "home": "Amed SK",
+   "away": "Goztepe",
+   "kickoff": "2026-12-18T17:00:00Z",
+   "quoteBasis": "winamax-only",
+   "o1": 1.9,
+   "oX": 3.3,
+   "o2": 2.8,
+   "books": 1,
+   "leagueTitle": "Turkey Super League",
+   "gender": "unspecified",
+   "mine": {
+    "book": "Winamax France",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-12T23:20:21Z",
+    "o1": 1.9,
+    "oX": 3.3,
+    "o2": 2.8,
+    "ou": {}
+   }
+  },
+  {
    "id": "tur-amedspor-goztepe",
    "league": "TUR",
    "kickoff": "2026-12-18T17:00Z",
@@ -19,7 +42,18 @@
    "away": "Fenerbahce",
    "o1": 5.5,
    "oX": 4.75,
-   "o2": 1.5
+   "o2": 1.5,
+   "leagueTitle": "Turkey Super League",
+   "gender": "unspecified",
+   "mine": {
+    "book": "Winamax France",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-12T23:20:21Z",
+    "o1": 4.3,
+    "oX": 4.0,
+    "o2": 1.42,
+    "ou": {}
+   }
   },
   {
    "id": "sa-frosinone-lazio",
@@ -71,14 +105,16 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-12T07:50:35Z",
     "o1": 2.4,
     "oX": 3.55,
     "o2": 2.1,
     "ou": {}
-   }
+   },
+   "leagueTitle": "SA",
+   "gender": "unspecified"
   },
   {
    "id": "bl-bayern-munich-werder-bremen",
@@ -191,16 +227,18 @@
     }
    },
    "mine": {
-    "book": "Winamax (FR)",
+    "book": "Winamax France",
     "bookKey": "winamax_fr",
     "asOf": "2026-12-12T07:50:35Z",
     "o1": 6.25,
     "oX": 5.1,
     "o2": 1.23,
     "ou": {}
-   }
+   },
+   "leagueTitle": "SA",
+   "gender": "unspecified"
   }
  ],
- "updatedAt": "2026-12-12T07:50:52Z",
- "source": "The Odds API (moyenne des bookmakers européens)"
+ "updatedAt": "2026-12-12T23:21:07.449934+00:00",
+ "source": "Winamax France et archives des marchés"
 }

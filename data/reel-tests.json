@@ -572,6 +572,58 @@
           "source": null
         }
       ]
+    },
+    {
+      "id": "reel-v3|2026-12-13|football",
+      "day": "2026-12-13",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-12T23:21:34.974Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.54,
+      "probability": 0.6038035445122099,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|ere-az-alkmaar-nec-nijmegen|2026-12-13T15:45Z|h2h|archive|1",
+          "matchId": "ere-az-alkmaar-nec-nijmegen",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "ERE",
+          "home": "AZ Alkmaar",
+          "away": "NEC Nijmegen",
+          "kickoff": "2026-12-13T15:45Z",
+          "date": "2026-12-13",
+          "code": "1",
+          "label": "Victoire AZ Alkmaar",
+          "o": 1.54,
+          "p": 0.6038035445122099,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-12T23:20:19Z",
+          "marketId": "h2h|archive",
+          "marketFamily": "h2h",
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-12T23:21:07.449934+00:00",
+          "matches": 63,
+          "source": null
+        }
+      ]
     }
   ]
 }
