@@ -1,0 +1,105 @@
+name: Tâches du jour (OpenAI)
+# Demande de Nano (12/12/2026) : les tâches « Scores de la nuit », « Mise à jour des cotes » et « Contrôle de la collecte »
+# tournent ici avec OpenAI (secret OPENAI_API_KEY) au lieu des tâches planifiées Claude.
+# Le cron GitHub part souvent en retard ou saute des passages : il y a donc un passage par heure, et chaque passage
+# fait seulement ce qui manque encore aujourd'hui (scripts/openai_tasks.cjs plan, mémoire dans data/openai-tasks.json).
+on:
+  schedule:
+    - cron: '31 23 * * *'   # 0 h 31 Paris (hiver) : scores de la nuit
+    - cron: '47 7 * * *'    # 8 h 47 Paris (hiver) : relevé des cotes
+    - cron: '13 8 * * *'    # 9 h 13 Paris (hiver) : contrôle de la collecte
+    - cron: '19 * * * *'    # rattrapage horaire si un passage a sauté
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Tâche à lancer tout de suite (auto = ce qui manque aujourd'hui)"
+        required: false
+        default: auto
+        type: choice
+        options: [auto, scores, odds, check]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: taches-openai
+  cancel-in-progress: false
+jobs:
+  taches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Choisir les tâches à faire
+        id: plan
+        env:
+          TASK: ${{ inputs.task || 'auto' }}
+        run: |
+          if [ "$TASK" != "auto" ]; then todo="$TASK"; else todo="$(node scripts/openai_tasks.cjs plan)"; fi
+          echo "À faire : ${todo:-rien}"
+          echo "todo= $todo " >> "$GITHUB_OUTPUT"
+      - name: Scores de la nuit (ESPN puis OpenAI pour les manquants)
+        if: contains(steps.plan.outputs.todo, ' scores ')
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python scripts/update_scores.py --max-requests 12 || true
+          node scripts/openai_tasks.cjs scores
+      - name: Publier les scores
+        if: contains(steps.plan.outputs.todo, ' scores ')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/days data/openai-tasks.json
+          if [ -f data/scores-health.json ]; then git add data/scores-health.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Scores du $(TZ=Europe/Paris date -d yesterday +%F) (OpenAI)"
+          git pull --rebase origin main && git push origin HEAD:main
+      - name: Relevé des cotes (The Odds API, puis OpenAI pour les ligues non tarifées)
+        id: odds
+        if: contains(steps.plan.outputs.todo, ' odds ')
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_ || secrets.ODDS_API || secrets.ODDS_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -o pipefail
+          python scripts/update_odds.py --days 10 | tee /tmp/odds.log || echo "update_odds.py a échoué : toutes les ligues passent en secours." | tee -a /tmp/odds.log
+          if ! grep -q "credits left" /tmp/odds.log; then
+            python - <<'EOF' >> /tmp/odds.log
+          import re
+          for m in re.finditer(r"\('soccer_[^']+', '[A-Z0-9]+', (?:True|False), '([^']+)'\)", open('scripts/update_odds.py').read()):
+              print('FALLBACK', m.group(1))
+          EOF
+          fi
+          node scripts/openai_tasks.cjs fallback /tmp/odds.log || true
+      - name: Publier le relevé et lancer les tickets du jour
+        if: contains(steps.plan.outputs.todo, ' odds ')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/days data/index.json data/openai-tasks.json
+          # Même sans nouveau match, le commit « Cotes du … » marque le relevé du jour comme fait.
+          git commit --allow-empty -m "Cotes du $(TZ=Europe/Paris date +%d/%m/%Y) (OpenAI)"
+          git pull --rebase origin main && git push origin HEAD:main
+          # Un push fait par GitHub Actions ne relance pas les autres workflows : on lance les tickets du jour nous-mêmes.
+          gh workflow run cotes-sports.yml --ref main -f source=openai
+      - name: Contrôle de la collecte (alerte ntfy si panne)
+        if: contains(steps.plan.outputs.todo, ' check ')
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          git pull --quiet origin main
+          node scripts/openai_tasks.cjs check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/openai-tasks.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Contrôle de la collecte du $(TZ=Europe/Paris date +%d/%m/%Y)"
+          git pull --rebase origin main && git push origin HEAD:main

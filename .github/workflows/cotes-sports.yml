@@ -102,6 +102,11 @@ on:
     # Minutes décalées (7, 22, 37, 52) : GitHub saute la plupart des relevés lancés à l'heure ronde ou au quart d'heure (2 relevés sur 48 le 24/11).
     - cron: '7,22,37,52 11-22 * * *'
   workflow_dispatch:
+    inputs:
+      source:
+        description: "manuel = bouton « Lancer la collecte » (relevé Winamax refait) ; openai = relevé du matin des tâches OpenAI"
+        required: false
+        default: manuel
 permissions:
   contents: write
   pages: write
@@ -205,9 +210,10 @@ jobs:
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
           # Lancement à la main : relevé tout de suite, même avant 7 h (Paris).
-          ODDSPAPI_MANUAL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          ODDSPAPI_MANUAL: ${{ github.event_name == 'workflow_dispatch' && inputs.source != 'openai' && '1' || '' }}
           # Bouton « Lancer la collecte » : relevé Winamax refait même si celui du matin est déjà fait (cotes de moins d'une heure pour les tickets).
-          ODDSPAPI_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          # Lancé par les tâches OpenAI après le relevé du matin : relevé normal, comme le push « Cotes du … » d'avant.
+          ODDSPAPI_FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.source != 'openai' && '1' || '' }}
         run: python scripts/collect_oddspapi.py
       - name: Actualiser les scores de football terminés
         id: scores
