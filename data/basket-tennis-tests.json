@@ -920,6 +920,110 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-11T23:16:34.078Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-12|basket",
+      "day": "2026-12-12",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-12T07:54:09.289Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.6,
+      "probability": 0.5887760095376379,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719860|2026-12-13T00:30:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273719860",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Philadelphia 76ers",
+          "away": "Orlando Magic",
+          "kickoff": "2026-12-13T00:30:00Z",
+          "date": "2026-12-13",
+          "code": "1",
+          "label": "Victoire Philadelphia 76ers",
+          "o": 1.6,
+          "p": 0.5887760095376379,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-12T07:53:30Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 6,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-12T07:53:22.026743+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 28
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-12|tennis",
+      "day": "2026-12-12",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-12T07:54:09.289Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.52,
+      "probability": 0.6171455305557356,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477735512|2026-12-12T18:00:00Z|1",
+          "matchId": "tennis-oddspapi-id1201475477735512",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Landaluce, Martin",
+          "away": "Sakamoto, Rei",
+          "kickoff": "2026-12-12T18:00:00Z",
+          "date": "2026-12-12",
+          "code": "1",
+          "label": "Victoire Landaluce, Martin",
+          "o": 1.52,
+          "p": 0.6171455305557356,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-12T07:53:34Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 2,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-12T07:53:22.026743+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 2
+        }
+      ]
     }
   ]
 }

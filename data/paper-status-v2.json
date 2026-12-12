@@ -1,20 +1,23 @@
 {
-  "status": "waiting_for_fresh_quotes",
-  "updatedAt": "2026-12-12T04:06:54.631Z",
-  "availableSports": [],
+  "status": "running",
+  "updatedAt": "2026-12-12T07:53:57.869Z",
+  "availableSports": [
+    "basket",
+    "tennis"
+  ],
   "sourceStatus": [
     {
       "sport": "basket",
       "status": "ok",
-      "partial": true,
-      "matches": 8,
+      "partial": false,
+      "matches": 28,
       "femaleMatches": 0
     },
     {
       "sport": "tennis",
-      "status": "inactive",
+      "status": "ok",
       "partial": false,
-      "matches": 0,
+      "matches": 2,
       "femaleMatches": 0
     },
     {

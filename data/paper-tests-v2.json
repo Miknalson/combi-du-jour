@@ -4461,6 +4461,65 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-12|safe|tennis",
+      "day": "2026-12-12",
+      "method": "safe",
+      "sport": "tennis",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-12T07:53:57.869Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.52,
+      "probability": 0.6171455305557356,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1201475477735512|2026-12-12T18:00:00Z|h2h||None|1",
+          "matchId": "tennis-oddspapi-id1201475477735512",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "Next Gen ATP Finals Men Singles",
+          "home": "Landaluce, Martin",
+          "away": "Sakamoto, Rei",
+          "kickoff": "2026-12-12T18:00:00Z",
+          "date": "2026-12-12",
+          "code": "1",
+          "label": "Victoire Landaluce, Martin",
+          "o": 1.52,
+          "p": 0.6171455305557356,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-12T07:53:34Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-12T07:53:22.026743+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        },
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-12T07:53:22.026743+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
