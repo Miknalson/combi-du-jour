@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+  "updatedAt": "2026-12-13T23:06:00.427226+00:00",
   "status": "ok",
   "matches": [
     {
@@ -3243,6 +3243,114 @@
       "o1": 1.12,
       "oX": 6.75,
       "o2": 12.0
+    },
+    {
+      "id": "football-782e788027c3b83404872cc28710d661",
+      "eventId": "782e788027c3b83404872cc28710d661",
+      "sport": "football",
+      "sportKey": "soccer_italy_serie_a",
+      "leagueCode": "SA",
+      "league": "SA",
+      "home": "Atalanta BC",
+      "away": "Genoa",
+      "kickoff": "2026-12-14T17:30:00Z",
+      "asOf": "2026-12-13T23:05:37Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-13T23:05:37Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Atalanta BC",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Genoa",
+              "odds": 3.9,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.75,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 1.74,
+      "o2": 3.9,
+      "oX": 3.75
+    },
+    {
+      "id": "football-69e8360e54f526b39c6a48eb5082592d",
+      "eventId": "69e8360e54f526b39c6a48eb5082592d",
+      "sport": "football",
+      "sportKey": "soccer_italy_serie_a",
+      "leagueCode": "SA",
+      "league": "SA",
+      "home": "Juventus",
+      "away": "Monza",
+      "kickoff": "2026-12-14T19:45:00Z",
+      "asOf": "2026-12-13T23:05:37Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-13T23:05:37Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Juventus",
+              "odds": 1.34,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Monza",
+              "odds": 6.75,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.9,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 1.34,
+      "o2": 6.75,
+      "oX": 4.9
     }
   ],
   "leaguesQueried": 1,
@@ -3826,5 +3934,8 @@
   ],
   "calendarStatus": "ok",
   "horizonDays": 14,
-  "winnersSource": "OddsPapi (Winamax FR)"
+  "winnersSource": "OddsPapi (Winamax FR)",
+  "ingestionVersion": "football-paired-markets-v1",
+  "collectionDeferred": "quota",
+  "lastAttemptAt": "2026-12-13T23:06:05.380977+00:00"
 }
