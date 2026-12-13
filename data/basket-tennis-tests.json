@@ -1030,6 +1030,87 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-12T21:58:33.104Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-13|basket",
+      "day": "2026-12-13",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-13T10:15:15.614Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.56,
+      "probability": 0.6114222285253849,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719882|2026-12-14T02:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273719882",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Sacramento Kings",
+          "away": "New Orleans Pelicans",
+          "kickoff": "2026-12-14T02:00:00Z",
+          "date": "2026-12-14",
+          "code": "2",
+          "label": "Victoire New Orleans Pelicans",
+          "o": 1.56,
+          "p": 0.6114222285253849,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-13T10:14:40Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 4,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 22
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-13|tennis",
+      "day": "2026-12-13",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-13T10:15:15.614Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "candidates": 1,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 1
+        }
+      ]
     }
   ]
 }

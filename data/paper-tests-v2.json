@@ -4588,6 +4588,123 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-13|safe|basket",
+      "day": "2026-12-13",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-13T10:15:06.217Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.5347,
+      "probability": 0.6085190653208724,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1101455473113836|2026-12-13T11:00:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1101455473113836",
+          "sport": "basket",
+          "gender": "women",
+          "league": "Greece · Womens Basketball League 1",
+          "home": "AEO Proteas Voulas",
+          "away": "Panthers Kavalas",
+          "kickoff": "2026-12-13T11:00:00Z",
+          "date": "2026-12-13",
+          "code": "1",
+          "label": "Victoire AEO Proteas Voulas",
+          "o": 1.03,
+          "p": 0.9499235168291862,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-13T10:14:40Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013273719874|2026-12-13T20:30:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1100013273719874",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Oklahoma City Thunder",
+          "away": "Toronto Raptors",
+          "kickoff": "2026-12-13T20:30:00Z",
+          "date": "2026-12-13",
+          "code": "1",
+          "label": "Victoire Oklahoma City Thunder",
+          "o": 1.49,
+          "p": 0.6405979581936125,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-13T10:14:40Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "partial": false,
+          "femaleMatches": 5
+        },
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-13|safe|tennis",
+      "day": "2026-12-13",
+      "method": "safe",
+      "sport": "tennis",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-13T10:15:06.217Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "partial": false,
+          "femaleMatches": 5
+        },
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-13T10:14:31.872790+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
