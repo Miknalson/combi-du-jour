@@ -1114,6 +1114,58 @@
           "matches": 1
         }
       ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-14|basket",
+      "day": "2026-12-14",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-14T11:09:38.575Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.6379213858088062,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719904|2026-12-15T02:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273719904",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Utah Jazz",
+          "away": "Minnesota Timberwolves",
+          "kickoff": "2026-12-15T02:00:00Z",
+          "date": "2026-12-15",
+          "code": "2",
+          "label": "Victoire Minnesota Timberwolves",
+          "o": 1.5,
+          "p": 0.6379213858088062,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-14T11:09:07Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 6,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-14T11:08:56.789890+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 9
+        }
+      ]
     }
   ]
 }
