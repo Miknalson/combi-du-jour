@@ -1042,7 +1042,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.56,
@@ -1068,7 +1068,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -1081,7 +1082,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 22
         }
-      ]
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-14T10:52:55.301Z"
     },
     {
       "id": "basket-tennis-v1|2026-12-13|tennis",
