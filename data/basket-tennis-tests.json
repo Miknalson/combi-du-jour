@@ -1126,7 +1126,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5,
@@ -1152,7 +1152,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -1164,6 +1165,60 @@
           "updatedAt": "2026-12-14T11:08:56.789890+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 9
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-15T08:32:28.449Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-15|basket",
+      "day": "2026-12-15",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-15T08:32:28.449Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.6379213858088062,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273719908|2026-12-16T01:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273719908",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Cleveland Cavaliers",
+          "away": "San Antonio Spurs",
+          "kickoff": "2026-12-16T01:00:00Z",
+          "date": "2026-12-16",
+          "code": "2",
+          "label": "Victoire San Antonio Spurs",
+          "o": 1.5,
+          "p": 0.6379213858088062,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-15T08:32:21Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 1,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-15T08:32:19.418118+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 5
         }
       ]
     }
