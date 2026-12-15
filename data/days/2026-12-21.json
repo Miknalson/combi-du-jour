@@ -2,6 +2,16 @@
  "date": "2026-12-21",
  "matches": [
   {
+   "id": "rou-univ-craiova-otelul",
+   "league": "ROU",
+   "kickoff": "2026-12-21T19:00Z",
+   "home": "Univ. Craiova",
+   "away": "Otelul",
+   "o1": 1.36,
+   "oX": 4.75,
+   "o2": 8.5
+  },
+  {
    "id": "liga2-celta-fortuna-cd-eldense",
    "league": "LIGA2",
    "kickoff": "2026-12-21T19:30Z",
@@ -11,12 +21,12 @@
    "oX": 3.369,
    "o2": 2.264,
    "best": {
-    "2": {
-     "odds": 2.4,
-     "book": "1xBet"
-    },
     "1": {
      "odds": 2.87,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 2.4,
      "book": "1xBet"
     },
     "X": {
@@ -33,69 +43,6 @@
     "o1": 2.45,
     "oX": 3.15,
     "o2": 2.1,
-    "ou": {}
-   }
-  },
-  {
-   "id": "pl-chelsea-aston-villa",
-   "league": "PL",
-   "kickoff": "2026-12-21T20:00Z",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "o1": 1.926,
-   "oX": 3.808,
-   "o2": 3.529,
-   "best": {
-    "2": {
-     "odds": 3.78,
-     "book": "1xBet"
-    },
-    "1": {
-     "odds": 2.0,
-     "book": "Pinnacle"
-    },
-    "X": {
-     "odds": 4.0,
-     "book": "1xBet"
-    }
-   },
-   "books": 18,
-   "referenceAt": "2026-12-14T10:55:14Z",
-   "ou": {
-    "3.0": {
-     "o": 1.895,
-     "u": 1.97
-    },
-    "3.5": {
-     "o": 2.311,
-     "u": 1.584
-    },
-    "2.5": {
-     "o": 1.555,
-     "u": 2.45
-    }
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "bookKey": "pinnacle",
-    "asOf": "2026-12-14T10:58:00Z",
-    "o1": 2.0,
-    "oX": 3.9,
-    "o2": 3.56,
-    "ou": {
-     "3.0": {
-      "o": 1.9,
-      "u": 1.97
-     }
-    }
-   },
-   "mine": {
-    "book": "Winamax (FR)",
-    "bookKey": "winamax_fr",
-    "asOf": "2026-12-14T10:57:39Z",
-    "o1": 1.86,
-    "oX": 3.75,
-    "o2": 3.2,
     "ou": {}
    }
   },
@@ -153,8 +100,71 @@
     "o2": 3.1,
     "ou": {}
    }
+  },
+  {
+   "id": "pl-chelsea-aston-villa",
+   "league": "PL",
+   "kickoff": "2026-12-21T20:00Z",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "o1": 1.965,
+   "oX": 3.798,
+   "o2": 3.46,
+   "best": {
+    "1": {
+     "odds": 2.04,
+     "book": "1xBet"
+    },
+    "2": {
+     "odds": 3.6,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 4.03,
+     "book": "1xBet"
+    }
+   },
+   "books": 21,
+   "referenceAt": "2026-12-15T16:54:41Z",
+   "ou": {
+    "3.0": {
+     "o": 1.885,
+     "u": 1.955
+    },
+    "3.5": {
+     "o": 2.339,
+     "u": 1.572
+    },
+    "2.5": {
+     "o": 1.555,
+     "u": 2.45
+    }
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-15T16:58:11Z",
+    "o1": 2.02,
+    "oX": 3.89,
+    "o2": 3.51,
+    "ou": {
+     "3.0": {
+      "o": 1.9,
+      "u": 1.97
+     }
+    }
+   },
+   "mine": {
+    "book": "Winamax (FR)",
+    "bookKey": "winamax_fr",
+    "asOf": "2026-12-15T16:57:20Z",
+    "o1": 1.88,
+    "oX": 3.75,
+    "o2": 3.1,
+    "ou": {}
+   }
   }
  ],
- "updatedAt": "2026-12-14T10:58:05Z",
+ "updatedAt": "2026-12-15T16:58:21Z",
  "source": "The Odds API (moyenne des bookmakers européens)"
 }

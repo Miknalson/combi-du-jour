@@ -2,24 +2,45 @@
  "date": "2026-12-16",
  "matches": [
   {
-   "id": "football-9048f063907ae1419d234874d8a3c76c",
+   "id": "pol-jagiellonia-biaystok-pogon-szczecin",
    "league": "POL",
+   "kickoff": "2026-12-16T19:00Z",
    "home": "Jagiellonia Białystok",
    "away": "Pogoń Szczecin",
-   "kickoff": "2026-12-16T19:00:00Z",
-   "quoteBasis": "winamax-only",
-   "o1": 1.9,
-   "oX": 3.35,
-   "o2": 2.9,
-   "books": 1,
-   "leagueTitle": "Ekstraklasa - Poland",
-   "gender": "unspecified",
+   "o1": 1.924,
+   "oX": 3.551,
+   "o2": 3.398,
+   "best": {
+    "1": {
+     "odds": 2.0,
+     "book": "Coolbet"
+    },
+    "2": {
+     "odds": 3.6,
+     "book": "1xBet"
+    },
+    "X": {
+     "odds": 3.68,
+     "book": "Pinnacle"
+    }
+   },
+   "books": 16,
+   "referenceAt": "2026-12-15T16:55:00Z",
+   "sharp": {
+    "book": "Pinnacle",
+    "bookKey": "pinnacle",
+    "asOf": "2026-12-15T16:57:57Z",
+    "o1": 1.99,
+    "oX": 3.68,
+    "o2": 3.57,
+    "ou": {}
+   },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-11T00:37:10Z",
-    "o1": 1.9,
-    "oX": 3.35,
+    "asOf": "2026-12-15T16:57:59Z",
+    "o1": 1.86,
+    "oX": 3.45,
     "o2": 2.9,
     "ou": {}
    }
@@ -95,6 +116,6 @@
    "o2": 2.9
   }
  ],
- "updatedAt": "2026-12-14T10:58:08Z",
- "source": "Winamax France et archives des marchés"
+ "updatedAt": "2026-12-15T16:58:18Z",
+ "source": "The Odds API (moyenne des bookmakers européens)"
 }
