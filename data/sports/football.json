@@ -1,9 +1,64 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-15T04:00:30.653582+00:00",
-  "status": "quota",
-  "matches": [],
+  "updatedAt": "2026-12-15T16:59:52.366580+00:00",
+  "status": "ok",
+  "matches": [
+    {
+      "id": "football-9048f063907ae1419d234874d8a3c76c",
+      "eventId": "9048f063907ae1419d234874d8a3c76c",
+      "sport": "football",
+      "sportKey": "soccer_poland_ekstraklasa",
+      "leagueCode": "POL",
+      "league": "POL",
+      "home": "Jagiellonia Białystok",
+      "away": "Pogoń Szczecin",
+      "kickoff": "2026-12-16T19:00:00Z",
+      "asOf": "2026-12-15T16:59:08Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-15T16:59:08Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Jagiellonia Białystok",
+              "odds": 1.86,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Pogoń Szczecin",
+              "odds": 2.9,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.45,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 1.86,
+      "o2": 2.9,
+      "oX": 3.45
+    }
+  ],
   "leaguesQueried": 0,
   "leaguesAvailable": 15,
   "partial": true,
@@ -665,5 +720,8 @@
     }
   ],
   "calendarStatus": "ok",
-  "horizonDays": 14
+  "horizonDays": 14,
+  "ingestionVersion": "football-paired-markets-v1",
+  "collectionDeferred": "quota",
+  "lastAttemptAt": "2026-12-15T16:59:56.480833+00:00"
 }
