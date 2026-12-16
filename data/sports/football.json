@@ -1,14 +1,14 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-16T02:12:21.454279+00:00",
+  "updatedAt": "2026-12-16T03:09:19.154111+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "pol-jagiellonia-biaystok-pogon-szczecin",
+      "id": "football-9048f063907ae1419d234874d8a3c76c",
       "sport": "football",
       "league": "POL",
-      "kickoff": "2026-12-16T19:00Z",
+      "kickoff": "2026-12-16T19:00:00Z",
       "home": "Jagiellonia Białystok",
       "away": "Pogoń Szczecin",
       "bookKey": "winamax_fr",
@@ -47,8 +47,44 @@
               "label": "Victoire Pogoń Szczecin"
             }
           ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-16T03:09:02Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Jagiellonia Białystok",
+              "odds": 1.88,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Pogoń Szczecin",
+              "odds": 2.95,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.5,
+              "participant": ""
+            }
+          ]
         }
-      ]
+      ],
+      "eventId": "9048f063907ae1419d234874d8a3c76c",
+      "sportKey": "soccer_poland_ekstraklasa",
+      "leagueCode": "POL"
     },
     {
       "id": "pol-wisa-pock-lech-poznan",
@@ -1218,5 +1254,6 @@
     }
   ],
   "calendarStatus": "ok",
-  "horizonDays": 14
+  "horizonDays": 14,
+  "ingestionVersion": "football-paired-markets-v1"
 }
