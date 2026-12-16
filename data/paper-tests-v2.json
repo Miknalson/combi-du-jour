@@ -4991,6 +4991,58 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-16|safe|basket",
+      "day": "2026-12-16",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-16T10:18:30.468Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.5,
+      "probability": 0.6033214262243294,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100014172902330|2026-12-16T16:30:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1100014172902330",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "International · Eurocup",
+          "home": "Turk Telekom",
+          "away": "Reyer Venezia",
+          "kickoff": "2026-12-16T16:30:00Z",
+          "date": "2026-12-16",
+          "code": "1",
+          "label": "Victoire Turk Telekom",
+          "o": 1.5,
+          "p": 0.6033214262243294,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-16T10:18:17Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-16T10:18:11.471802+00:00",
+          "partial": false,
+          "femaleMatches": 4
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }

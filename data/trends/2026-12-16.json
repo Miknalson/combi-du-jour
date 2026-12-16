@@ -12,7 +12,7 @@
       "away": "Pogoń Szczecin",
       "league": "POL",
       "kickoff": "2026-12-16T19:00Z",
-      "generatedAt": "2026-12-16T04:59:58.121132+00:00",
+      "generatedAt": "2026-12-16T10:18:31.290910+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -22,9 +22,9 @@
       "historyHash": "92913c4a84d7dabcb61282033c6cca799fd69d513fb74c3bb2220a11d994949b",
       "probabilities": null,
       "marketProbabilities": [
-        0.48090113675597707,
-        0.23390400799363115,
-        0.2851948552503919
+        0.48006659099147914,
+        0.24108773243288684,
+        0.27884567657563414
       ],
       "source": "market_only",
       "pick": "1",
@@ -38,18 +38,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
           1.88,
-          3.5,
-          2.95
+          3.4,
+          3.0
         ],
-        "asOf": "2026-12-16T03:09:02Z",
+        "asOf": "2026-12-16T10:18:13Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": false
+        "fresh": true
       },
       "homeForm": {
         "name": "Jagiellonia Białystok",
@@ -362,6 +368,156 @@
             "source": "winamax_api",
             "label": "Winamax",
             "fresh": true
+          },
+          "homeForm": {
+            "name": "Jagiellonia Białystok",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 6,
+              "ppg": 1.6
+            },
+            "sequence": [
+              "N",
+              "V",
+              "V",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 6,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 7,
+              "wins": 5,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 10,
+              "goalsAgainst": 7,
+              "ppg": 2.142857142857143
+            },
+            "restHours": 79.75,
+            "lastMatchAt": "2026-12-13T11:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-13.json",
+              "https://www.espn.com/soccer/match/_/gameId/401915496",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "https://www.espn.com/soccer/match/_/gameId/401915513"
+            ]
+          },
+          "awayForm": {
+            "name": "Pogoń Szczecin",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 5,
+              "goalsAgainst": 8,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "D",
+              "D",
+              "V",
+              "D",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 4,
+              "wins": 1,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 5,
+              "goalsAgainst": 7,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 7,
+              "wins": 2,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 10,
+              "goalsAgainst": 14,
+              "ppg": 1.0
+            },
+            "restHours": 119.5,
+            "lastMatchAt": "2026-12-11T19:30Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-11.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        },
+        {
+          "id": "trend-5035db59d7e7d6a3",
+          "matchId": "pol-jagiellonia-biaystok-pogon-szczecin",
+          "home": "Jagiellonia Białystok",
+          "away": "Pogoń Szczecin",
+          "league": "POL",
+          "kickoff": "2026-12-16T19:00Z",
+          "generatedAt": "2026-12-16T04:59:58.121132+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "92913c4a84d7dabcb61282033c6cca799fd69d513fb74c3bb2220a11d994949b",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.48090113675597707,
+            0.23390400799363115,
+            0.2851948552503919
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.88,
+              3.5,
+              2.95
+            ],
+            "asOf": "2026-12-16T03:09:02Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": false
           },
           "homeForm": {
             "name": "Jagiellonia Białystok",
@@ -1406,9 +1562,143 @@
         "usable": false,
         "officialLineup": false
       }
+    },
+    "2026-12-16T21:00:00+00:00|leuvenw|chelseaw": {
+      "id": "trend-0dfad0ec2bc22a25",
+      "matchId": "uwcl-leuven-w-chelsea-w",
+      "home": "Leuven W",
+      "away": "Chelsea W",
+      "league": "UWCL",
+      "kickoff": "2026-12-16T21:00Z",
+      "generatedAt": "2026-12-16T10:18:31.290910+00:00",
+      "prospective": true,
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "modelId": "sports-context-v2",
+      "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+      "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+      "historyHash": "92913c4a84d7dabcb61282033c6cca799fd69d513fb74c3bb2220a11d994949b",
+      "probabilities": null,
+      "marketProbabilities": [
+        0.01673238285105716,
+        0.039727715593673135,
+        0.9435399015552697
+      ],
+      "source": "calendar_only",
+      "pick": "2",
+      "relativeFavourite": false,
+      "reasons": [
+        "Championnat hors étude",
+        "Moins de 6 résultats sportifs antérieurs par équipe",
+        "Résultats sportifs absents ou vieux de plus de 60 jours",
+        "Moins de 30 résultats antérieurs dans ce championnat"
+      ],
+      "ticket": {
+        "retained": false,
+        "records": [],
+        "reasons": []
+      },
+      "quote": {
+        "prices": [
+          31,
+          15,
+          1.05
+        ],
+        "asOf": null,
+        "source": "calendar_unverified",
+        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+        "fresh": false
+      },
+      "homeForm": {
+        "name": "Leuven W",
+        "form": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "ppg": 0.0
+        },
+        "sequence": [
+          "D"
+        ],
+        "venueForm": {
+          "matches": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "ppg": null
+        },
+        "competitionForm": {
+          "matches": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "ppg": 0.0
+        },
+        "restHours": 673.0,
+        "lastMatchAt": "2026-11-18T20:00Z",
+        "conflictingMatches": 0,
+        "sources": [
+          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json"
+        ]
+      },
+      "awayForm": {
+        "name": "Chelsea W",
+        "form": {
+          "matches": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "ppg": 3.0
+        },
+        "sequence": [
+          "V"
+        ],
+        "venueForm": {
+          "matches": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 0,
+          "goalsAgainst": 0,
+          "ppg": null
+        },
+        "competitionForm": {
+          "matches": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "ppg": 3.0
+        },
+        "restHours": 673.0,
+        "lastMatchAt": "2026-11-18T20:00Z",
+        "conflictingMatches": 0,
+        "sources": [
+          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-18.json"
+        ]
+      },
+      "news": {
+        "verdict": "non_verifie",
+        "reason": "Absences et composition non vérifiées dans les données disponibles.",
+        "absents": [],
+        "sources": [],
+        "checkedAt": null,
+        "usable": false,
+        "officialLineup": false
+      }
     }
   },
-  "updatedAt": "2026-12-16T10:14:10.311458+00:00",
+  "updatedAt": "2026-12-16T10:18:31.290910+00:00",
   "historyMatches": 738,
   "conflictingMatches": 1
 }
