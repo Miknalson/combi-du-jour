@@ -868,6 +868,82 @@
           "matches": 12
         }
       ]
+    },
+    {
+      "id": "tres-sur-v2|2026-12-17|football",
+      "day": "2026-12-17",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-17T10:09:46.231Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.6099999999999999,
+      "probability": 0.5817699631466943,
+      "legs": [
+        {
+          "id": "football|uecl-atalanta-bc-mjallby-aif|2026-12-17T20:00Z|h2h||None|1",
+          "matchId": "uecl-atalanta-bc-mjallby-aif",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "Atalanta BC",
+          "away": "Mjällby AIF",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "1",
+          "label": "Victoire Atalanta BC",
+          "o": 1.15,
+          "p": 0.8480211396249455,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-fk-jablonec-fc-iberia-1999|2026-12-17T20:00Z|h2h||None|1",
+          "matchId": "uecl-fk-jablonec-fc-iberia-1999",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "FK Jablonec",
+          "away": "FC Iberia 1999",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "1",
+          "label": "Victoire FK Jablonec",
+          "o": 1.4,
+          "p": 0.6860323828766742,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-17T10:09:15.690870+00:00",
+          "partial": true,
+          "matches": 29
+        }
+      ]
     }
   ]
 }

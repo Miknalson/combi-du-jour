@@ -758,6 +758,80 @@
           "matches": 12
         }
       ]
+    },
+    {
+      "id": "btts-v1|2026-12-17|football",
+      "day": "2026-12-17",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-17T10:09:46.318Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.9043,
+      "probability": 0.42928599109441157,
+      "legs": [
+        {
+          "id": "football|uecl-fc-lugano-sint-truiden|2026-12-17T20:00Z|btts|BTTS_Y",
+          "matchId": "uecl-fc-lugano-sint-truiden",
+          "sport": "football",
+          "league": "UECL",
+          "home": "FC Lugano",
+          "away": "Sint Truiden",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.37,
+          "p": 0.658761952484173,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-pafos-fc-hearts|2026-12-17T20:00Z|btts|BTTS_Y",
+          "matchId": "uecl-pafos-fc-hearts",
+          "sport": "football",
+          "league": "UECL",
+          "home": "Pafos FC",
+          "away": "Hearts",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.39,
+          "p": 0.6516557148991164,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-17T10:09:15.690870+00:00",
+          "matches": 7
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-17T10:09:15.690870+00:00",
+          "matches": 26
+        }
+      ]
     }
   ]
 }

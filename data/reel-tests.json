@@ -709,6 +709,113 @@
           "source": null
         }
       ]
+    },
+    {
+      "id": "reel-v3|2026-12-17|football",
+      "day": "2026-12-17",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-17T10:09:46.142Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.5193919999999999,
+      "probability": 0.6008815848311316,
+      "step": 1,
+      "legs": [
+        {
+          "id": "football|uecl-fc-twente-enschede-fc-kairat|2026-12-17T20:00Z|h2h||None|1",
+          "matchId": "uecl-fc-twente-enschede-fc-kairat",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "FC Twente Enschede",
+          "away": "FC Kairat",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "1",
+          "label": "Victoire FC Twente Enschede",
+          "o": 1.14,
+          "p": 0.8569352703660306,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-as-monaco-lincoln-red-imps-fc|2026-12-17T20:00Z|totals||2.5|O2.5",
+          "matchId": "uecl-as-monaco-lincoln-red-imps-fc",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "AS Monaco",
+          "away": "Lincoln Red Imps FC",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.12,
+          "p": 0.8543039123534232,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|uecl-fk-kauno-zalgiris-sc-freiburg|2026-12-17T20:00Z|h2h||None|2",
+          "matchId": "uecl-fk-kauno-zalgiris-sc-freiburg",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "UECL",
+          "home": "FK Kauno Žalgiris",
+          "away": "SC Freiburg",
+          "kickoff": "2026-12-17T20:00Z",
+          "date": "2026-12-17",
+          "code": "2",
+          "label": "Victoire SC Freiburg",
+          "o": 1.19,
+          "p": 0.8207832422586111,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-17T10:09:19Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-17T10:09:15.690870+00:00",
+          "matches": 33,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-17T10:09:15.690870+00:00",
+          "matches": 12,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }
