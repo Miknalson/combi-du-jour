@@ -946,6 +946,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-12-18|football",
+      "day": "2026-12-18",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-18T08:31:15.978Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5738,
+      "probability": 0.5898067417911566,
+      "legs": [
+        {
+          "id": "football|sa-lecce-inter-milan|2026-12-18T19:45Z|h2h||None|2",
+          "matchId": "sa-lecce-inter-milan",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "SA",
+          "home": "Lecce",
+          "away": "Inter Milan",
+          "kickoff": "2026-12-18T19:45Z",
+          "date": "2026-12-18",
+          "code": "2",
+          "label": "Victoire Inter Milan",
+          "o": 1.22,
+          "p": 0.793169722078009,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-18T08:30:50Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|bl-bayern-munich-werder-bremen|2026-12-18T19:30Z|h2h||None|1",
+          "matchId": "bl-bayern-munich-werder-bremen",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "BL",
+          "home": "Bayern Munich",
+          "away": "Werder Bremen",
+          "kickoff": "2026-12-18T19:30Z",
+          "date": "2026-12-18",
+          "code": "1",
+          "label": "Victoire Bayern Munich",
+          "o": 1.29,
+          "p": 0.7436072323158455,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-18T08:30:50Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-18T08:30:48.868308+00:00",
+          "partial": true,
+          "matches": 37
+        }
+      ]
     }
   ]
 }
