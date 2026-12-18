@@ -456,7 +456,7 @@
       "away": "Fenerbahce",
       "league": "TUR",
       "kickoff": "2026-12-18T17:00Z",
-      "generatedAt": "2026-12-18T00:50:14.730015+00:00",
+      "generatedAt": "2026-12-18T02:29:46.669176+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -546,28 +546,28 @@
         "name": "Fenerbahce",
         "form": {
           "matches": 5,
-          "wins": 3,
-          "draws": 2,
+          "wins": 4,
+          "draws": 1,
           "losses": 0,
-          "goalsFor": 13,
+          "goalsFor": 14,
           "goalsAgainst": 5,
-          "ppg": 2.2
+          "ppg": 2.6
         },
         "sequence": [
           "V",
-          "N",
           "V",
           "N",
+          "V",
           "V"
         ],
         "venueForm": {
           "matches": 5,
           "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "goalsFor": 11,
-          "goalsAgainst": 6,
-          "ppg": 1.6
+          "draws": 1,
+          "losses": 2,
+          "goalsFor": 9,
+          "goalsAgainst": 10,
+          "ppg": 1.4
         },
         "competitionForm": {
           "matches": 13,
@@ -580,13 +580,13 @@
         },
         "restHours": 121.0,
         "lastMatchAt": "2026-12-13T16:00Z",
-        "conflictingMatches": 2,
+        "conflictingMatches": 3,
         "sources": [
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-13.json",
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-09.json",
+          "https://www.espn.com/soccer/match/_/gameId/401888223",
           "https://www.espn.com/soccer/match/_/gameId/401915375",
           "https://www.espn.com/soccer/match/_/gameId/401888244",
-          "https://www.espn.com/soccer/match/_/gameId/401888372"
+          "https://www.espn.com/soccer/match/_/gameId/401888372",
+          "https://www.espn.com/soccer/match/_/gameId/401915382"
         ]
       },
       "news": {
@@ -597,7 +597,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-aa2333a8a60bd864",
+          "matchId": "tur-kasimpasa-sk-fenerbahce",
+          "home": "Kasimpasa SK",
+          "away": "Fenerbahce",
+          "league": "TUR",
+          "kickoff": "2026-12-18T17:00Z",
+          "generatedAt": "2026-12-18T00:50:14.730015+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "f930ca6639404c42b645b3706ca3f7ea3fd916d694dc96192f8a7c8334d97ffa",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.15762927467932925,
+            0.16704358323042895,
+            0.6753271420902418
+          ],
+          "source": "market_only",
+          "pick": "2",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              4.4,
+              4.2,
+              1.37
+            ],
+            "asOf": "2026-12-17T10:08:12Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Kasimpasa SK",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 6,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "V",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 1.8
+            },
+            "competitionForm": {
+              "matches": 11,
+              "wins": 5,
+              "draws": 5,
+              "losses": 1,
+              "goalsFor": 16,
+              "goalsAgainst": 11,
+              "ppg": 1.8181818181818181
+            },
+            "restHours": 264.0,
+            "lastMatchAt": "2026-12-07T17:00Z",
+            "conflictingMatches": 4,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401888235",
+              "https://www.espn.com/soccer/match/_/gameId/401888248",
+              "https://www.espn.com/soccer/match/_/gameId/401888269",
+              "https://www.espn.com/soccer/match/_/gameId/401888276",
+              "https://www.espn.com/soccer/match/_/gameId/401888280"
+            ]
+          },
+          "awayForm": {
+            "name": "Fenerbahce",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 13,
+              "goalsAgainst": 5,
+              "ppg": 2.2
+            },
+            "sequence": [
+              "V",
+              "N",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 11,
+              "goalsAgainst": 6,
+              "ppg": 1.6
+            },
+            "competitionForm": {
+              "matches": 13,
+              "wins": 7,
+              "draws": 2,
+              "losses": 4,
+              "goalsFor": 34,
+              "goalsAgainst": 13,
+              "ppg": 1.7692307692307692
+            },
+            "restHours": 121.0,
+            "lastMatchAt": "2026-12-13T16:00Z",
+            "conflictingMatches": 2,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-13.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-09.json",
+              "https://www.espn.com/soccer/match/_/gameId/401915375",
+              "https://www.espn.com/soccer/match/_/gameId/401888244",
+              "https://www.espn.com/soccer/match/_/gameId/401888372"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2026-12-18T17:30:00+00:00|frosinone|lazio": {
       "id": "trend-e8fa3434c1f8a84a",
@@ -1227,7 +1379,7 @@
       "away": "Sheffield United",
       "league": "CHA",
       "kickoff": "2026-12-18T20:00Z",
-      "generatedAt": "2026-12-18T00:50:14.730015+00:00",
+      "generatedAt": "2026-12-18T02:29:46.669176+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -1306,8 +1458,8 @@
         "lastMatchAt": "2026-12-12T12:30Z",
         "conflictingMatches": 0,
         "sources": [
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-12.json",
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-08.json",
+          "https://www.espn.com/soccer/match/_/gameId/401880091",
+          "https://www.espn.com/soccer/match/_/gameId/401880107",
           "https://www.espn.com/soccer/match/_/gameId/401880117",
           "https://www.espn.com/soccer/match/_/gameId/401880127",
           "https://www.espn.com/soccer/match/_/gameId/401880140"
@@ -1353,8 +1505,8 @@
         "lastMatchAt": "2026-12-12T15:00Z",
         "conflictingMatches": 0,
         "sources": [
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-12.json",
-          "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-08.json",
+          "https://www.espn.com/soccer/match/_/gameId/401880092",
+          "https://www.espn.com/soccer/match/_/gameId/401880110",
           "https://www.espn.com/soccer/match/_/gameId/401880116",
           "https://www.espn.com/soccer/match/_/gameId/401880130",
           "https://www.espn.com/soccer/match/_/gameId/401880142"
@@ -1368,7 +1520,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-733bae0eedfbff37",
+          "matchId": "cha-west-bromwich-albion-sheffield-united",
+          "home": "West Bromwich Albion",
+          "away": "Sheffield United",
+          "league": "CHA",
+          "kickoff": "2026-12-18T20:00Z",
+          "generatedAt": "2026-12-18T00:50:14.730015+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "f930ca6639404c42b645b3706ca3f7ea3fd916d694dc96192f8a7c8334d97ffa",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.5056653988622796,
+            0.2669313954959219,
+            0.22740320564179847
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.875,
+              3.379,
+              3.917
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "West Bromwich Albion",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "V",
+              "V",
+              "V",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 4,
+              "ppg": 2.2
+            },
+            "competitionForm": {
+              "matches": 21,
+              "wins": 11,
+              "draws": 6,
+              "losses": 4,
+              "goalsFor": 32,
+              "goalsAgainst": 20,
+              "ppg": 1.8571428571428572
+            },
+            "restHours": 151.5,
+            "lastMatchAt": "2026-12-12T12:30Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-12.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-08.json",
+              "https://www.espn.com/soccer/match/_/gameId/401880117",
+              "https://www.espn.com/soccer/match/_/gameId/401880127",
+              "https://www.espn.com/soccer/match/_/gameId/401880140"
+            ]
+          },
+          "awayForm": {
+            "name": "Sheffield United",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 4,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 5,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "N",
+              "N",
+              "N",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 7,
+              "ppg": 1.6
+            },
+            "competitionForm": {
+              "matches": 21,
+              "wins": 8,
+              "draws": 8,
+              "losses": 5,
+              "goalsFor": 33,
+              "goalsAgainst": 24,
+              "ppg": 1.5238095238095237
+            },
+            "restHours": 149.0,
+            "lastMatchAt": "2026-12-12T15:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-12.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-08.json",
+              "https://www.espn.com/soccer/match/_/gameId/401880116",
+              "https://www.espn.com/soccer/match/_/gameId/401880130",
+              "https://www.espn.com/soccer/match/_/gameId/401880142"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2026-12-18T21:15:00+00:00|academica|afs": {
       "id": "trend-29e47d53a2b316c5",
@@ -1521,7 +1825,7 @@
       }
     }
   },
-  "updatedAt": "2026-12-18T00:50:14.730015+00:00",
+  "updatedAt": "2026-12-18T02:29:46.669176+00:00",
   "historyMatches": 739,
   "conflictingMatches": 1
 }
