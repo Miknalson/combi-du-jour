@@ -2,6 +2,16 @@
  "date": "2026-12-21",
  "matches": [
   {
+   "id": "tur-trabzonspor-kocaelispor",
+   "league": "TUR",
+   "kickoff": "2026-12-21T18:00Z",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "o1": 1.46,
+   "oX": 4.75,
+   "o2": 6
+  },
+  {
    "id": "rou-univ-craiova-otelul",
    "league": "ROU",
    "kickoff": "2026-12-21T19:00Z",
@@ -107,17 +117,17 @@
    "kickoff": "2026-12-21T20:00Z",
    "home": "Chelsea",
    "away": "Aston Villa",
-   "o1": 1.978,
-   "oX": 3.788,
-   "o2": 3.468,
+   "o1": 2.003,
+   "oX": 3.794,
+   "o2": 3.383,
    "best": {
+    "1": {
+     "odds": 2.1,
+     "book": "Pinnacle"
+    },
     "2": {
      "odds": 3.65,
      "book": "Unibet (NL)"
-    },
-    "1": {
-     "odds": 2.04,
-     "book": "1xBet"
     },
     "X": {
      "odds": 4.03,
@@ -125,48 +135,46 @@
     }
    },
    "books": 21,
-   "referenceAt": "2026-12-18T08:27:24Z",
+   "referenceAt": "2026-12-19T13:22:29Z",
    "ou": {
     "3.0": {
-     "o": 1.883,
-     "u": 1.96
-    },
-    "2.5": {
-     "o": 1.548,
-     "u": 2.373
+     "o": 1.848,
+     "u": 2.007
     },
     "3.5": {
-     "o": 2.341,
-     "u": 1.581
+     "o": 2.301,
+     "u": 1.593
+    },
+    "2.5": {
+     "o": 1.505,
+     "u": 2.59
     }
    },
    "sharp": {
     "book": "Pinnacle",
     "bookKey": "pinnacle",
-    "asOf": "2026-12-18T08:29:07Z",
-    "o1": 2.03,
-    "oX": 3.9,
-    "o2": 3.54,
+    "asOf": "2026-12-19T13:23:44Z",
+    "o1": 2.1,
+    "oX": 3.87,
+    "o2": 3.37,
     "ou": {
      "3.0": {
-      "o": 1.92,
-      "u": 1.97
+      "o": 1.87,
+      "u": 2.03
      }
     }
    },
    "mine": {
-    "book": "Winamax France",
+    "book": "Winamax (FR)",
     "bookKey": "winamax_fr",
-    "asOf": "2026-12-18T08:28:08Z",
-    "o1": 1.9,
+    "asOf": "2026-12-19T13:23:10Z",
+    "o1": 1.94,
     "oX": 3.7,
-    "o2": 3.1,
+    "o2": 3,
     "ou": {}
-   },
-   "leagueTitle": "PL",
-   "gender": "unspecified"
+   }
   }
  ],
- "updatedAt": "2026-12-18T08:30:44.770220+00:00",
- "source": "Winamax France et archives des marchés"
+ "updatedAt": "2026-12-19T13:23:53Z",
+ "source": "The Odds API (moyenne des bookmakers européens)"
 }
