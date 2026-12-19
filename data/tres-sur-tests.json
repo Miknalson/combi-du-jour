@@ -1024,6 +1024,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-12-19|football",
+      "day": "2026-12-19",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-19T11:53:44.007Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5048,
+      "probability": 0.5918159934983568,
+      "legs": [
+        {
+          "id": "football|tur-galatasaray-alanyaspor|2026-12-19T16:00Z|h2h||None|1",
+          "matchId": "tur-galatasaray-alanyaspor",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "Turkey Super League",
+          "home": "Galatasaray",
+          "away": "Alanyaspor",
+          "kickoff": "2026-12-19T16:00Z",
+          "date": "2026-12-19",
+          "code": "1",
+          "label": "Victoire Galatasaray",
+          "o": 1.14,
+          "p": 0.8535649644361313,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:16Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|liga-sevilla-real-racing-club-de-santander|2026-12-19T13:00Z|totals||2.5|O2.5",
+          "matchId": "liga-sevilla-real-racing-club-de-santander",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "LIGA",
+          "home": "Sevilla",
+          "away": "Real Racing Club de Santander",
+          "kickoff": "2026-12-19T13:00Z",
+          "date": "2026-12-19",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.32,
+          "p": 0.6933461636271739,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:13Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-19T11:53:12.009002+00:00",
+          "partial": true,
+          "matches": 34
+        }
+      ]
     }
   ]
 }

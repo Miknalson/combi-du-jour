@@ -851,6 +851,89 @@
           "source": "OddsPapi (Winamax FR)"
         }
       ]
+    },
+    {
+      "id": "reel-v3|2026-12-19|football",
+      "day": "2026-12-19",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-19T11:53:43.948Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.5344000000000002,
+      "probability": 0.614775729648165,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|liga-barcelona-real-sociedad|2026-12-19T20:00Z|h2h||None|1",
+          "matchId": "liga-barcelona-real-sociedad",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "LIGA",
+          "home": "Barcelona",
+          "away": "Real Sociedad",
+          "kickoff": "2026-12-19T20:00Z",
+          "date": "2026-12-19",
+          "code": "1",
+          "label": "Victoire Barcelona",
+          "o": 1.12,
+          "p": 0.875609268079222,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:13Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|pl-bournemouth-coventry-city|2026-12-19T15:00Z|h2h||None|1",
+          "matchId": "pl-bournemouth-coventry-city",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Bournemouth",
+          "away": "Coventry City",
+          "kickoff": "2026-12-19T15:00Z",
+          "date": "2026-12-19",
+          "code": "1",
+          "label": "Victoire Bournemouth",
+          "o": 1.37,
+          "p": 0.7021119488567842,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:13Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-19T11:53:12.009002+00:00",
+          "matches": 36,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-19T11:53:12.009002+00:00",
+          "matches": 25,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }

@@ -862,6 +862,80 @@
           "matches": 35
         }
       ]
+    },
+    {
+      "id": "btts-v1|2026-12-19|football",
+      "day": "2026-12-19",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-19T11:53:44.066Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.6506,
+      "probability": 0.5147181871275707,
+      "legs": [
+        {
+          "id": "football|bl-rb-leipzig-borussia-dortmund|2026-12-19T17:30Z|btts|BTTS_Y",
+          "matchId": "bl-rb-leipzig-borussia-dortmund",
+          "sport": "football",
+          "league": "BL",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "kickoff": "2026-12-19T17:30Z",
+          "date": "2026-12-19",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.26,
+          "p": 0.7344983875265918,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:13Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|cha-bristol-city-cardiff-city|2026-12-19T12:30Z|btts|BTTS_Y",
+          "matchId": "cha-bristol-city-cardiff-city",
+          "sport": "football",
+          "league": "CHA",
+          "home": "Bristol City",
+          "away": "Cardiff City",
+          "kickoff": "2026-12-19T12:30Z",
+          "date": "2026-12-19",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.31,
+          "p": 0.7007751083850212,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-19T11:53:13Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-19T11:53:12.009002+00:00",
+          "matches": 21
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-19T11:53:12.009002+00:00",
+          "matches": 32
+        }
+      ]
     }
   ]
 }

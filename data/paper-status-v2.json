@@ -1,7 +1,11 @@
 {
-  "status": "waiting_for_fresh_quotes",
-  "updatedAt": "2026-12-19T02:20:48.444Z",
-  "availableSports": [],
+  "status": "running",
+  "updatedAt": "2026-12-19T11:53:44.208Z",
+  "availableSports": [
+    "basket",
+    "rugby_xv",
+    "rugby_xiii"
+  ],
   "sourceStatus": [
     {
       "sport": "basket",
@@ -33,7 +37,7 @@
     },
     {
       "sport": "football_us",
-      "status": "quota",
+      "status": "ok",
       "partial": true,
       "matches": 0,
       "femaleMatches": 0
