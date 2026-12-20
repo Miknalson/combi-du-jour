@@ -1102,6 +1102,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-12-20|football",
+      "day": "2026-12-20",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-20T08:27:58.357Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5120000000000002,
+      "probability": 0.6092718582048189,
+      "legs": [
+        {
+          "id": "football|ere-psv-eindhoven-fc-zwolle|2026-12-20T19:00Z|totals||2.5|O2.5",
+          "matchId": "ere-psv-eindhoven-fc-zwolle",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "ERE",
+          "home": "PSV Eindhoven",
+          "away": "FC Zwolle",
+          "kickoff": "2026-12-20T19:00Z",
+          "date": "2026-12-20",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.12,
+          "p": 0.8517443584507898,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-20T08:27:12Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|pl-arsenal-manchester-united|2026-12-20T16:30Z|h2h||None|1",
+          "matchId": "pl-arsenal-manchester-united",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Arsenal",
+          "away": "Manchester United",
+          "kickoff": "2026-12-20T16:30Z",
+          "date": "2026-12-20",
+          "code": "1",
+          "label": "Victoire Arsenal",
+          "o": 1.35,
+          "p": 0.7153224464122119,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-20T08:27:12Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-20T08:27:11.018224+00:00",
+          "partial": true,
+          "matches": 32
+        }
+      ]
     }
   ]
 }

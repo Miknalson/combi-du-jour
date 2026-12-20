@@ -937,6 +937,80 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "btts-v1|2026-12-20|football",
+      "day": "2026-12-20",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-20T08:27:58.448Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.677,
+      "probability": 0.5000989696229253,
+      "legs": [
+        {
+          "id": "football|ere-feyenoord-fc-twente-enschede|2026-12-20T13:30Z|btts|BTTS_Y",
+          "matchId": "ere-feyenoord-fc-twente-enschede",
+          "sport": "football",
+          "league": "ERE",
+          "home": "Feyenoord",
+          "away": "FC Twente Enschede",
+          "kickoff": "2026-12-20T13:30Z",
+          "date": "2026-12-20",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.29,
+          "p": 0.7093569086037383,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-20T08:27:12Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|ere-sc-cambuur-groningen|2026-12-20T13:30Z|btts|BTTS_Y",
+          "matchId": "ere-sc-cambuur-groningen",
+          "sport": "football",
+          "league": "ERE",
+          "home": "SC Cambuur",
+          "away": "Groningen",
+          "kickoff": "2026-12-20T13:30Z",
+          "date": "2026-12-20",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.3,
+          "p": 0.7050033115308547,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-20T08:27:12Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-20T08:27:11.018224+00:00",
+          "matches": 25
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-20T08:27:11.018224+00:00",
+          "matches": 30
+        }
+      ]
     }
   ]
 }
