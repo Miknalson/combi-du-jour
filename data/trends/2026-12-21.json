@@ -616,7 +616,7 @@
       "away": "CD Eldense",
       "league": "LIGA2",
       "kickoff": "2026-12-21T19:30Z",
-      "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+      "generatedAt": "2026-12-21T06:02:29.853510+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -626,12 +626,12 @@
       "historyHash": "9eaaf8eaef9bfdb6c738ed355d6c037745870a5687462429fefae021906dc321",
       "probabilities": null,
       "marketProbabilities": [
-        0.3314211044787034,
-        0.26222113371863726,
-        0.40635776180265926
+        0.37359889518420125,
+        0.26175687233242767,
+        0.36464423248337113
       ],
-      "source": "calendar_only",
-      "pick": "2",
+      "source": "market_only",
+      "pick": "1",
       "relativeFavourite": true,
       "reasons": [
         "Championnat hors étude",
@@ -642,18 +642,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          2.724,
-          3.369,
-          2.264
+          2.35,
+          3.2,
+          2.4
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2026-12-21T06:01:13Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Celta Fortuna",
@@ -908,6 +914,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-9a91d1e6209a0ed3",
+          "matchId": "liga2-celta-fortuna-cd-eldense",
+          "home": "Celta Fortuna",
+          "away": "CD Eldense",
+          "league": "LIGA2",
+          "kickoff": "2026-12-21T19:30Z",
+          "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "9eaaf8eaef9bfdb6c738ed355d6c037745870a5687462429fefae021906dc321",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.3314211044787034,
+            0.26222113371863726,
+            0.40635776180265926
+          ],
+          "source": "calendar_only",
+          "pick": "2",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              2.724,
+              3.369,
+              2.264
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Celta Fortuna",
+            "form": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 2,
+              "losses": 3,
+              "goalsFor": 3,
+              "goalsAgainst": 6,
+              "ppg": 0.4
+            },
+            "sequence": [
+              "D",
+              "D",
+              "N",
+              "D",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 6,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 17,
+              "wins": 3,
+              "draws": 6,
+              "losses": 8,
+              "goalsFor": 21,
+              "goalsAgainst": 29,
+              "ppg": 0.8823529411764706
+            },
+            "restHours": 215.5,
+            "lastMatchAt": "2026-12-12T20:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401883301",
+              "https://www.espn.com/soccer/match/_/gameId/401883302",
+              "https://www.espn.com/soccer/match/_/gameId/401883304",
+              "https://www.espn.com/soccer/match/_/gameId/401883305",
+              "https://www.espn.com/soccer/match/_/gameId/401883306"
+            ]
+          },
+          "awayForm": {
+            "name": "CD Eldense",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 6,
+              "goalsAgainst": 9,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "D",
+              "V",
+              "D",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 2,
+              "goalsAgainst": 7,
+              "ppg": 0.8
+            },
+            "competitionForm": {
+              "matches": 18,
+              "wins": 6,
+              "draws": 3,
+              "losses": 9,
+              "goalsFor": 20,
+              "goalsAgainst": 26,
+              "ppg": 1.1666666666666667
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-14T19:30Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401882289",
+              "https://www.espn.com/soccer/match/_/gameId/401883095",
+              "https://www.espn.com/soccer/match/_/gameId/401936433",
+              "https://www.espn.com/soccer/match/_/gameId/401882296",
+              "https://www.espn.com/soccer/match/_/gameId/401882301"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -918,7 +1074,7 @@
       "away": "Real Betis",
       "league": "LIGA",
       "kickoff": "2026-12-21T20:00Z",
-      "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+      "generatedAt": "2026-12-21T06:02:29.853510+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -932,9 +1088,9 @@
         0.3299993361816697
       ],
       "marketProbabilities": [
-        0.5072559828186411,
-        0.23664814262283776,
-        0.2560958745585212
+        0.5084409611242225,
+        0.23426107943383545,
+        0.25729795944194206
       ],
       "source": "sporting_model",
       "pick": "1",
@@ -943,18 +1099,22 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Real Betis : historique contradictoire ou ambigu",
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ]
       },
       "quote": {
         "prices": [
           1.84,
-          3.65,
+          3.7,
           3.4
         ],
-        "asOf": "2026-12-20T08:26:09Z",
+        "asOf": "2026-12-21T06:02:09Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": false
+        "fresh": true
       },
       "features": [
         1.0,
@@ -1224,6 +1384,163 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-435e40adadbb86fd",
+          "matchId": "liga-athletic-bilbao-real-betis",
+          "home": "Athletic Bilbao",
+          "away": "Real Betis",
+          "league": "LIGA",
+          "kickoff": "2026-12-21T20:00Z",
+          "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "9eaaf8eaef9bfdb6c738ed355d6c037745870a5687462429fefae021906dc321",
+          "probabilities": [
+            0.42469716468676777,
+            0.2453034991315625,
+            0.3299993361816697
+          ],
+          "marketProbabilities": [
+            0.5072559828186411,
+            0.23664814262283776,
+            0.2560958745585212
+          ],
+          "source": "sporting_model",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.84,
+              3.65,
+              3.4
+            ],
+            "asOf": "2026-12-20T08:26:09Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": false
+          },
+          "features": [
+            1.0,
+            -0.07509728949778322,
+            0.06829480114603699,
+            0.0,
+            0.025000000000000005,
+            -0.05268025782891317
+          ],
+          "homeForm": {
+            "name": "Athletic Bilbao",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 7,
+              "ppg": 1.2
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 4,
+              "wins": 2,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 3,
+              "ppg": 1.75
+            },
+            "competitionForm": {
+              "matches": 7,
+              "wins": 3,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 13,
+              "goalsAgainst": 8,
+              "ppg": 1.7142857142857142
+            },
+            "restHours": 196.75,
+            "lastMatchAt": "2026-12-13T15:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-13.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-06.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-28.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-20.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-07.json"
+            ]
+          },
+          "awayForm": {
+            "name": "Real Betis",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 12,
+              "goalsAgainst": 7,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 15,
+              "goalsAgainst": 7,
+              "ppg": 2.6
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 9,
+              "draws": 3,
+              "losses": 3,
+              "goalsFor": 27,
+              "goalsAgainst": 22,
+              "ppg": 2.0
+            },
+            "restHours": 146.0,
+            "lastMatchAt": "2026-12-15T18:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401938071",
+              "https://www.espn.com/soccer/match/_/gameId/401915283",
+              "https://www.espn.com/soccer/match/_/gameId/401882784",
+              "https://www.espn.com/soccer/match/_/gameId/401936406",
+              "https://www.espn.com/soccer/match/_/gameId/401882796"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1234,7 +1551,7 @@
       "away": "Aston Villa",
       "league": "PL",
       "kickoff": "2026-12-21T20:00Z",
-      "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+      "generatedAt": "2026-12-21T06:02:29.853510+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -1248,9 +1565,9 @@
         0.3654413019228611
       ],
       "marketProbabilities": [
-        0.4778954243781747,
-        0.2450199953364711,
-        0.27708458028535426
+        0.4677183377357538,
+        0.23177084686254262,
+        0.30051081540170366
       ],
       "source": "sporting_model",
       "pick": "1",
@@ -1259,18 +1576,21 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Actualité non vérifiée depuis moins de 24 h ou alerte sur les absences/rotations",
+          "Actualité non vérifiée pour cette sélection précise"
+        ]
       },
       "quote": {
         "prices": [
-          2.013,
-          3.791,
-          3.374
+          1.96,
+          3.65,
+          2.9
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2026-12-21T06:02:09Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "features": [
         1.0,
@@ -1540,11 +1860,168 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-6240f3d5bd098130",
+          "matchId": "pl-chelsea-aston-villa",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "league": "PL",
+          "kickoff": "2026-12-21T20:00Z",
+          "generatedAt": "2026-12-21T02:21:17.051942+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "9eaaf8eaef9bfdb6c738ed355d6c037745870a5687462429fefae021906dc321",
+          "probabilities": [
+            0.42607636984764224,
+            0.20848232822949664,
+            0.3654413019228611
+          ],
+          "marketProbabilities": [
+            0.4778954243781747,
+            0.2450199953364711,
+            0.27708458028535426
+          ],
+          "source": "sporting_model",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              2.013,
+              3.791,
+              3.374
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "features": [
+            1.0,
+            -0.0320712121828268,
+            -0.15364692170798377,
+            -0.13333333333333333,
+            -0.13333333333333333,
+            0.05268025782891317
+          ],
+          "homeForm": {
+            "name": "Chelsea",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 14,
+              "goalsAgainst": 7,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 2.4
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 7,
+              "draws": 2,
+              "losses": 6,
+              "goalsFor": 30,
+              "goalsAgainst": 27,
+              "ppg": 1.5333333333333334
+            },
+            "restHours": 119.0,
+            "lastMatchAt": "2026-12-16T21:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-16.json",
+              "https://www.espn.com/soccer/match/_/gameId/401878742",
+              "https://www.espn.com/soccer/match/_/gameId/401879213",
+              "https://www.espn.com/soccer/match/_/gameId/401879222",
+              "https://www.espn.com/soccer/match/_/gameId/401879225"
+            ]
+          },
+          "awayForm": {
+            "name": "Aston Villa",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 14,
+              "goalsAgainst": 7,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "N",
+              "V",
+              "N",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 12,
+              "goalsAgainst": 10,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 5,
+              "draws": 7,
+              "losses": 3,
+              "goalsFor": 27,
+              "goalsAgainst": 23,
+              "ppg": 1.4666666666666666
+            },
+            "restHours": 195.5,
+            "lastMatchAt": "2026-12-13T16:30Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879208",
+              "https://www.espn.com/soccer/match/_/gameId/401915286",
+              "https://www.espn.com/soccer/match/_/gameId/401879215",
+              "https://www.espn.com/soccer/match/_/gameId/401878751",
+              "https://www.espn.com/soccer/match/_/gameId/401878752"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     }
   },
-  "updatedAt": "2026-12-21T02:21:17.051942+00:00",
+  "updatedAt": "2026-12-21T06:02:29.853510+00:00",
   "historyMatches": 784,
   "conflictingMatches": 1
 }

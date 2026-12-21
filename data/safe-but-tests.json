@@ -1012,6 +1012,80 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "btts-v1|2026-12-21|football",
+      "day": "2026-12-21",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-21T06:02:26.986Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 2.0423999999999998,
+      "probability": 0.3915186698376507,
+      "legs": [
+        {
+          "id": "football|pl-chelsea-aston-villa|2026-12-21T20:00Z|btts|BTTS_Y",
+          "matchId": "pl-chelsea-aston-villa",
+          "sport": "football",
+          "league": "PL",
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "kickoff": "2026-12-21T20:00Z",
+          "date": "2026-12-21",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.38,
+          "p": 0.6551639588124912,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-21T06:02:09Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|liga-athletic-bilbao-real-betis|2026-12-21T20:00Z|btts|BTTS_Y",
+          "matchId": "liga-athletic-bilbao-real-betis",
+          "sport": "football",
+          "league": "LIGA",
+          "home": "Athletic Bilbao",
+          "away": "Real Betis",
+          "kickoff": "2026-12-21T20:00Z",
+          "date": "2026-12-21",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.48,
+          "p": 0.5975888395132307,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-21T06:02:09Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-21T06:02:07.154075+00:00",
+          "matches": 2
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-21T06:02:07.154075+00:00",
+          "matches": 3
+        }
+      ]
     }
   ]
 }
