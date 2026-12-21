@@ -3,6 +3,16 @@
 const fs=require('node:fs'),path=require('node:path'),T=require('../basket-tennis-engine');
 const root=path.resolve(__dirname,'..'),file=path.join(root,'data/basket-tennis-tests.json'),now=Number(process.env.BASKET_TENNIS_NOW)||Date.now();
 function read(f,fallback){try{return JSON.parse(fs.readFileSync(f,'utf8'));}catch(e){return fallback;}}
+// ESPN ne couvre que la NBA et le tennis ATP/WTA : une sélection d'une autre ligue (Eurocup, championnats féminins…)
+// n'est jamais annulée faute de résultat, elle attend un règlement à la main.
+function espnCovered(l){return l.sport==='tennis'||/\bNBA\b/i.test(l.league||'')&&!/\bWNBA\b/i.test(l.league||'');}
+function settleV2(record,list,now){if(!record||record.status!=='pending'||!T.rules.sports.includes(record.sport))return record;
+ const r=JSON.parse(JSON.stringify(record));let changed=false;
+ r.legs.forEach(l=>{if(l.result)return;let res=T.legResult(l,list);if(!res&&espnCovered(l)&&now-Date.parse(l.kickoff)>T.rules.voidAfterHours*3600000)res='void';if(res){l.result=res;changed=true;}});
+ if(!changed)return record;
+ if(r.legs.some(l=>l.result==='lost'))r.status='lost';
+ else if(r.legs.every(l=>l.result)){const won=r.legs.filter(l=>l.result==='won');if(!won.length)r.status='void';else{r.status='won';if(won.length<r.legs.length){r.originalOdds=r.odds;r.odds=won.reduce((x,l)=>x*l.o,1);}}}
+ if(r.status!=='pending'){r.resultSource='espn';r.settledAt=new Date(now).toISOString();}return r;}
 async function main(){
  let journal=read(file,{schemaVersion:1,manifest:{rules:T.rules,startedAt:new Date(now).toISOString()},records:[]});
  const lines=[];
@@ -20,6 +30,17 @@ async function main(){
  for(const u of urls){try{const res=await fetch(u,{signal:AbortSignal.timeout(20000)});if(res.ok)list.push(...T.games(await res.json()));}catch(e){lines.push('résultats ESPN indisponibles pour une page');}}
  journal.records=journal.records.map(r=>T.settle(r,list,now));
  fs.writeFileSync(file,JSON.stringify(journal,null,2)+'\n');
+ // Tickets Safe basket/tennis du journal multisport (paper-tests-v2.json) : ce journal ne règle que le football,
+ // ils restaient « en attente » pour toujours (vu par Nano le 21/12/2026). On les règle ici avec les mêmes résultats ESPN.
+ const v2file=path.join(root,'data/paper-tests-v2.json'),v2=read(v2file,null);
+ if(v2&&Array.isArray(v2.records)){
+  const open=v2.records.filter(r=>r.status==='pending'&&T.rules.sports.includes(r.sport)&&r.legs.some(l=>!l.result&&now-Date.parse(l.kickoff)>2*3600000));
+  const more=[...new Set(open.flatMap(r=>r.legs.filter(l=>!l.result&&espnCovered(l)).flatMap(T.espnUrls)))].filter(u=>!urls.includes(u)).slice(0,12);
+  for(const u of more){try{const res=await fetch(u,{signal:AbortSignal.timeout(20000)});if(res.ok)list.push(...T.games(await res.json()));}catch(e){}}
+  let n=0;v2.records=v2.records.map(r=>{const s=settleV2(r,list,now);if(s!==r&&s.status!=='pending')n++;return s;});
+  if(n){fs.writeFileSync(v2file,JSON.stringify(v2,null,2)+'\n');lines.push(n+' ticket(s) Safe basket/tennis réglé(s)');}
+  const left=v2.records.filter(r=>r.status==='pending'&&T.rules.sports.includes(r.sport)).length;if(left)lines.push(left+' Safe basket/tennis en attente');
+ }
  console.log('Basket et tennis : '+lines.join(' · ')+(urls.length?' · '+list.length+' rencontres ESPN lues':''));
 }
 main().catch(e=>{console.error('Basket et tennis : '+e.message);process.exitCode=1;});
