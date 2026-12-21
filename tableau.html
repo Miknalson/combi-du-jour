@@ -108,7 +108,7 @@
 <script src="paper-engine.js?v=1"></script>
 <script src="paper-view.js?v=results2"></script>
 <script src="market-audit.js?v=1"></script>
-<script src="bet-results.js?v=2"></script>
+<script src="bet-results.js?v=3"></script>
 <script src="live-scores.js?v=3"></script>
 <script src="model.js"></script>
 <script src="model-view.js"></script>
@@ -305,7 +305,7 @@ function refreshScores(force){
  if(!force&&Date.now()-lastAttempt<15000)return Promise.resolve();
  lastAttempt=Date.now();var button=document.getElementById('refreshScores'),note=document.getElementById('scoresStatus');button.disabled=true;note.textContent='Vérification des résultats…';scoresStatus='loading';
  refreshing=(async function(){
-  var dates=requiredDates(),pair=await Promise.all([Promise.all(dates.map(function(d){return readJson('data/days/'+d+'.json');})),readJson('data/scores-health.json')]),docs=pair[0],source=pair[1];
+  var dates=requiredDates(),pair=await Promise.all([Promise.all(dates.map(function(d){return readJson('data/days/'+d+'.json');})),readJson('data/scores-health.json'),readJson('data/sport-results.json')]),docs=pair[0],source=pair[1];if(pair[2])BetResults.setSportResults(pair[2]);
   var next=Object.assign({},matches),loaded=0;
   docs.forEach(function(doc,i){if(!doc||!Array.isArray(doc.matches))return;loaded++;Object.keys(next).forEach(function(k){if(Number.isFinite(Date.parse(next[k].kickoff))&&new Date(next[k].kickoff).toLocaleDateString('en-CA',{timeZone:TZ})===dates[i])delete next[k];});doc.matches.forEach(function(m){if(m&&m.id&&Number.isFinite(Date.parse(m.kickoff)))next[matchKey(m.id,m.kickoff)]=m;});});
   // Scores en direct (ESPN, gratuit) pour les matchs en cours ou juste terminés : un ticket se règle dès le coup de sifflet final.

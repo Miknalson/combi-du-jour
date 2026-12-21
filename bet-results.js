@@ -35,9 +35,20 @@ function finalScore(match,now){
  if(match.completed===false||match.scoreStatus==='live'||match.scoreScope&&match.scoreScope!=='regulation')return false;
  return match.completed===true||match.scoreStatus==='final'||paris(match.kickoff)<paris(now);
 }
+// Basket / tennis : résultats publiés dans data/sport-results.json (sélections déjà réglées dans les journaux + vainqueurs ESPN NBA/ATP/WTA).
+// Avant le 21/12/2026 ces paris restaient « en attente » pour toujours (Nano).
+var SPORT={legs:{},games:[]};
+function setSportResults(doc){SPORT={legs:doc&&doc.legs&&typeof doc.legs==='object'?doc.legs:{},games:doc&&Array.isArray(doc.games)?doc.games:[]};}
+function otherSport(leg){return !!(leg.sport&&leg.sport!=='football')||/^(basket|tennis)-/.test(String(leg.matchId||''));}
+function lastName(n){var s=String(n||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9, ]/g,' ').replace(/\s+/g,' ').trim();if(s.indexOf(',')>-1){var p=s.split(',');s=(p.slice(1).join(' ')+' '+p[0]).trim();}var w=s.replace(/,/g,' ').split(' ').filter(Boolean);return w[w.length-1]||'';}
+function sameName(a,b){var x=lastName(a),y=lastName(b);return !!x&&x===y;}
+function sportResult(leg){var r=SPORT.legs[leg.matchId+'|'+leg.code];if(r==='won')return {ok:true,score:'✓',reason:null};if(r==='lost')return {ok:false,score:'✗',reason:null};if(r==='void')return {ok:null,reason:'void'};
+ if(!['1','2'].includes(String(leg.code)))return {ok:null,reason:'manual_sport'};var k=Date.parse(leg.kickoff);
+ var g=SPORT.games.find(function(g){var d=Date.parse(g.date);if(Number.isFinite(d)&&Number.isFinite(k)&&Math.abs(d-k)>36*3600000)return false;return Array.isArray(g.names)&&(sameName(leg.home,g.names[0])&&sameName(leg.away,g.names[1])||sameName(leg.home,g.names[1])&&sameName(leg.away,g.names[0]));});
+ if(!g||!g.completed||!(g.winner===0||g.winner===1))return {ok:null,reason:'manual_sport'};var pick=leg.code==='1'?leg.home:leg.away;return {ok:sameName(pick,g.names[g.winner]),score:g.score||'',reason:null};}
 function legResult(leg,matches,now){
  now=now===undefined?Date.now():now;
- if(leg.sport&&leg.sport!=='football')return {ok:null,reason:'manual_sport'};
+ if(otherSport(leg))return sportResult(leg);
  if(!Number.isFinite(Date.parse(leg.kickoff))||Date.parse(leg.kickoff)>=now)return {ok:null,reason:'not_finished'};
  var match=findMatch(leg,matches);if(!match)return {ok:null,reason:'missing_match'};
  if(!/^\d+\s*-\s*\d+$/.test(String(match.score||'')))return {ok:null,reason:'missing_score'};
@@ -53,5 +64,5 @@ function betState(bet,matches,now){
  return results.some(function(r){return r.ok===false;})?'lost':results.every(function(r){return r.ok===true;})?'won':'wait';
 }
 var reasons={manual_sport:'Règlement à renseigner après vérification chez Winamax.',not_finished:'Résultat final attendu.',missing_match:'Rencontre non retrouvée dans les résultats publiés.',missing_score:'Score final pas encore publié.',not_final:'Score final du temps réglementaire non confirmé.',manual_market:'Marché ou remboursement à vérifier chez Winamax.'};
-return {dates:dates,finalScore:finalScore,findMatch:findMatch,settleCode:settleCode,legResult:legResult,betState:betState,reasons:reasons};
+return {setSportResults:setSportResults,dates:dates,finalScore:finalScore,findMatch:findMatch,settleCode:settleCode,legResult:legResult,betState:betState,reasons:reasons};
 });

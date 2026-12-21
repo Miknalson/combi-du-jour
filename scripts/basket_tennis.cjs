@@ -41,6 +41,17 @@ async function main(){
   if(n){fs.writeFileSync(v2file,JSON.stringify(v2,null,2)+'\n');lines.push(n+' ticket(s) Safe basket/tennis réglé(s)');}
   const left=v2.records.filter(r=>r.status==='pending'&&T.rules.sports.includes(r.sport)).length;if(left)lines.push(left+' Safe basket/tennis en attente');
  }
+ // Résultats basket/tennis publiés pour régler les vrais paris enregistrés sur le téléphone (bet-results.js, data/sport-results.json).
+ {const recent=[0,1,2].map(d=>new Date(now-d*86400000).toISOString().slice(0,10).replace(/-/g,''));
+  const extra=recent.flatMap(d=>['basketball/nba','tennis/atp','tennis/wta'].map(p=>'https://site.api.espn.com/apis/site/v2/sports/'+p+'/scoreboard?dates='+d+'&limit=200'));
+  for(const u of extra){try{const res=await fetch(u,{signal:AbortSignal.timeout(20000)});if(res.ok)list.push(...T.games(await res.json()));}catch(e){}}
+  const out=read(path.join(root,'data/sport-results.json'),{legs:{},games:[]}),legs=Object.assign({},out.legs||{});
+  for(const f of ['data/basket-tennis-tests.json','data/paper-tests-v2.json']){const j=read(path.join(root,f),null);
+   for(const r of (j&&j.records)||[])for(const l of r.legs||[])if(l.result&&/^(basket|tennis)$/.test(l.sport||''))legs[l.matchId+'|'+l.code]=l.result;}
+  const seen=new Set(),games=[];
+  for(const g of list.concat(out.games||[])){if(!g.completed||!Array.isArray(g.names))continue;const w=Array.isArray(g.winner)?g.winner.indexOf(true):g.winner;if(!(w===0||w===1))continue;
+   const k=g.names.join('|')+'|'+String(g.date).slice(0,10);if(seen.has(k)||now-Date.parse(g.date)>45*86400000)continue;seen.add(k);games.push({date:g.date,names:g.names,winner:w,completed:true});}
+  fs.writeFileSync(path.join(root,'data/sport-results.json'),JSON.stringify({source:'journaux réglés + ESPN (NBA, ATP, WTA)',legs,games},null,1)+'\n');}
  console.log('Basket et tennis : '+lines.join(' · ')+(urls.length?' · '+list.length+' rencontres ESPN lues':''));
 }
 main().catch(e=>{console.error('Basket et tennis : '+e.message);process.exitCode=1;});
