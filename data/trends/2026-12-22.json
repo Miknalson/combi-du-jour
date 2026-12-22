@@ -766,7 +766,7 @@
       "away": "Académico de Viseu",
       "league": "POR",
       "kickoff": "2026-12-22T18:45Z",
-      "generatedAt": "2026-12-22T11:49:21.408473+00:00",
+      "generatedAt": "2026-12-22T13:52:21.700828+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -792,13 +792,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -809,7 +803,7 @@
         "asOf": "2026-12-22T11:48:27Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Braga",
@@ -913,7 +907,165 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-b8b5fb1d8932e3e5",
+          "matchId": "por-braga-academico-de-viseu",
+          "home": "Braga",
+          "away": "Académico de Viseu",
+          "league": "POR",
+          "kickoff": "2026-12-22T18:45Z",
+          "generatedAt": "2026-12-22T11:49:21.408473+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "3f9f77bdf73b3d75622d28b87d508cfdb6a0fc2f275246700f52b76028dcb859",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.6842921741551952,
+            0.18630328942543872,
+            0.12940453641936622
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              1.39,
+              4.3,
+              5.9
+            ],
+            "asOf": "2026-12-22T11:48:27Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Braga",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 10,
+              "goalsAgainst": 7,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "V",
+              "N",
+              "V",
+              "D",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 13,
+              "goalsAgainst": 4,
+              "ppg": 2.4
+            },
+            "competitionForm": {
+              "matches": 14,
+              "wins": 6,
+              "draws": 3,
+              "losses": 5,
+              "goalsFor": 19,
+              "goalsAgainst": 17,
+              "ppg": 1.5
+            },
+            "restHours": 190.5,
+            "lastMatchAt": "2026-12-14T20:15Z",
+            "conflictingMatches": 2,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401885368",
+              "https://www.espn.com/soccer/match/_/gameId/401915797",
+              "https://www.espn.com/soccer/match/_/gameId/401885382",
+              "https://www.espn.com/soccer/match/_/gameId/401885391",
+              "https://www.espn.com/soccer/match/_/gameId/401915802"
+            ]
+          },
+          "awayForm": {
+            "name": "Académico de Viseu",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 5,
+              "goalsAgainst": 8,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "V",
+              "D",
+              "D",
+              "D",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 0,
+              "losses": 3,
+              "goalsFor": 4,
+              "goalsAgainst": 5,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 13,
+              "wins": 5,
+              "draws": 3,
+              "losses": 5,
+              "goalsFor": 16,
+              "goalsAgainst": 18,
+              "ppg": 1.3846153846153846
+            },
+            "restHours": 262.5,
+            "lastMatchAt": "2026-12-11T20:15Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401885375",
+              "https://www.espn.com/soccer/match/_/gameId/401885380",
+              "https://www.espn.com/soccer/match/_/gameId/401885393",
+              "https://www.espn.com/soccer/match/_/gameId/401885398",
+              "https://www.espn.com/soccer/match/_/gameId/401885411"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2026-12-22T20:45:00+00:00|sportinglisbon|estoril": {
       "id": "trend-46642752ca2f5834",
@@ -922,7 +1074,7 @@
       "away": "Estoril",
       "league": "POR",
       "kickoff": "2026-12-22T20:45Z",
-      "generatedAt": "2026-12-22T11:49:21.408473+00:00",
+      "generatedAt": "2026-12-22T13:52:21.700828+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
@@ -948,13 +1100,7 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": [
-          "Championnat hors étude",
-          "Moins de 6 résultats sportifs antérieurs par équipe",
-          "Résultats sportifs absents ou vieux de plus de 60 jours",
-          "Moins de 30 résultats antérieurs dans ce championnat",
-          "Contexte absent, après coup ou vieux de plus d’une heure"
-        ]
+        "reasons": []
       },
       "quote": {
         "prices": [
@@ -965,7 +1111,7 @@
         "asOf": "2026-12-22T11:48:27Z",
         "source": "winamax_api",
         "label": "Winamax",
-        "fresh": true
+        "fresh": false
       },
       "homeForm": {
         "name": "Sporting Lisbon",
@@ -1069,10 +1215,168 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-46642752ca2f5834",
+          "matchId": "por-sporting-lisbon-estoril",
+          "home": "Sporting Lisbon",
+          "away": "Estoril",
+          "league": "POR",
+          "kickoff": "2026-12-22T20:45Z",
+          "generatedAt": "2026-12-22T11:49:21.408473+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "3f9f77bdf73b3d75622d28b87d508cfdb6a0fc2f275246700f52b76028dcb859",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.8577996333586448,
+            0.08766411185511096,
+            0.05453625478624431
+          ],
+          "source": "market_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": [
+              "Championnat hors étude",
+              "Moins de 6 résultats sportifs antérieurs par équipe",
+              "Résultats sportifs absents ou vieux de plus de 60 jours",
+              "Moins de 30 résultats antérieurs dans ce championnat",
+              "Contexte absent, après coup ou vieux de plus d’une heure"
+            ]
+          },
+          "quote": {
+            "prices": [
+              1.14,
+              8.0,
+              12.0
+            ],
+            "asOf": "2026-12-22T11:48:27Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": true
+          },
+          "homeForm": {
+            "name": "Sporting Lisbon",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 6,
+              "ppg": 1.6
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 4,
+              "wins": 2,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 6,
+              "ppg": 1.75
+            },
+            "competitionForm": {
+              "matches": 6,
+              "wins": 4,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 11,
+              "goalsAgainst": 6,
+              "ppg": 2.0
+            },
+            "restHours": 240.25,
+            "lastMatchAt": "2026-12-12T20:30Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-12.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-08.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-04.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-29.json",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-11-25.json"
+            ]
+          },
+          "awayForm": {
+            "name": "Estoril",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 0,
+              "losses": 4,
+              "goalsFor": 6,
+              "goalsAgainst": 14,
+              "ppg": 0.6
+            },
+            "sequence": [
+              "D",
+              "D",
+              "D",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 0,
+              "losses": 5,
+              "goalsFor": 3,
+              "goalsAgainst": 13,
+              "ppg": 0.0
+            },
+            "competitionForm": {
+              "matches": 12,
+              "wins": 1,
+              "draws": 2,
+              "losses": 9,
+              "goalsFor": 8,
+              "goalsAgainst": 23,
+              "ppg": 0.4166666666666667
+            },
+            "restHours": 245.25,
+            "lastMatchAt": "2026-12-12T15:30Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401885373",
+              "https://www.espn.com/soccer/match/_/gameId/401885390",
+              "https://www.espn.com/soccer/match/_/gameId/401931806",
+              "https://www.espn.com/soccer/match/_/gameId/401885404",
+              "https://www.espn.com/soccer/match/_/gameId/401885418"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-22T11:49:21.408473+00:00",
+  "updatedAt": "2026-12-22T13:52:21.700828+00:00",
   "historyMatches": 787,
   "conflictingMatches": 1
 }
