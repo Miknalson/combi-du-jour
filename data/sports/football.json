@@ -1,7 +1,7 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-21T08:08:16.750603+00:00",
+  "updatedAt": "2026-12-22T11:48:55.919610+00:00",
   "status": "ok",
   "matches": [
     {
@@ -219,6 +219,114 @@
       "o1": 1.96,
       "oX": 3.65,
       "o2": 2.9
+    },
+    {
+      "id": "football-a93e4f2c350026246c0a25c01fc0ee76",
+      "eventId": "a93e4f2c350026246c0a25c01fc0ee76",
+      "sport": "football",
+      "sportKey": "soccer_portugal_primeira_liga",
+      "leagueCode": "POR",
+      "league": "POR",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "kickoff": "2026-12-22T18:45:00Z",
+      "asOf": "2026-12-22T11:48:27Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-22T11:48:27Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Braga",
+              "odds": 1.39,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Académico de Viseu",
+              "odds": 5.9,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.3,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 1.39,
+      "o2": 5.9,
+      "oX": 4.3
+    },
+    {
+      "id": "football-4f1841a9aef77583f8479fb1c91b014b",
+      "eventId": "4f1841a9aef77583f8479fb1c91b014b",
+      "sport": "football",
+      "sportKey": "soccer_portugal_primeira_liga",
+      "leagueCode": "POR",
+      "league": "POR",
+      "home": "Sporting Lisbon",
+      "away": "Estoril",
+      "kickoff": "2026-12-22T20:45:00Z",
+      "asOf": "2026-12-22T11:48:27Z",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "market": "h2h",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-22T11:48:27Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Sporting Lisbon",
+              "odds": 1.14,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Estoril",
+              "odds": 12.0,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 8.0,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "gender": "unspecified",
+      "o1": 1.14,
+      "o2": 12.0,
+      "oX": 8.0
     }
   ],
   "leaguesQueried": 1,
@@ -642,5 +750,5 @@
   "winnersSource": "The Odds API + OddsPapi (Winamax FR)",
   "ingestionVersion": "football-paired-markets-v1",
   "collectionDeferred": "quota",
-  "lastAttemptAt": "2026-12-20T08:27:10.934253+00:00"
+  "lastAttemptAt": "2026-12-22T11:48:59.874988+00:00"
 }

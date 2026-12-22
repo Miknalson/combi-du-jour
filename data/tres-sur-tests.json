@@ -1207,6 +1207,82 @@
           "matches": 3
         }
       ]
+    },
+    {
+      "id": "tres-sur-v2|2026-12-22|football",
+      "day": "2026-12-22",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-22T11:49:19.531Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.5845999999999998,
+      "probability": 0.5869855761005162,
+      "legs": [
+        {
+          "id": "football|football-4f1841a9aef77583f8479fb1c91b014b|2026-12-22T20:45:00Z|h2h||None|1",
+          "matchId": "football-4f1841a9aef77583f8479fb1c91b014b",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "POR",
+          "home": "Sporting Lisbon",
+          "away": "Estoril",
+          "kickoff": "2026-12-22T20:45:00Z",
+          "date": "2026-12-22",
+          "code": "1",
+          "label": "Victoire Sporting Lisbon",
+          "o": 1.14,
+          "p": 0.8577996333586446,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-22T11:48:27Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|football-a93e4f2c350026246c0a25c01fc0ee76|2026-12-22T18:45:00Z|h2h||None|1",
+          "matchId": "football-a93e4f2c350026246c0a25c01fc0ee76",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "POR",
+          "home": "Braga",
+          "away": "Académico de Viseu",
+          "kickoff": "2026-12-22T18:45:00Z",
+          "date": "2026-12-22",
+          "code": "1",
+          "label": "Victoire Braga",
+          "o": 1.39,
+          "p": 0.6842921741551952,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-22T11:48:27Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-22T11:48:55.919610+00:00",
+          "partial": true,
+          "matches": 5
+        }
+      ]
     }
   ]
 }
