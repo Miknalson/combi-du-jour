@@ -1,8 +1,71 @@
 {
-  "updatedAt": "2026-12-22T15:16:56.571849+00:00",
-  "stage": "provider",
-  "status": "ok",
-  "competitions": 188,
-  "creditsRemaining": 27,
-  "message": "Connexion au fournisseur de cotes disponible."
+  "updatedAt": "2026-12-23T13:35:14.352829+00:00",
+  "stage": "collection",
+  "sports": [
+    {
+      "sport": "football",
+      "status": "quota",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": true
+    },
+    {
+      "sport": "basket",
+      "status": "ok",
+      "matches": 37,
+      "updatedAt": "2026-12-23T10:14:39.447300+00:00",
+      "partial": true
+    },
+    {
+      "sport": "tennis",
+      "status": "inactive",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": false
+    },
+    {
+      "sport": "rugby_xv",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": false
+    },
+    {
+      "sport": "rugby_xiii",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": false
+    },
+    {
+      "sport": "football_us",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": true
+    },
+    {
+      "sport": "hockey",
+      "status": "ok",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": true
+    },
+    {
+      "sport": "volley",
+      "status": "unsupported",
+      "matches": 0,
+      "updatedAt": "2026-12-23T13:35:08.725205+00:00",
+      "partial": false
+    }
+  ],
+  "requestCredits": {
+    "catalog": 0,
+    "calendar": 0,
+    "prices": 2
+  },
+  "deferredMarketInventories": 2,
+  "creditsRemaining": 25,
+  "status": "partial",
+  "message": "Collecte partielle : certains sports ou compétitions n’ont pas de cotes disponibles dans le budget de requêtes."
 }
