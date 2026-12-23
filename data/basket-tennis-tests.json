@@ -1579,6 +1579,58 @@
           "matches": 22
         }
       ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-23|basket",
+      "day": "2026-12-23",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-23T10:14:54.593Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.6379213858088062,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720052|2026-12-24T03:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273720052",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Los Angeles Lakers",
+          "away": "Denver Nuggets",
+          "kickoff": "2026-12-24T03:00:00Z",
+          "date": "2026-12-24",
+          "code": "1",
+          "label": "Victoire Los Angeles Lakers",
+          "o": 1.5,
+          "p": 0.6379213858088062,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-23T10:14:43Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 11,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-23T10:14:39.447300+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 37
+        }
+      ]
     }
   ]
 }
