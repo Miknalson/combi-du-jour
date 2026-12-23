@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-23T17:51:51.225093+00:00",
+  "updatedAt": "2026-12-23T22:23:08.952495+00:00",
   "status": "unavailable",
   "source": "ESPN public football scoreboards",
-  "queried": 1,
+  "queried": 2,
   "updatedMatches": 0,
-  "pendingMatches": 1,
+  "pendingMatches": 2,
   "unmatchedFixtures": 0,
   "failures": [
+    {
+      "day": "2026-12-23",
+      "league": "POR2",
+      "type": "http",
+      "httpStatus": 400
+    },
     {
       "day": "2026-12-22",
       "league": "POR2",
