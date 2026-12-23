@@ -153,13 +153,21 @@ function renderBilan(records,m){
   function rate(r){var n=r.won+r.lost;return n?Math.round(100*r.won/n)+' %':'—';}
   function roi(r){return r.staked?(r.net>=0?'+':'−')+num(Math.abs(100*r.net/r.staked),1)+' %':'—';}
   function tone(x){return x>0?'bl-won':x<0?'bl-lost':'';}
+  // Réussite attendue = moyenne des chances estimées des tickets réglés (23/12/2026, demande de Nano) :
+  // un ticket de plusieurs matchs est fait pour passer moins souvent, on le compte donc à part des tickets d'un seul match.
+  function blank(){return {won:0,lost:0,wait:0,net:0,staked:0,exp:0,nExp:0};}
+  function addTo(t,x,o){var stake=Number(x.simulatedStake)||0,p=Number(x.probability);
+    if(o.status==='won'){t.won++;t.staked+=stake;t.net+=stake*((Number(o.odds)||x.odds)-1);}
+    else if(o.status==='lost'){t.lost++;t.staked+=stake;t.net-=stake;}
+    else if(o.status==='pending')t.wait++;
+    if((o.status==='won'||o.status==='lost')&&p>0&&p<1){t.exp+=p;t.nExp++;}}
+  function expRate(r){return r.nExp?Math.round(100*r.exp/r.nExp)+' %':'—';}
+  var single=blank(),multi=blank();
   var rows=ORDER.filter(function(k){return records.some(function(r){return r.method===k;});}).map(function(k){
-    var r={k:k,won:0,lost:0,wait:0,net:0,staked:0};
+    var r=blank();r.k=k;
     records.filter(function(x){return x.method===k&&x.status!=='no_pick';}).forEach(function(x){
-      var o=outcome(x,m),stake=Number(x.simulatedStake)||0;
-      if(o.status==='won'){r.won++;r.staked+=stake;r.net+=stake*((Number(o.odds)||x.odds)-1);}
-      else if(o.status==='lost'){r.lost++;r.staked+=stake;r.net-=stake;}
-      else if(o.status==='pending')r.wait++;
+      var o=outcome(x,m),g=x.legs&&x.legs.length>1?multi:single;
+      [r,g].forEach(function(t){addTo(t,x,o);});
     });
     return r;
   });
@@ -170,9 +178,17 @@ function renderBilan(records,m){
     .sort(function(a,b){return b.r.day.localeCompare(a.r.day)||ORDER.indexOf(a.r.method)-ORDER.indexOf(b.r.method);}).slice(0,8);
   bilan.innerHTML='<div class="tt-title"><h2>Bilan</h2><span class="tt-date">Mises fictives placées automatiquement</span></div>'+
     '<div class="bl-kpis"><div><span class="mono bl-won">'+tot.won+'</span><small>gagnés</small></div><div><span class="mono bl-lost">'+tot.lost+'</span><small>perdus</small></div><div><span class="mono">'+rate(tot)+'</span><small>réussite</small></div><div><span class="mono '+tone(tot.net)+'">'+money(tot.net,0)+'</span><small>net fictif</small></div></div>'+
+    '<div class="bl-split">'+[['1 match',single,'Très sûr, Safe, Réel, Tennis…'],['Combinés',multi,'2 matchs ou plus : faits pour passer moins souvent']].map(function(g){var r=g[1];
+      return '<article class="bl-group"><strong>'+g[0]+'</strong><small>'+g[2]+'</small>'+
+      '<dl><div><dt>Gagné</dt><dd class="mono">'+r.won+' / '+(r.won+r.lost)+'</dd></div>'+
+      '<div><dt>Net fictif</dt><dd class="mono '+tone(r.net)+'">'+money(r.net,0)+'</dd></div>'+
+      '<div><dt>Réussite</dt><dd class="mono">'+rate(r)+'</dd></div>'+
+      '<div><dt>Attendue</dt><dd class="mono">'+expRate(r)+'</dd></div></dl></article>';}).join('')+'</div>'+
+    '<p class="tt-empty">« Attendue » = moyenne des chances annoncées par l’appli pour ces tickets. Si la réussite est proche de l’attendue, les probabilités sont justes ; un petit écart sur peu de tickets reste normal.</p>'+
     '<div class="bl-types">'+rows.map(function(r){return '<article class="bl-type '+KINDS[r.k].tone+'"><strong>'+esc(KINDS[r.k].name)+'</strong>'+
       '<dl><div><dt>Gagné</dt><dd class="mono">'+r.won+' fois sur '+(r.won+r.lost)+(r.wait?' <small>· '+r.wait+' en cours</small>':'')+'</dd></div>'+
       '<div><dt>Réussite</dt><dd class="mono">'+rate(r)+'</dd></div>'+
+      '<div><dt>Attendue</dt><dd class="mono">'+expRate(r)+'</dd></div>'+
       '<div><dt>Total misé</dt><dd class="mono">'+num(r.staked,0)+' €</dd></div>'+
       '<div><dt>Net fictif</dt><dd class="mono '+tone(r.net)+'">'+money(r.net)+'</dd></div>'+
       '<div><dt>Rentabilité</dt><dd class="mono '+tone(r.net)+'">'+roi(r)+'</dd></div></dl></article>';}).join('')+'</div>'+
