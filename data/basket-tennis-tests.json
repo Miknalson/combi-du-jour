@@ -1591,7 +1591,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5,
@@ -1617,7 +1617,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -1629,6 +1630,37 @@
           "updatedAt": "2026-12-23T10:14:39.447300+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 37
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-24T10:43:04.804Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-24|basket",
+      "day": "2026-12-24",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-24T10:43:04.804Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "candidates": 0,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-24T10:42:56.526272+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 1
         }
       ]
     }
