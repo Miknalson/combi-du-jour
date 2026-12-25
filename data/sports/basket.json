@@ -1,22 +1,22 @@
 {
   "sport": "basket",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-24T10:42:56.526272+00:00",
+  "updatedAt": "2026-12-25T10:50:08.689541+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "basket-oddspapi-id1100152472016962",
+      "id": "basket-oddspapi-id1100023574132012",
       "sport": "basket",
-      "league": "Australia · NBL",
-      "kickoff": "2026-12-25T08:30:00Z",
-      "home": "Sydney Kings",
-      "away": "Illawarra Hawks",
+      "league": "International · Liga ABA",
+      "kickoff": "2026-12-25T15:30:00Z",
+      "home": "Dubai Basketball",
+      "away": "KK Bosna Royal Sarajevo",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-24T10:42:58Z",
+      "asOf": "2026-12-25T10:50:10Z",
       "market": "h2h",
-      "o1": 1.39,
-      "o2": 2.35,
+      "o1": 1.02,
+      "o2": 6.0,
       "markets": [
         {
           "id": "h2h||None",
@@ -26,53 +26,281 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-24T10:42:58Z",
+          "asOf": "2026-12-25T10:50:10Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Sydney Kings",
-              "odds": 1.39,
+              "label": "Victoire Dubai Basketball",
+              "odds": 1.02,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Illawarra Hawks",
-              "odds": 2.35,
+              "label": "Victoire KK Bosna Royal Sarajevo",
+              "odds": 6.0,
               "participant": ""
             }
           ]
         },
         {
-          "id": "totals||189.5",
+          "id": "totals||169.5",
           "family": "totals",
           "key": "totals",
           "unit": "points",
-          "line": 189.5,
+          "line": 169.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-24T10:42:58Z",
+          "asOf": "2026-12-25T10:50:10Z",
           "outcomes": [
             {
-              "code": "totals||189.5|over",
+              "code": "totals||169.5|over",
               "side": "over",
-              "label": "Plus de 189,5 points",
+              "label": "Plus de 169,5 points",
+              "odds": 1.76,
+              "participant": ""
+            },
+            {
+              "code": "totals||169.5|under",
+              "side": "under",
+              "label": "Moins de 169,5 points",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_235",
+      "eventId": "id1100023574132012",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100051973495606",
+      "sport": "basket",
+      "league": "Turkiye · Super Lig",
+      "kickoff": "2026-12-25T16:00:00Z",
+      "home": "Bahcesehir Koleji",
+      "away": "Trabzonspor Basketbol",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-25T10:50:10Z",
+      "market": "h2h",
+      "o1": 1.04,
+      "o2": 5.5,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Bahcesehir Koleji",
+              "odds": 1.04,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Trabzonspor Basketbol",
+              "odds": 5.5,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||174.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 174.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "totals||174.5|over",
+              "side": "over",
+              "label": "Plus de 174,5 points",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "totals||174.5|under",
+              "side": "under",
+              "label": "Moins de 174,5 points",
+              "odds": 1.76,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_519",
+      "eventId": "id1100051973495606",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100022773451932",
+      "sport": "basket",
+      "league": "Germany · BBL",
+      "kickoff": "2026-12-26T14:00:00Z",
+      "home": "Rostock Seawolves",
+      "away": "Basketball Lowen Braunschweig",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-25T10:50:10Z",
+      "market": "h2h",
+      "o1": 1.04,
+      "o2": 5.3,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Rostock Seawolves",
+              "odds": 1.04,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Basketball Lowen Braunschweig",
+              "odds": 5.3,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||174.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 174.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "totals||174.5|over",
+              "side": "over",
+              "label": "Plus de 174,5 points",
               "odds": 1.72,
               "participant": ""
             },
             {
-              "code": "totals||189.5|under",
+              "code": "totals||174.5|under",
               "side": "under",
-              "label": "Moins de 189,5 points",
+              "label": "Moins de 174,5 points",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_227",
+      "eventId": "id1100022773451932",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "basket-oddspapi-id1100022773451948",
+      "sport": "basket",
+      "league": "Germany · BBL",
+      "kickoff": "2026-12-26T15:30:00Z",
+      "home": "Ulm Basketball",
+      "away": "Gladiators Trier",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-25T10:50:10Z",
+      "market": "h2h",
+      "o1": 2.05,
+      "o2": 1.52,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Ulm Basketball",
+              "odds": 2.05,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Gladiators Trier",
+              "odds": 1.52,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||178.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "points",
+          "line": 178.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-25T10:50:10Z",
+          "outcomes": [
+            {
+              "code": "totals||178.5|over",
+              "side": "over",
+              "label": "Plus de 178,5 points",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||178.5|under",
+              "side": "under",
+              "label": "Moins de 178,5 points",
               "odds": 1.74,
               "participant": ""
             }
           ]
         }
       ],
-      "sportKey": "oddspapi_1524",
-      "eventId": "id1100152472016962",
+      "sportKey": "oddspapi_227",
+      "eventId": "id1100022773451948",
       "gender": "unspecified",
       "availableMarkets": [
         "h2h",
@@ -82,8 +310,6 @@
     }
   ],
   "source": "OddsPapi (Winamax FR)",
-  "partial": true,
-  "femaleMatches": 0,
-  "collectionDeferred": "quota",
-  "lastAttemptAt": "2026-12-24T15:05:56.696949+00:00"
+  "partial": false,
+  "femaleMatches": 0
 }

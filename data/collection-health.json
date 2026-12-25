@@ -1,71 +1,20 @@
 {
-  "updatedAt": "2026-12-24T15:05:56.696949+00:00",
-  "stage": "collection",
+  "updatedAt": "2026-12-25T10:50:08.067844+00:00",
+  "stage": "provider",
+  "status": "partial",
+  "competitions": 188,
+  "creditsRemaining": 12,
+  "message": "Collecte football prioritaire : victoires et totaux demandés à Winamax ; les marchés réellement transmis sont affichés.",
+  "requestCredits": {
+    "football_markets": 2
+  },
   "sports": [
     {
       "sport": "football",
-      "status": "quota",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": true
-    },
-    {
-      "sport": "basket",
       "status": "ok",
-      "matches": 1,
-      "updatedAt": "2026-12-24T10:42:56.526272+00:00",
-      "partial": true
-    },
-    {
-      "sport": "tennis",
-      "status": "inactive",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": false
-    },
-    {
-      "sport": "rugby_xv",
-      "status": "ok",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": false
-    },
-    {
-      "sport": "rugby_xiii",
-      "status": "ok",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": false
-    },
-    {
-      "sport": "football_us",
-      "status": "quota",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": true
-    },
-    {
-      "sport": "hockey",
-      "status": "ok",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": true
-    },
-    {
-      "sport": "volley",
-      "status": "unsupported",
-      "matches": 0,
-      "updatedAt": "2026-12-24T15:05:52.326778+00:00",
-      "partial": false
+      "matches": 11,
+      "partial": true,
+      "updatedAt": "2026-12-25T10:50:08.067844+00:00"
     }
-  ],
-  "requestCredits": {
-    "catalog": 0,
-    "calendar": 0,
-    "prices": 1
-  },
-  "deferredMarketInventories": 1,
-  "creditsRemaining": 15,
-  "status": "partial",
-  "message": "Collecte partielle : certains sports ou compétitions n’ont pas de cotes disponibles dans le budget de requêtes."
+  ]
 }
