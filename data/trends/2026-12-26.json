@@ -9708,14 +9708,14 @@
       "away": "Liverpool",
       "league": "PL",
       "kickoff": "2026-12-26T17:30Z",
-      "generatedAt": "2026-12-26T12:50:56.885478+00:00",
+      "generatedAt": "2026-12-26T16:49:47.539231+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "03456b0fd09a18a656a417411b43ee860c624df2e53b105197a4995d9030406a",
+      "historyHash": "f3758e8180a3468f3be4e194b8a9042a8892683088309aadbfe2498c0315c8a5",
       "probabilities": [
         0.456250401069307,
         0.2766563452945622,
@@ -10333,6 +10333,163 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-15272be116161671",
+          "matchId": "pl-hull-city-liverpool",
+          "home": "Hull City",
+          "away": "Liverpool",
+          "league": "PL",
+          "kickoff": "2026-12-26T17:30Z",
+          "generatedAt": "2026-12-26T12:50:56.885478+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "03456b0fd09a18a656a417411b43ee860c624df2e53b105197a4995d9030406a",
+          "probabilities": [
+            0.456250401069307,
+            0.2766563452945622,
+            0.26709325363613085
+          ],
+          "marketProbabilities": [
+            0.15723008622948198,
+            0.16807198006261653,
+            0.6746979337079014
+          ],
+          "source": "sporting_model",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              5.2,
+              4.9,
+              1.42
+            ],
+            "asOf": "2026-12-26T09:43:22Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": false
+          },
+          "features": [
+            1.0,
+            -0.04198420600368138,
+            0.1827308359633666,
+            0.16666666666666666,
+            0.16666666666666666,
+            0.0
+          ],
+          "homeForm": {
+            "name": "Hull City",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 5,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "V",
+              "N",
+              "V",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 4,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 6,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 5,
+              "draws": 6,
+              "losses": 4,
+              "goalsFor": 20,
+              "goalsAgainst": 16,
+              "ppg": 1.4
+            },
+            "restHours": 170.5,
+            "lastMatchAt": "2026-12-19T15:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879199",
+              "https://www.espn.com/soccer/match/_/gameId/401879205",
+              "https://www.espn.com/soccer/match/_/gameId/401879216",
+              "https://www.espn.com/soccer/match/_/gameId/401879220",
+              "https://www.espn.com/soccer/match/_/gameId/401879230"
+            ]
+          },
+          "awayForm": {
+            "name": "Liverpool",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "D",
+              "D",
+              "N",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 8,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 7,
+              "draws": 5,
+              "losses": 3,
+              "goalsFor": 21,
+              "goalsAgainst": 16,
+              "ppg": 1.7333333333333334
+            },
+            "restHours": 168.0,
+            "lastMatchAt": "2026-12-19T17:30Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879200",
+              "https://www.espn.com/soccer/match/_/gameId/401932187",
+              "https://www.espn.com/soccer/match/_/gameId/401878743",
+              "https://www.espn.com/soccer/match/_/gameId/401915369",
+              "https://www.espn.com/soccer/match/_/gameId/401879213"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -10343,14 +10500,14 @@
       "away": "Manchester City",
       "league": "PL",
       "kickoff": "2026-12-26T20:00Z",
-      "generatedAt": "2026-12-26T12:50:56.885478+00:00",
+      "generatedAt": "2026-12-26T16:49:47.539231+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "03456b0fd09a18a656a417411b43ee860c624df2e53b105197a4995d9030406a",
+      "historyHash": "f3758e8180a3468f3be4e194b8a9042a8892683088309aadbfe2498c0315c8a5",
       "probabilities": [
         0.36673969640013754,
         0.2534726943568185,
@@ -10968,11 +11125,168 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-3ecdfd5761276f84",
+          "matchId": "pl-newcastle-united-manchester-city",
+          "home": "Newcastle United",
+          "away": "Manchester City",
+          "league": "PL",
+          "kickoff": "2026-12-26T20:00Z",
+          "generatedAt": "2026-12-26T12:50:56.885478+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "03456b0fd09a18a656a417411b43ee860c624df2e53b105197a4995d9030406a",
+          "probabilities": [
+            0.36673969640013754,
+            0.2534726943568185,
+            0.37978760924304394
+          ],
+          "marketProbabilities": [
+            0.26944143728840375,
+            0.22315168328922405,
+            0.5074068794223723
+          ],
+          "source": "sporting_model",
+          "pick": "2",
+          "relativeFavourite": true,
+          "reasons": [],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              3.25,
+              3.85,
+              1.84
+            ],
+            "asOf": "2026-12-26T09:43:22Z",
+            "source": "winamax_api",
+            "label": "Winamax",
+            "fresh": false
+          },
+          "features": [
+            1.0,
+            -0.0006530787642452651,
+            0.11189309102620343,
+            0.13333333333333333,
+            -0.06666666666666667,
+            0.0
+          ],
+          "homeForm": {
+            "name": "Newcastle United",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 11,
+              "goalsAgainst": 5,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "N",
+              "V",
+              "D",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
+              "ppg": 0.8
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 6,
+              "draws": 4,
+              "losses": 5,
+              "goalsFor": 24,
+              "goalsAgainst": 21,
+              "ppg": 1.4666666666666666
+            },
+            "restHours": 175.5,
+            "lastMatchAt": "2026-12-19T12:30Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879203",
+              "https://www.espn.com/soccer/match/_/gameId/401878744",
+              "https://www.espn.com/soccer/match/_/gameId/401878748",
+              "https://www.espn.com/soccer/match/_/gameId/401879217",
+              "https://www.espn.com/soccer/match/_/gameId/401879232"
+            ]
+          },
+          "awayForm": {
+            "name": "Manchester City",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 14,
+              "goalsAgainst": 6,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "D",
+              "N",
+              "V",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 15,
+              "wins": 9,
+              "draws": 4,
+              "losses": 2,
+              "goalsFor": 32,
+              "goalsAgainst": 20,
+              "ppg": 2.066666666666667
+            },
+            "restHours": 173.0,
+            "lastMatchAt": "2026-12-19T15:00Z",
+            "conflictingMatches": 1,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879199",
+              "https://github.com/Miknalson/combi-du-jour/blob/main/data/days/2026-12-16.json",
+              "https://www.espn.com/soccer/match/_/gameId/401932185",
+              "https://www.espn.com/soccer/match/_/gameId/401878742",
+              "https://www.espn.com/soccer/match/_/gameId/401915285"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     }
   },
-  "updatedAt": "2026-12-26T14:26:53.048271+00:00",
+  "updatedAt": "2026-12-26T16:49:47.539231+00:00",
   "historyMatches": 787,
   "conflictingMatches": 1
 }
