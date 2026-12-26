@@ -1145,6 +1145,80 @@
           "matches": 11
         }
       ]
+    },
+    {
+      "id": "btts-v1|2026-12-26|football",
+      "day": "2026-12-26",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-26T09:43:51.600Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.8471,
+      "probability": 0.4487683323388018,
+      "legs": [
+        {
+          "id": "football|cha-cardiff-city-millwall|2026-12-26T15:00Z|btts|BTTS_Y",
+          "matchId": "cha-cardiff-city-millwall",
+          "sport": "football",
+          "league": "CHA",
+          "home": "Cardiff City",
+          "away": "Millwall",
+          "kickoff": "2026-12-26T15:00Z",
+          "date": "2026-12-26",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.31,
+          "p": 0.7007751083850212,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-26T09:43:22Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|pl-newcastle-united-manchester-city|2026-12-26T20:00Z|btts|BTTS_Y",
+          "matchId": "pl-newcastle-united-manchester-city",
+          "sport": "football",
+          "league": "PL",
+          "home": "Newcastle United",
+          "away": "Manchester City",
+          "kickoff": "2026-12-26T20:00Z",
+          "date": "2026-12-26",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.41,
+          "p": 0.6403885168995452,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-26T09:43:22Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-26T09:43:18.092404+00:00",
+          "matches": 18
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-26T09:43:18.092404+00:00",
+          "matches": 30
+        }
+      ]
     }
   ]
 }

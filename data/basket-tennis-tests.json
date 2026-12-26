@@ -1692,6 +1692,58 @@
           "matches": 4
         }
       ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-26|basket",
+      "day": "2026-12-26",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-26T09:43:56.860Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.56,
+      "probability": 0.602752593502325,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720066|2026-12-27T00:00:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273720066",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Orlando Magic",
+          "away": "Toronto Raptors",
+          "kickoff": "2026-12-27T00:00:00Z",
+          "date": "2026-12-27",
+          "code": "1",
+          "label": "Victoire Orlando Magic",
+          "o": 1.56,
+          "p": 0.602752593502325,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-26T09:43:26Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 7,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-26T09:43:18.092404+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 16
+        }
+      ]
     }
   ]
 }

@@ -6002,6 +6002,82 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-26|safe|basket",
+      "day": "2026-12-26",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-26T09:43:51.736Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.5301,
+      "probability": 0.6033876192484929,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100026273432234|2026-12-26T19:00:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1100026273432234",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "Italy · Serie A",
+          "home": "Virtus Bologna",
+          "away": "Derthona Basket",
+          "kickoff": "2026-12-26T19:00:00Z",
+          "date": "2026-12-26",
+          "code": "1",
+          "label": "Victoire Virtus Bologna",
+          "o": 1.07,
+          "p": 0.9039025482103129,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-26T09:43:26Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013273720058|2026-12-26T18:00:00Z|h2h||None|2",
+          "matchId": "basket-oddspapi-id1100013273720058",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Washington Wizards",
+          "away": "Portland Trail Blazers",
+          "kickoff": "2026-12-26T18:00:00Z",
+          "date": "2026-12-26",
+          "code": "2",
+          "label": "Victoire Portland Trail Blazers",
+          "o": 1.43,
+          "p": 0.6675361414161004,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-26T09:43:26Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-26T09:43:18.092404+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
