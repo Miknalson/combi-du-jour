@@ -6014,7 +6014,7 @@
       "unitStake": 1,
       "simulatedStake": 100,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "odds": 1.5301,
       "probability": 0.6033876192484929,
       "legs": [
@@ -6064,7 +6064,8 @@
           "marketParticipant": "",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -6077,7 +6078,9 @@
           "femaleMatches": 0
         }
       ],
-      "searchLimited": false
+      "searchLimited": false,
+      "resultSource": "espn",
+      "settledAt": "2026-12-26T23:58:22.751Z"
     }
   ]
 }
