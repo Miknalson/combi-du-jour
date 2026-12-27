@@ -1143,6 +1143,65 @@
           "source": "OddsPapi (Winamax FR)"
         }
       ]
+    },
+    {
+      "id": "reel-v3|2026-12-27|football",
+      "day": "2026-12-27",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2026-12-27T08:05:39.766Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.58,
+      "probability": 0.6036334424888004,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|football-35e5fdddd98872b3c4efe4a58ce46563|2026-12-27T14:00:00Z|h2h||None|2",
+          "matchId": "football-35e5fdddd98872b3c4efe4a58ce46563",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "kickoff": "2026-12-27T14:00:00Z",
+          "date": "2026-12-27",
+          "code": "2",
+          "label": "Victoire Chelsea",
+          "o": 1.58,
+          "p": 0.6036334424888004,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-27T08:04:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-27T08:05:17.048688+00:00",
+          "matches": 7,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-27T08:05:17.048688+00:00",
+          "matches": 4,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }
