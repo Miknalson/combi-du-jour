@@ -1759,7 +1759,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5009599999999998,
@@ -1785,7 +1785,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         },
         {
           "id": "basket|basket-oddspapi-id1100013273720078|2026-12-27T23:00:00Z|1",
@@ -1842,7 +1843,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 10
         }
-      ]
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-28T01:37:18.022Z"
     }
   ]
 }
