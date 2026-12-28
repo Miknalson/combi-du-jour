@@ -1846,6 +1846,58 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-28T01:37:18.022Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-28|basket",
+      "day": "2026-12-28",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-28T09:59:48.233Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.52,
+      "probability": 0.6291074526447388,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720100|2026-12-29T00:30:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273720100",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Toronto Raptors",
+          "away": "New Orleans Pelicans",
+          "kickoff": "2026-12-29T00:30:00Z",
+          "date": "2026-12-29",
+          "code": "1",
+          "label": "Victoire Toronto Raptors",
+          "o": 1.52,
+          "p": 0.6291074526447388,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-28T09:59:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 4,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-28T09:59:32.321981+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 6
+        }
+      ]
     }
   ]
 }

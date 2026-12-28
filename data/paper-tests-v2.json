@@ -6108,6 +6108,58 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-28|safe|basket",
+      "day": "2026-12-28",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-28T09:59:47.192Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.56,
+      "probability": 0.602752593502325,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100015674295872|2026-12-28T17:30:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1100015674295872",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "France · LNB Elite",
+          "home": "Elan Chalon",
+          "away": "ASVEL Lyon-Villeurbanne",
+          "kickoff": "2026-12-28T17:30:00Z",
+          "date": "2026-12-28",
+          "code": "1",
+          "label": "Victoire Elan Chalon",
+          "o": 1.56,
+          "p": 0.602752593502325,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-28T09:59:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-28T09:59:32.321981+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }
