@@ -1901,6 +1901,58 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-29T03:58:03.021Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-29|basket",
+      "day": "2026-12-29",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-29T06:02:21.198Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.6,
+      "probability": 0.5509561090978098,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720126|2026-12-30T03:30:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273720126",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Los Angeles Lakers",
+          "away": "Houston Rockets",
+          "kickoff": "2026-12-30T03:30:00Z",
+          "date": "2026-12-30",
+          "code": "2",
+          "label": "Victoire Houston Rockets",
+          "o": 1.6,
+          "p": 0.5509561090978098,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-29T06:01:53Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-29T06:01:47.181153+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 10
+        }
+      ]
     }
   ]
 }

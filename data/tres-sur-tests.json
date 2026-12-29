@@ -1393,6 +1393,58 @@
           "matches": 13
         }
       ]
+    },
+    {
+      "id": "tres-sur-v2|2026-12-29|football",
+      "day": "2026-12-29",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-29T06:02:17.722Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.56,
+      "probability": 0.6097544446079445,
+      "legs": [
+        {
+          "id": "football|pl-everton-manchester-city|2026-12-29T20:15Z|h2h||None|2",
+          "matchId": "pl-everton-manchester-city",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Everton",
+          "away": "Manchester City",
+          "kickoff": "2026-12-29T20:15Z",
+          "date": "2026-12-29",
+          "code": "2",
+          "label": "Victoire Manchester City",
+          "o": 1.56,
+          "p": 0.6097544446079445,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-29T06:01:49Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-29T06:01:47.181153+00:00",
+          "partial": true,
+          "matches": 21
+        }
+      ]
     }
   ]
 }

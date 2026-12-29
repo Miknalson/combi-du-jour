@@ -1278,6 +1278,80 @@
           "matches": 13
         }
       ]
+    },
+    {
+      "id": "btts-v1|2026-12-29|football",
+      "day": "2026-12-29",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2026-12-29T06:02:17.787Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.8339999999999999,
+      "probability": 0.45112119255579186,
+      "legs": [
+        {
+          "id": "football|cha-birmingham-city-cardiff-city|2026-12-29T20:00Z|btts|BTTS_Y",
+          "matchId": "cha-birmingham-city-cardiff-city",
+          "sport": "football",
+          "league": "CHA",
+          "home": "Birmingham City",
+          "away": "Cardiff City",
+          "kickoff": "2026-12-29T20:00Z",
+          "date": "2026-12-29",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.31,
+          "p": 0.7007751083850212,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-29T06:01:49Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|cha-southampton-west-ham-united|2026-12-29T20:15Z|btts|BTTS_Y",
+          "matchId": "cha-southampton-west-ham-united",
+          "sport": "football",
+          "league": "CHA",
+          "home": "Southampton",
+          "away": "West Ham United",
+          "kickoff": "2026-12-29T20:15Z",
+          "date": "2026-12-29",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.4,
+          "p": 0.6437460280166458,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-29T06:01:49Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-29T06:01:47.181153+00:00",
+          "matches": 9
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-29T06:01:47.181153+00:00",
+          "matches": 20
+        }
+      ]
     }
   ]
 }
