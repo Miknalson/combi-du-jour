@@ -1913,7 +1913,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.6,
@@ -1939,7 +1939,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -1951,6 +1952,82 @@
           "updatedAt": "2026-12-29T06:01:47.181153+00:00",
           "source": "OddsPapi (Winamax FR)",
           "matches": 10
+        }
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-30T09:36:40.445Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-30|basket",
+      "day": "2026-12-30",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-30T09:36:40.445Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5312,
+      "probability": 0.6168803718367077,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720132|2026-12-31T01:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273720132",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Chicago Bulls",
+          "away": "Boston Celtics",
+          "kickoff": "2026-12-31T01:00:00Z",
+          "date": "2026-12-31",
+          "code": "2",
+          "label": "Victoire Boston Celtics",
+          "o": 1.16,
+          "p": 0.8418055702344854,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-30T09:36:05Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "basket|basket-oddspapi-id1100013273720130|2026-12-31T00:30:00Z|1",
+          "matchId": "basket-oddspapi-id1100013273720130",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Toronto Raptors",
+          "away": "Washington Wizards",
+          "kickoff": "2026-12-31T00:30:00Z",
+          "date": "2026-12-31",
+          "code": "1",
+          "label": "Victoire Toronto Raptors",
+          "o": 1.32,
+          "p": 0.7328062365575406,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-30T09:36:05Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-30T09:35:57.043439+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 20
         }
       ]
     }

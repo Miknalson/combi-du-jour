@@ -6187,6 +6187,58 @@
         }
       ],
       "searchLimited": false
+    },
+    {
+      "id": "paper-multisport-v4|2026-12-30|safe|basket",
+      "day": "2026-12-30",
+      "method": "safe",
+      "sport": "basket",
+      "version": "safe-multi-v3",
+      "createdAt": "2026-12-30T09:36:32.514Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.52,
+      "probability": 0.625313867668345,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013873263328|2026-12-30T17:30:00Z|h2h||None|1",
+          "matchId": "basket-oddspapi-id1100013873263328",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "International · Euroleague",
+          "home": "Anadolu Efes SK",
+          "away": "FC Barcelona",
+          "kickoff": "2026-12-30T17:30:00Z",
+          "date": "2026-12-30",
+          "code": "1",
+          "label": "Victoire Anadolu Efes SK",
+          "o": 1.52,
+          "p": 0.625313867668345,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-30T09:36:05Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-30T09:35:57.043439+00:00",
+          "partial": false,
+          "femaleMatches": 0
+        }
+      ],
+      "searchLimited": false
     }
   ]
 }

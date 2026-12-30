@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-12-29T15:56:39.255957+00:00",
+  "updatedAt": "2026-12-30T09:35:56.521688+00:00",
   "stage": "provider",
-  "status": "ok",
+  "status": "partial",
   "competitions": 188,
-  "creditsRemaining": 5,
-  "message": "Connexion au fournisseur de cotes disponible."
+  "creditsRemaining": 4,
+  "message": "Collecte football prioritaire : victoires et totaux demandés à Winamax ; les marchés réellement transmis sont affichés.",
+  "requestCredits": {
+    "football_markets": 1
+  },
+  "sports": [
+    {
+      "sport": "football",
+      "status": "ok",
+      "matches": 22,
+      "partial": true,
+      "updatedAt": "2026-12-30T09:35:56.521688+00:00"
+    }
+  ]
 }

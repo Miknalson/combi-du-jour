@@ -1447,6 +1447,58 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2026-12-30|football",
+      "day": "2026-12-30",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2026-12-30T09:36:31.618Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.54,
+      "probability": 0.6211845536735959,
+      "legs": [
+        {
+          "id": "football|football-f75d58e41afc77de7f5e1fbf892a579d|2026-12-30T19:30:00Z|h2h||None|1",
+          "matchId": "football-f75d58e41afc77de7f5e1fbf892a579d",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "PL",
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "kickoff": "2026-12-30T19:30:00Z",
+          "date": "2026-12-30",
+          "code": "1",
+          "label": "Victoire Manchester United",
+          "o": 1.54,
+          "p": 0.6211845536735959,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-30T09:35:42Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2026-12-30T09:35:57.043439+00:00",
+          "partial": true,
+          "matches": 11
+        }
+      ]
     }
   ]
 }
