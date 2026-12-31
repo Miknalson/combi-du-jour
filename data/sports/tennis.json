@@ -1,332 +1,413 @@
 {
   "sport": "tennis",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-30T15:39:15.591477+00:00",
-  "status": "inactive",
-  "matches": [],
-  "leaguesQueried": 0,
-  "leaguesAvailable": 0,
-  "partial": false,
-  "competitions": [
+  "updatedAt": "2026-12-31T14:19:32.274727+00:00",
+  "status": "ok",
+  "matches": [
     {
-      "key": "tennis_atp_aus_open_singles",
-      "title": "ATP Australian Open",
-      "active": false,
-      "gender": "unspecified"
+      "id": "tennis-oddspapi-id1203834177328640",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T02:00:00Z",
+      "home": "Croatia",
+      "away": "Kazakhstan",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 1.45,
+      "o2": 2.4,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Croatia",
+              "odds": 1.45,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Kazakhstan",
+              "odds": 2.4,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177328640",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "key": "tennis_atp_barcelona_open",
-      "title": "ATP Barcelona Open",
-      "active": false,
-      "gender": "unspecified"
+      "id": "tennis-oddspapi-id1203834177329636",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T02:00:00Z",
+      "home": "Prizmic, Dino",
+      "away": "Shevchenko, Aleksandr",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 1.64,
+      "o2": 2.25,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Prizmic, Dino",
+              "odds": 1.64,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Shevchenko, Aleksandr",
+              "odds": 2.25,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||22.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 22.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "totals||22.5|over",
+              "side": "over",
+              "label": "Plus de 22,5 jeux",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "totals||22.5|under",
+              "side": "under",
+              "label": "Moins de 22,5 jeux",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177329636",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "key": "tennis_atp_canadian_open",
-      "title": "ATP Canadian Open",
-      "active": false,
-      "gender": "unspecified"
+      "id": "tennis-oddspapi-id1203834177329758",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T03:10:00Z",
+      "home": "Vekic, Donna",
+      "away": "Putintseva, Yulia",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 2.15,
+      "o2": 1.7,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Vekic, Donna",
+              "odds": 2.15,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Putintseva, Yulia",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||21.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 21.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "totals||21.5|over",
+              "side": "over",
+              "label": "Plus de 21,5 jeux",
+              "odds": 1.62,
+              "participant": ""
+            },
+            {
+              "code": "totals||21.5|under",
+              "side": "under",
+              "label": "Moins de 21,5 jeux",
+              "odds": 1.84,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177329758",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "key": "tennis_atp_china_open",
-      "title": "ATP China Open",
-      "active": false,
-      "gender": "unspecified"
+      "id": "tennis-oddspapi-id1203834177329384",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T09:00:00Z",
+      "home": "Poland",
+      "away": "Switzerland",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 1.43,
+      "o2": 2.5,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Poland",
+              "odds": 1.43,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Switzerland",
+              "odds": 2.5,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177329384",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "key": "tennis_atp_cincinnati_open",
-      "title": "ATP Cincinnati Open",
-      "active": false,
-      "gender": "unspecified"
+      "id": "tennis-oddspapi-id1203834177333376",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T09:00:00Z",
+      "home": "Chwalinska, Maja",
+      "away": "Bencic, Belinda",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 2.45,
+      "o2": 1.54,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Chwalinska, Maja",
+              "odds": 2.45,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Bencic, Belinda",
+              "odds": 1.54,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||21.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 21.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "totals||21.5|over",
+              "side": "over",
+              "label": "Plus de 21,5 jeux",
+              "odds": 1.64,
+              "participant": ""
+            },
+            {
+              "code": "totals||21.5|under",
+              "side": "under",
+              "label": "Moins de 21,5 jeux",
+              "odds": 1.8,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177333376",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     },
     {
-      "key": "tennis_atp_dubai",
-      "title": "ATP Dubai",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_finals",
-      "title": "ATP Finals",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_french_open",
-      "title": "ATP French Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_halle_open",
-      "title": "ATP Halle Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_hamburg_open",
-      "title": "ATP Hamburg Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_indian_wells",
-      "title": "ATP Indian Wells",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_italian_open",
-      "title": "ATP Italian Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_japan_open",
-      "title": "ATP Japan Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_madrid_open",
-      "title": "ATP Madrid Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_miami_open",
-      "title": "ATP Miami Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_monte_carlo_masters",
-      "title": "ATP Monte-Carlo Masters",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_munich",
-      "title": "ATP Munich",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_paris_masters",
-      "title": "ATP Paris Masters",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_qatar_open",
-      "title": "ATP Qatar Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_queens_club_champ",
-      "title": "ATP Queen's Club Championships",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_shanghai_masters",
-      "title": "ATP Shanghai Masters",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_swiss_indoors",
-      "title": "ATP Swiss Indoors Basel",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_us_open",
-      "title": "ATP US Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_vienna_open",
-      "title": "ATP Vienna Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_washington_open",
-      "title": "ATP Washington Open",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_atp_wimbledon",
-      "title": "ATP Wimbledon",
-      "active": false,
-      "gender": "unspecified"
-    },
-    {
-      "key": "tennis_wta_aus_open_singles",
-      "title": "WTA Australian Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_bad_homburg_open",
-      "title": "WTA Bad Homburg Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_canadian_open",
-      "title": "WTA Canadian Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_charleston_open",
-      "title": "WTA Charleston Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_china_open",
-      "title": "WTA China Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_cincinnati_open",
-      "title": "WTA Cincinnati Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_dubai",
-      "title": "WTA Dubai Championships",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_finals",
-      "title": "WTA Finals",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_french_open",
-      "title": "WTA French Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_german_open",
-      "title": "WTA German Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_guadalajara_open",
-      "title": "WTA Guadalajara Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_indian_wells",
-      "title": "WTA Indian Wells",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_italian_open",
-      "title": "WTA Italian Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_madrid_open",
-      "title": "WTA Madrid Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_miami_open",
-      "title": "WTA Miami Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_monterrey_open",
-      "title": "WTA Monterrey Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_ningbo_open",
-      "title": "WTA Ningbo Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_pan_pacific_open",
-      "title": "WTA Pan Pacific Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_qatar_open",
-      "title": "WTA Qatar Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_queens_club_champ",
-      "title": "WTA Queen's Club Championships",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_singapore_open",
-      "title": "WTA Singapore Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_strasbourg",
-      "title": "WTA Internationaux de Strasbourg",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_stuttgart_open",
-      "title": "WTA Stuttgart Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_us_open",
-      "title": "WTA US Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_washington_open",
-      "title": "WTA Washington Open",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_wimbledon",
-      "title": "WTA Wimbledon",
-      "active": false,
-      "gender": "women"
-    },
-    {
-      "key": "tennis_wta_wuhan_open",
-      "title": "WTA Wuhan Open",
-      "active": false,
-      "gender": "women"
+      "id": "tennis-oddspapi-id1203834177333472",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T10:10:00Z",
+      "home": "Hurkacz, Hubert",
+      "away": "Kym, Jerome",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2026-12-31T14:19:38Z",
+      "market": "h2h",
+      "o1": 1.38,
+      "o2": 3.05,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Hurkacz, Hubert",
+              "odds": 1.38,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Kym, Jerome",
+              "odds": 3.05,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||23.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 23.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "outcomes": [
+            {
+              "code": "totals||23.5|over",
+              "side": "over",
+              "label": "Plus de 23,5 jeux",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||23.5|under",
+              "side": "under",
+              "label": "Moins de 23,5 jeux",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177333472",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     }
   ],
-  "winamaxUnavailableLeagues": 0,
+  "source": "OddsPapi (Winamax FR)",
+  "partial": false,
   "femaleMatches": 0
 }

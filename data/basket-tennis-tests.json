@@ -2034,6 +2034,110 @@
       ],
       "resultSource": "espn",
       "settledAt": "2026-12-31T03:44:37.328Z"
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-31|basket",
+      "day": "2026-12-31",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-31T14:19:43.424Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5,
+      "probability": 0.644649937534058,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720150|2026-12-31T23:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273720150",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Sacramento Kings",
+          "away": "Brooklyn Nets",
+          "kickoff": "2026-12-31T23:00:00Z",
+          "date": "2027-01-01",
+          "code": "2",
+          "label": "Victoire Brooklyn Nets",
+          "o": 1.5,
+          "p": 0.644649937534058,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:34Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 9,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2026-12-31T14:19:32.274727+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 10
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2026-12-31|tennis",
+      "day": "2026-12-31",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2026-12-31T14:19:43.424Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.54,
+      "probability": 0.6240946339713822,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1203834177333376|2027-01-01T09:00:00Z|2",
+          "matchId": "tennis-oddspapi-id1203834177333376",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "United Cup",
+          "home": "Chwalinska, Maja",
+          "away": "Bencic, Belinda",
+          "kickoff": "2027-01-01T09:00:00Z",
+          "date": "2027-01-01",
+          "code": "2",
+          "label": "Victoire Bencic, Belinda",
+          "o": 1.54,
+          "p": 0.6240946339713822,
+          "bookKey": "winamax_fr",
+          "asOf": "2026-12-31T14:19:38Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 6,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2026-12-31T14:19:32.274727+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 6
+        }
+      ]
     }
   ]
 }
