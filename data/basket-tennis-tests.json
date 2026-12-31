@@ -1968,7 +1968,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "won",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5312,
@@ -1994,7 +1994,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         },
         {
           "id": "basket|basket-oddspapi-id1100013273720130|2026-12-31T00:30:00Z|1",
@@ -2016,7 +2017,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "won"
         }
       ],
       "executionVerified": false,
@@ -2029,7 +2031,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 20
         }
-      ]
+      ],
+      "resultSource": "espn",
+      "settledAt": "2026-12-31T03:44:37.328Z"
     }
   ]
 }
