@@ -2101,7 +2101,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.54,
@@ -2127,7 +2127,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -2140,7 +2141,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 6
         }
-      ]
+      ],
+      "resultSource": "manual-web",
+      "settledAt": "2027-01-01T19:10:00.000Z"
     },
     {
       "id": "basket-tennis-v1|2027-01-01|basket",
@@ -2182,7 +2185,7 @@
       "unitStake": 1,
       "simulatedStake": 50,
       "currency": "EUR",
-      "status": "pending",
+      "status": "lost",
       "minOdds": 1.5,
       "maxOdds": 2.2,
       "odds": 1.5162,
@@ -2230,7 +2233,8 @@
           "marketFamily": "h2h",
           "est": false,
           "quoteSource": "api",
-          "probabilityMethod": "winamax-power-devig"
+          "probabilityMethod": "winamax-power-devig",
+          "result": "lost"
         }
       ],
       "executionVerified": false,
@@ -2243,7 +2247,9 @@
           "source": "OddsPapi (Winamax FR)",
           "matches": 6
         }
-      ]
+      ],
+      "resultSource": "manual-web",
+      "settledAt": "2027-01-01T19:10:00.000Z"
     }
   ]
 }
