@@ -1,348 +1,22 @@
 {
   "sport": "tennis",
   "bookKey": "winamax_fr",
-  "updatedAt": "2026-12-31T14:19:32.274727+00:00",
+  "updatedAt": "2027-01-01T11:28:40.216194+00:00",
   "status": "ok",
   "matches": [
-    {
-      "id": "tennis-oddspapi-id1203834177328640",
-      "sport": "tennis",
-      "league": "United Cup",
-      "kickoff": "2027-01-01T02:00:00Z",
-      "home": "Croatia",
-      "away": "Kazakhstan",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
-      "market": "h2h",
-      "o1": 1.45,
-      "o2": 2.4,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Croatia",
-              "odds": 1.45,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Kazakhstan",
-              "odds": 2.4,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_38341",
-      "eventId": "id1203834177328640",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "tennis-oddspapi-id1203834177329636",
-      "sport": "tennis",
-      "league": "United Cup",
-      "kickoff": "2027-01-01T02:00:00Z",
-      "home": "Prizmic, Dino",
-      "away": "Shevchenko, Aleksandr",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
-      "market": "h2h",
-      "o1": 1.64,
-      "o2": 2.25,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Prizmic, Dino",
-              "odds": 1.64,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Shevchenko, Aleksandr",
-              "odds": 2.25,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||22.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 22.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "totals||22.5|over",
-              "side": "over",
-              "label": "Plus de 22,5 jeux",
-              "odds": 1.72,
-              "participant": ""
-            },
-            {
-              "code": "totals||22.5|under",
-              "side": "under",
-              "label": "Moins de 22,5 jeux",
-              "odds": 1.74,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_38341",
-      "eventId": "id1203834177329636",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "tennis-oddspapi-id1203834177329758",
-      "sport": "tennis",
-      "league": "United Cup",
-      "kickoff": "2027-01-01T03:10:00Z",
-      "home": "Vekic, Donna",
-      "away": "Putintseva, Yulia",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
-      "market": "h2h",
-      "o1": 2.15,
-      "o2": 1.7,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Vekic, Donna",
-              "odds": 2.15,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Putintseva, Yulia",
-              "odds": 1.7,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||21.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 21.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "totals||21.5|over",
-              "side": "over",
-              "label": "Plus de 21,5 jeux",
-              "odds": 1.62,
-              "participant": ""
-            },
-            {
-              "code": "totals||21.5|under",
-              "side": "under",
-              "label": "Moins de 21,5 jeux",
-              "odds": 1.84,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_38341",
-      "eventId": "id1203834177329758",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "tennis-oddspapi-id1203834177329384",
-      "sport": "tennis",
-      "league": "United Cup",
-      "kickoff": "2027-01-01T09:00:00Z",
-      "home": "Poland",
-      "away": "Switzerland",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
-      "market": "h2h",
-      "o1": 1.43,
-      "o2": 2.5,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Poland",
-              "odds": 1.43,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Switzerland",
-              "odds": 2.5,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_38341",
-      "eventId": "id1203834177329384",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h"
-      ],
-      "uncollectedMarkets": []
-    },
-    {
-      "id": "tennis-oddspapi-id1203834177333376",
-      "sport": "tennis",
-      "league": "United Cup",
-      "kickoff": "2027-01-01T09:00:00Z",
-      "home": "Chwalinska, Maja",
-      "away": "Bencic, Belinda",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
-      "market": "h2h",
-      "o1": 2.45,
-      "o2": 1.54,
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Chwalinska, Maja",
-              "odds": 2.45,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Bencic, Belinda",
-              "odds": 1.54,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||21.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "jeux",
-          "line": 21.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
-          "outcomes": [
-            {
-              "code": "totals||21.5|over",
-              "side": "over",
-              "label": "Plus de 21,5 jeux",
-              "odds": 1.64,
-              "participant": ""
-            },
-            {
-              "code": "totals||21.5|under",
-              "side": "under",
-              "label": "Moins de 21,5 jeux",
-              "odds": 1.8,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "sportKey": "oddspapi_38341",
-      "eventId": "id1203834177333376",
-      "gender": "unspecified",
-      "availableMarkets": [
-        "h2h",
-        "totals"
-      ],
-      "uncollectedMarkets": []
-    },
     {
       "id": "tennis-oddspapi-id1203834177333472",
       "sport": "tennis",
       "league": "United Cup",
-      "kickoff": "2027-01-01T10:10:00Z",
+      "kickoff": "2027-01-01T11:40:00Z",
       "home": "Hurkacz, Hubert",
       "away": "Kym, Jerome",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2026-12-31T14:19:38Z",
+      "asOf": "2027-01-01T11:28:49Z",
       "market": "h2h",
-      "o1": 1.38,
-      "o2": 3.05,
+      "o1": 1.33,
+      "o2": 3.3,
       "markets": [
         {
           "id": "h2h||None",
@@ -352,20 +26,20 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
+          "asOf": "2027-01-01T11:28:49Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
               "label": "Victoire Hurkacz, Hubert",
-              "odds": 1.38,
+              "odds": 1.33,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
               "label": "Victoire Kym, Jerome",
-              "odds": 3.05,
+              "odds": 3.3,
               "participant": ""
             }
           ]
@@ -378,20 +52,20 @@
           "line": 23.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2026-12-31T14:19:38Z",
+          "asOf": "2027-01-01T11:28:49Z",
           "outcomes": [
             {
               "code": "totals||23.5|over",
               "side": "over",
               "label": "Plus de 23,5 jeux",
-              "odds": 1.74,
+              "odds": 1.76,
               "participant": ""
             },
             {
               "code": "totals||23.5|under",
               "side": "under",
               "label": "Moins de 23,5 jeux",
-              "odds": 1.72,
+              "odds": 1.7,
               "participant": ""
             }
           ]
@@ -405,11 +79,362 @@
         "totals"
       ],
       "uncollectedMarkets": []
+    },
+    {
+      "id": "tennis-oddspapi-id1203834177363968",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T23:30:00Z",
+      "home": "France",
+      "away": "Great Britain",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-01T11:28:49Z",
+      "market": "h2h",
+      "o1": 1.95,
+      "o2": 1.75,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire France",
+              "odds": 1.95,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Great Britain",
+              "odds": 1.75,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177363968",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "tennis-oddspapi-id1203834177363970",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-01T23:30:00Z",
+      "home": "Parry, Diane",
+      "away": "Raducanu, Emma",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-01T11:28:49Z",
+      "market": "h2h",
+      "o1": 2.6,
+      "o2": 1.48,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Parry, Diane",
+              "odds": 2.6,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Raducanu, Emma",
+              "odds": 1.48,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "totals||2.5|over",
+              "side": "over",
+              "label": "Plus de 2,5 jeux",
+              "odds": 2.2,
+              "participant": ""
+            },
+            {
+              "code": "totals||2.5|under",
+              "side": "under",
+              "label": "Moins de 2,5 jeux",
+              "odds": 1.4,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177363970",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "tennis-oddspapi-id1203834177331708",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-02T02:00:00Z",
+      "home": "Cocciaretto, Elisabetta",
+      "away": "Tauson, Clara",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-01T11:28:49Z",
+      "market": "h2h",
+      "o1": 2.4,
+      "o2": 1.56,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Cocciaretto, Elisabetta",
+              "odds": 2.4,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Tauson, Clara",
+              "odds": 1.56,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||21.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 21.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "totals||21.5|over",
+              "side": "over",
+              "label": "Plus de 21,5 jeux",
+              "odds": 1.64,
+              "participant": ""
+            },
+            {
+              "code": "totals||21.5|under",
+              "side": "under",
+              "label": "Moins de 21,5 jeux",
+              "odds": 1.82,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177331708",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "tennis-oddspapi-id1203834177363802",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-02T07:40:00Z",
+      "home": "Lehecka, Jiri",
+      "away": "Tsitsipas, Stefanos",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-01T11:28:49Z",
+      "market": "h2h",
+      "o1": 1.54,
+      "o2": 2.4,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Lehecka, Jiri",
+              "odds": 1.54,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Tsitsipas, Stefanos",
+              "odds": 2.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||23.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 23.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "totals||23.5|over",
+              "side": "over",
+              "label": "Plus de 23,5 jeux",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "totals||23.5|under",
+              "side": "under",
+              "label": "Moins de 23,5 jeux",
+              "odds": 1.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177363802",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
+    },
+    {
+      "id": "tennis-oddspapi-id1203834177330482",
+      "sport": "tennis",
+      "league": "United Cup",
+      "kickoff": "2027-01-02T10:10:00Z",
+      "home": "Shelton, Ben",
+      "away": "Shevchenko, Aleksandr",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-01T11:28:49Z",
+      "market": "h2h",
+      "o1": 1.14,
+      "o2": 5.6,
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Shelton, Ben",
+              "odds": 1.14,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Shevchenko, Aleksandr",
+              "odds": 5.6,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||22.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "jeux",
+          "line": 22.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "outcomes": [
+            {
+              "code": "totals||22.5|over",
+              "side": "over",
+              "label": "Plus de 22,5 jeux",
+              "odds": 1.84,
+              "participant": ""
+            },
+            {
+              "code": "totals||22.5|under",
+              "side": "under",
+              "label": "Moins de 22,5 jeux",
+              "odds": 1.62,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "sportKey": "oddspapi_38341",
+      "eventId": "id1203834177330482",
+      "gender": "unspecified",
+      "availableMarkets": [
+        "h2h",
+        "totals"
+      ],
+      "uncollectedMarkets": []
     }
   ],
   "source": "OddsPapi (Winamax FR)",
-  "partial": true,
-  "femaleMatches": 0,
-  "collectionDeferred": "quota",
-  "lastAttemptAt": "2026-12-31T15:42:11.581515+00:00"
+  "partial": false,
+  "femaleMatches": 0
 }

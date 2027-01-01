@@ -1,19 +1,24 @@
 {
-  "status": "waiting_for_fresh_quotes",
-  "updatedAt": "2027-01-01T03:52:08.605Z",
-  "availableSports": [],
+  "status": "running",
+  "updatedAt": "2027-01-01T11:29:06.378Z",
+  "availableSports": [
+    "basket",
+    "tennis",
+    "rugby_xv",
+    "rugby_xiii"
+  ],
   "sourceStatus": [
     {
       "sport": "basket",
       "status": "ok",
-      "partial": true,
-      "matches": 10,
+      "partial": false,
+      "matches": 5,
       "femaleMatches": 0
     },
     {
       "sport": "tennis",
       "status": "ok",
-      "partial": true,
+      "partial": false,
       "matches": 6,
       "femaleMatches": 0
     },
@@ -33,14 +38,14 @@
     },
     {
       "sport": "football_us",
-      "status": "quota",
-      "partial": true,
+      "status": "no_winamax",
+      "partial": false,
       "matches": 0,
       "femaleMatches": 0
     },
     {
       "sport": "hockey",
-      "status": "quota",
+      "status": "ok",
       "partial": true,
       "matches": 0,
       "femaleMatches": 0

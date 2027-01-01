@@ -12,23 +12,23 @@
       "away": "Wolverhampton Wanderers",
       "league": "CHA",
       "kickoff": "2027-01-01T12:30Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.21916823963856094,
-        0.2468403411739959,
-        0.5339914191874431
+        0.2850804078020089,
+        0.2513174173632172,
+        0.4636021748347739
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "2",
-      "relativeFavourite": false,
+      "relativeFavourite": true,
       "reasons": [
         "Championnat hors étude",
         "Moins de 6 résultats sportifs antérieurs par équipe",
@@ -38,18 +38,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          4.008,
-          3.595,
-          1.775
+          3.0,
+          3.35,
+          1.96
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Millwall",
@@ -153,7 +159,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-97821b0a2d5e5ddc",
+          "matchId": "cha-millwall-wolverhampton-wanderers",
+          "home": "Millwall",
+          "away": "Wolverhampton Wanderers",
+          "league": "CHA",
+          "kickoff": "2027-01-01T12:30Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.21916823963856094,
+            0.2468403411739959,
+            0.5339914191874431
+          ],
+          "source": "calendar_only",
+          "pick": "2",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              4.008,
+              3.595,
+              1.775
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Millwall",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 6,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "N",
+              "N",
+              "N",
+              "V",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 7,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 8,
+              "draws": 6,
+              "losses": 10,
+              "goalsFor": 35,
+              "goalsAgainst": 38,
+              "ppg": 1.25
+            },
+            "restHours": 64.75,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879672",
+              "https://www.espn.com/soccer/match/_/gameId/401880074",
+              "https://www.espn.com/soccer/match/_/gameId/401880083",
+              "https://www.espn.com/soccer/match/_/gameId/401880089",
+              "https://www.espn.com/soccer/match/_/gameId/401880110"
+            ]
+          },
+          "awayForm": {
+            "name": "Wolverhampton Wanderers",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 5,
+              "goalsAgainst": 6,
+              "ppg": 1.2
+            },
+            "sequence": [
+              "V",
+              "N",
+              "D",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 3,
+              "goalsAgainst": 4,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 12,
+              "draws": 8,
+              "losses": 4,
+              "goalsFor": 40,
+              "goalsAgainst": 26,
+              "ppg": 1.8333333333333333
+            },
+            "restHours": 64.75,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879668",
+              "https://www.espn.com/soccer/match/_/gameId/401879678",
+              "https://www.espn.com/soccer/match/_/gameId/401880082",
+              "https://www.espn.com/soccer/match/_/gameId/401880089",
+              "https://www.espn.com/soccer/match/_/gameId/401880109"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|birminghamcity|portsmouth": {
       "id": "trend-cf9db4e4fa82d4f6",
@@ -162,21 +320,21 @@
       "away": "Portsmouth",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.5460123475696226,
-        0.25921155450675804,
-        0.1947760979236193
+        0.5660516041732334,
+        0.2366657946340198,
+        0.1972826011927468
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -188,18 +346,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.742,
-          3.45,
-          4.484
+          1.64,
+          3.5,
+          4.1
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Birmingham City",
@@ -303,7 +467,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-cf9db4e4fa82d4f6",
+          "matchId": "cha-birmingham-city-portsmouth",
+          "home": "Birmingham City",
+          "away": "Portsmouth",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.5460123475696226,
+            0.25921155450675804,
+            0.1947760979236193
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.742,
+              3.45,
+              4.484
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Birmingham City",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 9,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "N",
+              "V",
+              "D",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 10,
+              "goalsAgainst": 14,
+              "ppg": 0.8
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 11,
+              "draws": 6,
+              "losses": 7,
+              "goalsFor": 42,
+              "goalsAgainst": 30,
+              "ppg": 1.625
+            },
+            "restHours": 67.0,
+            "lastMatchAt": "2026-12-29T20:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879677",
+              "https://www.espn.com/soccer/match/_/gameId/401880076",
+              "https://www.espn.com/soccer/match/_/gameId/401880088",
+              "https://www.espn.com/soccer/match/_/gameId/401880095",
+              "https://www.espn.com/soccer/match/_/gameId/401880112"
+            ]
+          },
+          "awayForm": {
+            "name": "Portsmouth",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 7,
+              "goalsAgainst": 10,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "V",
+              "D",
+              "D",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 4,
+              "goalsAgainst": 7,
+              "ppg": 0.8
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 8,
+              "draws": 6,
+              "losses": 10,
+              "goalsFor": 29,
+              "goalsAgainst": 32,
+              "ppg": 1.25
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879672",
+              "https://www.espn.com/soccer/match/_/gameId/401880071",
+              "https://www.espn.com/soccer/match/_/gameId/401880084",
+              "https://www.espn.com/soccer/match/_/gameId/401880095",
+              "https://www.espn.com/soccer/match/_/gameId/401880102"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|derbycounty|blackburnrovers": {
       "id": "trend-40588b613c86c80b",
@@ -312,21 +628,21 @@
       "away": "Blackburn Rovers",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.4403047556844724,
-        0.2735619530714812,
-        0.28613329124404635
+        0.40714907976364706,
+        0.270454230336199,
+        0.322396689900154
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": true,
       "reasons": [
@@ -338,18 +654,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          2.13,
-          3.303,
-          3.169
+          2.2,
+          3.15,
+          2.7
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Derby County",
@@ -453,7 +775,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-40588b613c86c80b",
+          "matchId": "cha-derby-county-blackburn-rovers",
+          "home": "Derby County",
+          "away": "Blackburn Rovers",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.4403047556844724,
+            0.2735619530714812,
+            0.28613329124404635
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              2.13,
+              3.303,
+              3.169
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Derby County",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "V",
+              "V",
+              "N",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 4,
+              "draws": 9,
+              "losses": 11,
+              "goalsFor": 23,
+              "goalsAgainst": 40,
+              "ppg": 0.875
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879674",
+              "https://www.espn.com/soccer/match/_/gameId/401880070",
+              "https://www.espn.com/soccer/match/_/gameId/401880085",
+              "https://www.espn.com/soccer/match/_/gameId/401880100",
+              "https://www.espn.com/soccer/match/_/gameId/401880104"
+            ]
+          },
+          "awayForm": {
+            "name": "Blackburn Rovers",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 5,
+              "goalsAgainst": 8,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "N",
+              "D",
+              "D",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 9,
+              "draws": 5,
+              "losses": 10,
+              "goalsFor": 32,
+              "goalsAgainst": 36,
+              "ppg": 1.3333333333333333
+            },
+            "restHours": 69.0,
+            "lastMatchAt": "2026-12-29T18:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879666",
+              "https://www.espn.com/soccer/match/_/gameId/401880076",
+              "https://www.espn.com/soccer/match/_/gameId/401880081",
+              "https://www.espn.com/soccer/match/_/gameId/401880100",
+              "https://www.espn.com/soccer/match/_/gameId/401880111"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|wrexham|boltonwanderers": {
       "id": "trend-79a92830f2e94378",
@@ -462,21 +936,21 @@
       "away": "Bolton Wanderers",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.5388091825738429,
-        0.25328726301551424,
-        0.20790355441064282
+        0.5047974003055515,
+        0.2559137419483143,
+        0.2392888577461343
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -488,18 +962,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.755,
-          3.487,
-          4.173
+          1.82,
+          3.3,
+          3.5
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Wrexham AFC",
@@ -603,7 +1083,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-79a92830f2e94378",
+          "matchId": "cha-wrexham-afc-bolton-wanderers",
+          "home": "Wrexham AFC",
+          "away": "Bolton Wanderers",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.5388091825738429,
+            0.25328726301551424,
+            0.20790355441064282
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.755,
+              3.487,
+              4.173
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Wrexham AFC",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 4,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "V",
+              "D",
+              "V",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 6,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 9,
+              "draws": 8,
+              "losses": 7,
+              "goalsFor": 28,
+              "goalsAgainst": 26,
+              "ppg": 1.4583333333333333
+            },
+            "restHours": 69.0,
+            "lastMatchAt": "2026-12-29T18:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879666",
+              "https://www.espn.com/soccer/match/_/gameId/401879680",
+              "https://www.espn.com/soccer/match/_/gameId/401880077",
+              "https://www.espn.com/soccer/match/_/gameId/401880099",
+              "https://www.espn.com/soccer/match/_/gameId/401880105"
+            ]
+          },
+          "awayForm": {
+            "name": "Bolton Wanderers",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 0,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 8,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "V",
+              "V",
+              "D",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 0,
+              "losses": 3,
+              "goalsFor": 11,
+              "goalsAgainst": 12,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 10,
+              "draws": 3,
+              "losses": 11,
+              "goalsFor": 38,
+              "goalsAgainst": 44,
+              "ppg": 1.375
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879673",
+              "https://www.espn.com/soccer/match/_/gameId/401880075",
+              "https://www.espn.com/soccer/match/_/gameId/401880079",
+              "https://www.espn.com/soccer/match/_/gameId/401880099",
+              "https://www.espn.com/soccer/match/_/gameId/401880108"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|bristolcity|westhamunited": {
       "id": "trend-f25976215e547b17",
@@ -612,21 +1244,21 @@
       "away": "West Ham United",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.18541668059168404,
-        0.23331920749136922,
-        0.5812641119169468
+        0.18574504758856508,
+        0.22441952291471984,
+        0.5898354294967151
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "2",
       "relativeFavourite": false,
       "reasons": [
@@ -638,18 +1270,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          4.666,
-          3.782,
-          1.642
+          4.3,
+          3.65,
+          1.58
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Bristol City",
@@ -753,7 +1391,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-f25976215e547b17",
+          "matchId": "cha-bristol-city-west-ham-united",
+          "home": "Bristol City",
+          "away": "West Ham United",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.18541668059168404,
+            0.23331920749136922,
+            0.5812641119169468
+          ],
+          "source": "calendar_only",
+          "pick": "2",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              4.666,
+              3.782,
+              1.642
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Bristol City",
+            "form": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 2,
+              "goalsAgainst": 13,
+              "ppg": 0.2
+            },
+            "sequence": [
+              "D",
+              "D",
+              "D",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 4,
+              "goalsAgainst": 17,
+              "ppg": 0.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 5,
+              "draws": 5,
+              "losses": 14,
+              "goalsFor": 21,
+              "goalsAgainst": 45,
+              "ppg": 0.8333333333333334
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879676",
+              "https://www.espn.com/soccer/match/_/gameId/401880069",
+              "https://www.espn.com/soccer/match/_/gameId/401880087",
+              "https://www.espn.com/soccer/match/_/gameId/401880090",
+              "https://www.espn.com/soccer/match/_/gameId/401880104"
+            ]
+          },
+          "awayForm": {
+            "name": "West Ham United",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 3,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "D",
+              "V",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 4,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 10,
+              "draws": 8,
+              "losses": 6,
+              "goalsFor": 48,
+              "goalsAgainst": 29,
+              "ppg": 1.5833333333333333
+            },
+            "restHours": 66.75,
+            "lastMatchAt": "2026-12-29T20:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879670",
+              "https://www.espn.com/soccer/match/_/gameId/401879679",
+              "https://www.espn.com/soccer/match/_/gameId/401880088",
+              "https://www.espn.com/soccer/match/_/gameId/401880090",
+              "https://www.espn.com/soccer/match/_/gameId/401880106"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|southampton|cardiffcity": {
       "id": "trend-446291a15e5832ce",
@@ -762,21 +1552,21 @@
       "away": "Cardiff City",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.56159902309317,
-        0.21391374249644032,
-        0.22448723441038967
+        0.5132816472548403,
+        0.19726470097580429,
+        0.28945365176935545
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -788,18 +1578,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.691,
-          4.072,
-          3.897
+          1.74,
+          3.85,
+          2.8
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Southampton",
@@ -903,7 +1699,159 @@
         "checkedAt": null,
         "usable": false,
         "officialLineup": false
-      }
+      },
+      "revisions": [
+        {
+          "id": "trend-446291a15e5832ce",
+          "matchId": "cha-southampton-cardiff-city",
+          "home": "Southampton",
+          "away": "Cardiff City",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2026-12-31T23:54:15.408570+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.56159902309317,
+            0.21391374249644032,
+            0.22448723441038967
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.691,
+              4.072,
+              3.897
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Southampton",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 1,
+              "losses": 3,
+              "goalsFor": 6,
+              "goalsAgainst": 12,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "D",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 6,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 11,
+              "draws": 6,
+              "losses": 7,
+              "goalsFor": 41,
+              "goalsAgainst": 32,
+              "ppg": 1.625
+            },
+            "restHours": 66.75,
+            "lastMatchAt": "2026-12-29T20:15Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879670",
+              "https://www.espn.com/soccer/match/_/gameId/401880073",
+              "https://www.espn.com/soccer/match/_/gameId/401880081",
+              "https://www.espn.com/soccer/match/_/gameId/401880098",
+              "https://www.espn.com/soccer/match/_/gameId/401880101"
+            ]
+          },
+          "awayForm": {
+            "name": "Cardiff City",
+            "form": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 13,
+              "goalsAgainst": 7,
+              "ppg": 2.0
+            },
+            "sequence": [
+              "N",
+              "V",
+              "V",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 10,
+              "goalsAgainst": 10,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 8,
+              "draws": 7,
+              "losses": 9,
+              "goalsFor": 44,
+              "goalsAgainst": 45,
+              "ppg": 1.2916666666666667
+            },
+            "restHours": 67.0,
+            "lastMatchAt": "2026-12-29T20:00Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879677",
+              "https://www.espn.com/soccer/match/_/gameId/401880074",
+              "https://www.espn.com/soccer/match/_/gameId/401880087",
+              "https://www.espn.com/soccer/match/_/gameId/401880098",
+              "https://www.espn.com/soccer/match/_/gameId/401880107"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
+        }
+      ]
     },
     "2027-01-01T15:00:00+00:00|swanseacity|charltonathletic": {
       "id": "trend-136315370017cef0",
@@ -912,21 +1860,21 @@
       "away": "Charlton Athletic",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.5939446593228603,
-        0.2296581016467293,
-        0.1763972390304104
+        0.6329591432578126,
+        0.19844830983552478,
+        0.16859254690666267
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -938,18 +1886,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.605,
-          3.804,
-          4.834
+          1.48,
+          4.0,
+          4.6
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Swansea City",
@@ -1204,6 +2158,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-136315370017cef0",
+          "matchId": "cha-swansea-city-charlton-athletic",
+          "home": "Swansea City",
+          "away": "Charlton Athletic",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.5939446593228603,
+            0.2296581016467293,
+            0.1763972390304104
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.605,
+              3.804,
+              4.834
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Swansea City",
+            "form": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 4,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 0.8
+            },
+            "sequence": [
+              "D",
+              "N",
+              "N",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 7,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 10,
+              "draws": 7,
+              "losses": 7,
+              "goalsFor": 39,
+              "goalsAgainst": 32,
+              "ppg": 1.5416666666666667
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879669",
+              "https://www.espn.com/soccer/match/_/gameId/401879678",
+              "https://www.espn.com/soccer/match/_/gameId/401880080",
+              "https://www.espn.com/soccer/match/_/gameId/401880097",
+              "https://www.espn.com/soccer/match/_/gameId/401880108"
+            ]
+          },
+          "awayForm": {
+            "name": "Charlton Athletic",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 6,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "D",
+              "N",
+              "N",
+              "V",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 2,
+              "goalsAgainst": 7,
+              "ppg": 0.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 7,
+              "draws": 7,
+              "losses": 10,
+              "goalsFor": 24,
+              "goalsAgainst": 33,
+              "ppg": 1.1666666666666667
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879671",
+              "https://www.espn.com/soccer/match/_/gameId/401880073",
+              "https://www.espn.com/soccer/match/_/gameId/401880083",
+              "https://www.espn.com/soccer/match/_/gameId/401880097",
+              "https://www.espn.com/soccer/match/_/gameId/401880105"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1214,21 +2318,21 @@
       "away": "Lincoln City",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.6202597870266877,
-        0.2150288245339133,
-        0.16471138843939906
+        0.5799792759894935,
+        0.21949240871657252,
+        0.200528315293934
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -1240,18 +2344,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.543,
-          4.038,
-          5.144
+          1.6,
+          3.7,
+          4.0
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:06Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Norwich City",
@@ -1506,6 +2616,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-dececeb757b26091",
+          "matchId": "cha-norwich-city-lincoln-city",
+          "home": "Norwich City",
+          "away": "Lincoln City",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.6202597870266877,
+            0.2150288245339133,
+            0.16471138843939906
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.543,
+              4.038,
+              5.144
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Norwich City",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 6,
+              "ppg": 1.8
+            },
+            "sequence": [
+              "N",
+              "N",
+              "V",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 2,
+              "losses": 0,
+              "goalsFor": 8,
+              "goalsAgainst": 4,
+              "ppg": 2.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 10,
+              "draws": 6,
+              "losses": 8,
+              "goalsFor": 46,
+              "goalsAgainst": 34,
+              "ppg": 1.5
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879671",
+              "https://www.espn.com/soccer/match/_/gameId/401879679",
+              "https://www.espn.com/soccer/match/_/gameId/401880082",
+              "https://www.espn.com/soccer/match/_/gameId/401880096",
+              "https://www.espn.com/soccer/match/_/gameId/401880111"
+            ]
+          },
+          "awayForm": {
+            "name": "Lincoln City",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 5,
+              "goalsAgainst": 4,
+              "ppg": 1.2
+            },
+            "sequence": [
+              "V",
+              "N",
+              "N",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 1,
+              "losses": 4,
+              "goalsFor": 4,
+              "goalsAgainst": 11,
+              "ppg": 0.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 5,
+              "draws": 7,
+              "losses": 12,
+              "goalsFor": 22,
+              "goalsAgainst": 38,
+              "ppg": 0.9166666666666666
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879675",
+              "https://www.espn.com/soccer/match/_/gameId/401880072",
+              "https://www.espn.com/soccer/match/_/gameId/401880085",
+              "https://www.espn.com/soccer/match/_/gameId/401880096",
+              "https://www.espn.com/soccer/match/_/gameId/401880103"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1516,21 +2776,21 @@
       "away": "Preston North End",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.8128471987617375,
-        0.12355002375860455,
-        0.06360277747965803
+        0.7303231252556768,
+        0.15275228724585452,
+        0.11692458749846867
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
       "relativeFavourite": false,
       "reasons": [
@@ -1542,18 +2802,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.197,
-          6.139,
-          10.923
+          1.3,
+          4.8,
+          6.0
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:06Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Middlesbrough",
@@ -1808,6 +3074,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-83407ee3873d6a40",
+          "matchId": "cha-middlesbrough-preston-north-end",
+          "home": "Middlesbrough",
+          "away": "Preston North End",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.8128471987617375,
+            0.12355002375860455,
+            0.06360277747965803
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.197,
+              6.139,
+              10.923
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Middlesbrough",
+            "form": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 0,
+              "losses": 1,
+              "goalsFor": 9,
+              "goalsAgainst": 4,
+              "ppg": 2.4
+            },
+            "sequence": [
+              "V",
+              "V",
+              "V",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 4,
+              "draws": 1,
+              "losses": 0,
+              "goalsFor": 9,
+              "goalsAgainst": 4,
+              "ppg": 2.6
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 14,
+              "draws": 6,
+              "losses": 4,
+              "goalsFor": 44,
+              "goalsAgainst": 27,
+              "ppg": 2.0
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879673",
+              "https://www.espn.com/soccer/match/_/gameId/401879681",
+              "https://www.espn.com/soccer/match/_/gameId/401880084",
+              "https://www.espn.com/soccer/match/_/gameId/401880094",
+              "https://www.espn.com/soccer/match/_/gameId/401880106"
+            ]
+          },
+          "awayForm": {
+            "name": "Preston North End",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 9,
+              "goalsAgainst": 6,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "D",
+              "D",
+              "N",
+              "N",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 3,
+              "losses": 0,
+              "goalsFor": 13,
+              "goalsAgainst": 3,
+              "ppg": 1.8
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 4,
+              "draws": 7,
+              "losses": 13,
+              "goalsFor": 29,
+              "goalsAgainst": 39,
+              "ppg": 0.7916666666666666
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879667",
+              "https://www.espn.com/soccer/match/_/gameId/401880070",
+              "https://www.espn.com/soccer/match/_/gameId/401880080",
+              "https://www.espn.com/soccer/match/_/gameId/401880094",
+              "https://www.espn.com/soccer/match/_/gameId/401880102"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -1818,21 +3234,21 @@
       "away": "Queens Park Rangers",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.2660835077559689,
-        0.25994146830255815,
-        0.473975023941473
+        0.334304531175189,
+        0.24998920321734866,
+        0.41570626560746243
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "2",
       "relativeFavourite": true,
       "reasons": [
@@ -1844,18 +3260,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          3.37,
-          3.443,
-          1.984
+          2.6,
+          3.35,
+          2.15
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Watford",
@@ -2110,6 +3532,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-dc470460bcb7a2c3",
+          "matchId": "cha-watford-queens-park-rangers",
+          "home": "Watford",
+          "away": "Queens Park Rangers",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.2660835077559689,
+            0.25994146830255815,
+            0.473975023941473
+          ],
+          "source": "calendar_only",
+          "pick": "2",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              3.37,
+              3.443,
+              1.984
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Watford",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 12,
+              "goalsAgainst": 12,
+              "ppg": 1.2
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 5,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 5,
+              "draws": 7,
+              "losses": 12,
+              "goalsFor": 26,
+              "goalsAgainst": 42,
+              "ppg": 0.9166666666666666
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879668",
+              "https://www.espn.com/soccer/match/_/gameId/401880071",
+              "https://www.espn.com/soccer/match/_/gameId/401880079",
+              "https://www.espn.com/soccer/match/_/gameId/401880093",
+              "https://www.espn.com/soccer/match/_/gameId/401880112"
+            ]
+          },
+          "awayForm": {
+            "name": "Queens Park Rangers",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "D",
+              "V",
+              "D",
+              "N",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 5,
+              "goalsAgainst": 6,
+              "ppg": 1.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 8,
+              "draws": 10,
+              "losses": 6,
+              "goalsFor": 34,
+              "goalsAgainst": 29,
+              "ppg": 1.4166666666666667
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879669",
+              "https://www.espn.com/soccer/match/_/gameId/401880069",
+              "https://www.espn.com/soccer/match/_/gameId/401880077",
+              "https://www.espn.com/soccer/match/_/gameId/401880093",
+              "https://www.espn.com/soccer/match/_/gameId/401880109"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -2120,23 +3692,23 @@
       "away": "Stoke City",
       "league": "CHA",
       "kickoff": "2027-01-01T15:00Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.519112998738578,
-        0.27148762001855464,
-        0.20939938124286747
+        0.44038998322743955,
+        0.27456478008901775,
+        0.28504523668354265
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "1",
-      "relativeFavourite": false,
+      "relativeFavourite": true,
       "reasons": [
         "Championnat hors étude",
         "Moins de 6 résultats sportifs antérieurs par équipe",
@@ -2146,18 +3718,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          1.825,
-          3.308,
-          4.198
+          2.05,
+          3.1,
+          3.0
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "West Bromwich Albion",
@@ -2412,6 +3990,156 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-9ccb59db3e1d84ed",
+          "matchId": "cha-west-bromwich-albion-stoke-city",
+          "home": "West Bromwich Albion",
+          "away": "Stoke City",
+          "league": "CHA",
+          "kickoff": "2027-01-01T15:00Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.519112998738578,
+            0.27148762001855464,
+            0.20939938124286747
+          ],
+          "source": "calendar_only",
+          "pick": "1",
+          "relativeFavourite": false,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              1.825,
+              3.308,
+              4.198
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "West Bromwich Albion",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 3,
+              "goalsAgainst": 8,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "N",
+              "D",
+              "V",
+              "N",
+              "D"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 3,
+              "draws": 1,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 7,
+              "ppg": 2.0
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 12,
+              "draws": 7,
+              "losses": 5,
+              "goalsFor": 34,
+              "goalsAgainst": 26,
+              "ppg": 1.7916666666666667
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879667",
+              "https://www.espn.com/soccer/match/_/gameId/401880072",
+              "https://www.espn.com/soccer/match/_/gameId/401880078",
+              "https://www.espn.com/soccer/match/_/gameId/401880091",
+              "https://www.espn.com/soccer/match/_/gameId/401880107"
+            ]
+          },
+          "awayForm": {
+            "name": "Stoke City",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 8,
+              "goalsAgainst": 7,
+              "ppg": 1.4
+            },
+            "sequence": [
+              "D",
+              "V",
+              "N",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 1,
+              "losses": 2,
+              "goalsFor": 8,
+              "goalsAgainst": 7,
+              "ppg": 1.4
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 14,
+              "draws": 3,
+              "losses": 7,
+              "goalsFor": 36,
+              "goalsAgainst": 27,
+              "ppg": 1.875
+            },
+            "restHours": 67.25,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879676",
+              "https://www.espn.com/soccer/match/_/gameId/401879680",
+              "https://www.espn.com/soccer/match/_/gameId/401880086",
+              "https://www.espn.com/soccer/match/_/gameId/401880091",
+              "https://www.espn.com/soccer/match/_/gameId/401880103"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
     },
@@ -2422,21 +4150,21 @@
       "away": "Sheffield United",
       "league": "CHA",
       "kickoff": "2027-01-01T17:30Z",
-      "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
       "prospective": true,
       "mode": "paper",
       "realMoneyEnabled": false,
       "modelId": "sports-context-v2",
       "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
       "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
-      "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
       "probabilities": null,
       "marketProbabilities": [
-        0.3523135766842671,
-        0.26948157381897875,
-        0.37820484949675415
+        0.29814053002488733,
+        0.265580302377192,
+        0.4362791675979206
       ],
-      "source": "calendar_only",
+      "source": "market_only",
       "pick": "2",
       "relativeFavourite": true,
       "reasons": [
@@ -2448,18 +4176,24 @@
       "ticket": {
         "retained": false,
         "records": [],
-        "reasons": []
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
       },
       "quote": {
         "prices": [
-          2.596,
-          3.317,
-          2.433
+          2.85,
+          3.15,
+          2.05
         ],
-        "asOf": null,
-        "source": "calendar_unverified",
-        "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
-        "fresh": false
+        "asOf": "2027-01-01T11:28:42Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
       },
       "homeForm": {
         "name": "Burnley",
@@ -2714,11 +4448,324 @@
             "usable": false,
             "officialLineup": false
           }
+        },
+        {
+          "id": "trend-bae324bd61b6e852",
+          "matchId": "cha-burnley-sheffield-united",
+          "home": "Burnley",
+          "away": "Sheffield United",
+          "league": "CHA",
+          "kickoff": "2027-01-01T17:30Z",
+          "generatedAt": "2027-01-01T03:52:10.566143+00:00",
+          "prospective": true,
+          "mode": "paper",
+          "realMoneyEnabled": false,
+          "modelId": "sports-context-v2",
+          "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+          "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+          "historyHash": "ec5550ff362c89e976d5db39cb5cb2c742016fdb6180078166eb765e50f3647c",
+          "probabilities": null,
+          "marketProbabilities": [
+            0.3523135766842671,
+            0.26948157381897875,
+            0.37820484949675415
+          ],
+          "source": "calendar_only",
+          "pick": "2",
+          "relativeFavourite": true,
+          "reasons": [
+            "Championnat hors étude",
+            "Moins de 6 résultats sportifs antérieurs par équipe",
+            "Résultats sportifs absents ou vieux de plus de 60 jours",
+            "Moins de 30 résultats antérieurs dans ce championnat"
+          ],
+          "ticket": {
+            "retained": false,
+            "records": [],
+            "reasons": []
+          },
+          "quote": {
+            "prices": [
+              2.596,
+              3.317,
+              2.433
+            ],
+            "asOf": null,
+            "source": "calendar_unverified",
+            "label": "Cotes du calendrier · bookmaker et heure non vérifiés",
+            "fresh": false
+          },
+          "homeForm": {
+            "name": "Burnley",
+            "form": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 2,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 9,
+              "ppg": 1.0
+            },
+            "sequence": [
+              "N",
+              "D",
+              "N",
+              "D",
+              "V"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 1,
+              "draws": 3,
+              "losses": 1,
+              "goalsFor": 7,
+              "goalsAgainst": 8,
+              "ppg": 1.2
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 3,
+              "draws": 11,
+              "losses": 10,
+              "goalsFor": 32,
+              "goalsAgainst": 45,
+              "ppg": 0.8333333333333334
+            },
+            "restHours": 69.75,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879675",
+              "https://www.espn.com/soccer/match/_/gameId/401880075",
+              "https://www.espn.com/soccer/match/_/gameId/401880086",
+              "https://www.espn.com/soccer/match/_/gameId/401880092",
+              "https://www.espn.com/soccer/match/_/gameId/401880101"
+            ]
+          },
+          "awayForm": {
+            "name": "Sheffield United",
+            "form": {
+              "matches": 5,
+              "wins": 2,
+              "draws": 2,
+              "losses": 1,
+              "goalsFor": 8,
+              "goalsAgainst": 6,
+              "ppg": 1.6
+            },
+            "sequence": [
+              "N",
+              "V",
+              "D",
+              "V",
+              "N"
+            ],
+            "venueForm": {
+              "matches": 5,
+              "wins": 0,
+              "draws": 3,
+              "losses": 2,
+              "goalsFor": 6,
+              "goalsAgainst": 9,
+              "ppg": 0.6
+            },
+            "competitionForm": {
+              "matches": 24,
+              "wins": 9,
+              "draws": 9,
+              "losses": 6,
+              "goalsFor": 36,
+              "goalsAgainst": 28,
+              "ppg": 1.5
+            },
+            "restHours": 69.75,
+            "lastMatchAt": "2026-12-29T19:45Z",
+            "conflictingMatches": 0,
+            "sources": [
+              "https://www.espn.com/soccer/match/_/gameId/401879674",
+              "https://www.espn.com/soccer/match/_/gameId/401879681",
+              "https://www.espn.com/soccer/match/_/gameId/401880078",
+              "https://www.espn.com/soccer/match/_/gameId/401880092",
+              "https://www.espn.com/soccer/match/_/gameId/401880110"
+            ]
+          },
+          "news": {
+            "verdict": "non_verifie",
+            "reason": "Absences et composition non vérifiées dans les données disponibles.",
+            "absents": [],
+            "sources": [],
+            "checkedAt": null,
+            "usable": false,
+            "officialLineup": false
+          }
         }
       ]
+    },
+    "2027-01-01T20:00:00+00:00|leedsunited|everton": {
+      "id": "trend-05f0820afea96584",
+      "matchId": "pl-leeds-united-everton",
+      "home": "Leeds United",
+      "away": "Everton",
+      "league": "PL",
+      "kickoff": "2027-01-01T20:00Z",
+      "generatedAt": "2027-01-01T11:29:08.119937+00:00",
+      "prospective": true,
+      "mode": "paper",
+      "realMoneyEnabled": false,
+      "modelId": "sports-context-v2",
+      "codeHash": "faf3f000c4b6be8cc996e12a2a4d2477064a4b76bbcabcf717d8354c12706938",
+      "reportHash": "26e4d1dbc556493c4e3887bf2442162e7e11127c28d982f61b09d54337c595d0",
+      "historyHash": "531014ef5f8ecd5db18203583733984df9a0673a4114586f3cbd4b125d3a9e35",
+      "probabilities": [
+        0.6346260555776193,
+        0.23031487320931543,
+        0.13505907121306515
+      ],
+      "marketProbabilities": [
+        0.5315474518681121,
+        0.26004084246770437,
+        0.2084117056641835
+      ],
+      "source": "sporting_model",
+      "pick": "1",
+      "relativeFavourite": false,
+      "reasons": [],
+      "ticket": {
+        "retained": false,
+        "records": [],
+        "reasons": [
+          "Championnat hors étude",
+          "Moins de 6 résultats sportifs antérieurs par équipe",
+          "Résultats sportifs absents ou vieux de plus de 60 jours",
+          "Moins de 30 résultats antérieurs dans ce championnat",
+          "Contexte absent, après coup ou vieux de plus d’une heure"
+        ]
+      },
+      "quote": {
+        "prices": [
+          1.8,
+          3.5,
+          4.3
+        ],
+        "asOf": "2027-01-01T11:28:10Z",
+        "source": "winamax_api",
+        "label": "Winamax",
+        "fresh": true
+      },
+      "features": [
+        1.0,
+        0.187841460127612,
+        0.5471693193121406,
+        0.3333333333333333,
+        0.5,
+        0.0
+      ],
+      "homeForm": {
+        "name": "Leeds United",
+        "form": {
+          "matches": 5,
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "goalsFor": 10,
+          "goalsAgainst": 3,
+          "ppg": 2.0
+        },
+        "sequence": [
+          "V",
+          "N",
+          "V",
+          "D",
+          "V"
+        ],
+        "venueForm": {
+          "matches": 5,
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "goalsFor": 10,
+          "goalsAgainst": 2,
+          "ppg": 2.6
+        },
+        "competitionForm": {
+          "matches": 18,
+          "wins": 8,
+          "draws": 6,
+          "losses": 4,
+          "goalsFor": 27,
+          "goalsAgainst": 14,
+          "ppg": 1.6666666666666667
+        },
+        "restHours": 72.5,
+        "lastMatchAt": "2026-12-29T19:30Z",
+        "conflictingMatches": 0,
+        "sources": [
+          "https://www.espn.com/soccer/match/_/gameId/401879190",
+          "https://www.espn.com/soccer/match/_/gameId/401878737",
+          "https://www.espn.com/soccer/match/_/gameId/401879201",
+          "https://www.espn.com/soccer/match/_/gameId/401878743",
+          "https://www.espn.com/soccer/match/_/gameId/401879211"
+        ]
+      },
+      "awayForm": {
+        "name": "Everton",
+        "form": {
+          "matches": 5,
+          "wins": 1,
+          "draws": 2,
+          "losses": 2,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "ppg": 1.0
+        },
+        "sequence": [
+          "N",
+          "V",
+          "D",
+          "D",
+          "N"
+        ],
+        "venueForm": {
+          "matches": 5,
+          "wins": 2,
+          "draws": 0,
+          "losses": 3,
+          "goalsFor": 7,
+          "goalsAgainst": 8,
+          "ppg": 1.2
+        },
+        "competitionForm": {
+          "matches": 17,
+          "wins": 4,
+          "draws": 7,
+          "losses": 6,
+          "goalsFor": 17,
+          "goalsAgainst": 23,
+          "ppg": 1.1176470588235294
+        },
+        "restHours": 71.75,
+        "lastMatchAt": "2026-12-29T20:15Z",
+        "conflictingMatches": 1,
+        "sources": [
+          "https://www.espn.com/soccer/match/_/gameId/401879192",
+          "https://www.espn.com/soccer/match/_/gameId/401879197",
+          "https://www.espn.com/soccer/match/_/gameId/401879198",
+          "https://www.espn.com/soccer/match/_/gameId/401932186",
+          "https://www.espn.com/soccer/match/_/gameId/401879212"
+        ]
+      },
+      "news": {
+        "verdict": "non_verifie",
+        "reason": "Absences et composition non vérifiées dans les données disponibles.",
+        "absents": [],
+        "sources": [],
+        "checkedAt": null,
+        "usable": false,
+        "officialLineup": false
+      }
     }
   },
-  "updatedAt": "2027-01-01T03:52:10.566143+00:00",
+  "updatedAt": "2027-01-01T11:29:08.119937+00:00",
   "historyMatches": 808,
   "conflictingMatches": 1
 }

@@ -2141,6 +2141,109 @@
           "matches": 6
         }
       ]
+    },
+    {
+      "id": "basket-tennis-v1|2027-01-01|basket",
+      "day": "2027-01-01",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2027-01-01T11:29:07.396Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "candidates": 0,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 5
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2027-01-01|tennis",
+      "day": "2027-01-01",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2027-01-01T11:29:07.396Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.5162,
+      "probability": 0.62910012900866,
+      "legs": [
+        {
+          "id": "tennis|tennis-oddspapi-id1203834177330482|2027-01-02T10:10:00Z|1",
+          "matchId": "tennis-oddspapi-id1203834177330482",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "United Cup",
+          "home": "Shelton, Ben",
+          "away": "Shevchenko, Aleksandr",
+          "kickoff": "2027-01-02T10:10:00Z",
+          "date": "2027-01-02",
+          "code": "1",
+          "label": "Victoire Shelton, Ben",
+          "o": 1.14,
+          "p": 0.8607536375648767,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "tennis|tennis-oddspapi-id1203834177333472|2027-01-01T11:40:00Z|1",
+          "matchId": "tennis-oddspapi-id1203834177333472",
+          "sport": "tennis",
+          "gender": "unspecified",
+          "league": "United Cup",
+          "home": "Hurkacz, Hubert",
+          "away": "Kym, Jerome",
+          "kickoff": "2027-01-01T11:40:00Z",
+          "date": "2027-01-01",
+          "code": "1",
+          "label": "Victoire Hurkacz, Hubert",
+          "o": 1.33,
+          "p": 0.7308712987707164,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:49Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 5,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 6
+        }
+      ]
     }
   ]
 }

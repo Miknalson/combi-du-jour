@@ -1357,6 +1357,65 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2027-01-01|football",
+      "day": "2027-01-01",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2027-01-01T11:29:06.081Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.5,
+      "probability": 0.6243683257108622,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|football-5fb2429c81f14e98a729e6f7f5019f53|2027-01-01T15:00:00Z|h2h||None|1",
+          "matchId": "football-5fb2429c81f14e98a729e6f7f5019f53",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "Championship",
+          "home": "Swansea City",
+          "away": "Charlton Athletic",
+          "kickoff": "2027-01-01T15:00:00Z",
+          "date": "2027-01-01",
+          "code": "1",
+          "label": "Victoire Swansea City",
+          "o": 1.5,
+          "p": 0.6243683257108622,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:06Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+          "matches": 123,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+          "matches": 10,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }

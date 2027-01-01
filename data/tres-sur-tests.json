@@ -1501,6 +1501,82 @@
       ],
       "resultSource": "application-football-score",
       "resultHistory": []
+    },
+    {
+      "id": "tres-sur-v2|2027-01-01|football",
+      "day": "2027-01-01",
+      "method": "tres_sur",
+      "sport": "football",
+      "version": "tres-sur-v2",
+      "createdAt": "2027-01-01T11:29:06.145Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 1.7,
+      "odds": 1.599,
+      "probability": 0.5524309696676853,
+      "legs": [
+        {
+          "id": "football|cha-southampton-cardiff-city|2027-01-01T15:00Z|totals||2.5|O2.5",
+          "matchId": "cha-southampton-cardiff-city",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "Championship",
+          "home": "Southampton",
+          "away": "Cardiff City",
+          "kickoff": "2027-01-01T15:00Z",
+          "date": "2027-01-01",
+          "code": "O2.5",
+          "label": "Plus de 2,5 buts",
+          "o": 1.23,
+          "p": 0.7564199332648631,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:42Z",
+          "marketId": "totals||2.5",
+          "marketFamily": "totals",
+          "marketLine": 2.5,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|football-f94ca803c14a81b25a10017e849d67d4|2027-01-01T15:00:00Z|h2h||None|1",
+          "matchId": "football-f94ca803c14a81b25a10017e849d67d4",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "Championship",
+          "home": "Middlesbrough",
+          "away": "Preston North End",
+          "kickoff": "2027-01-01T15:00:00Z",
+          "date": "2027-01-01",
+          "code": "1",
+          "label": "Victoire Middlesbrough",
+          "o": 1.3,
+          "p": 0.7303231252556769,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-01T11:28:06Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+          "partial": true,
+          "matches": 121
+        }
+      ]
     }
   ]
 }
