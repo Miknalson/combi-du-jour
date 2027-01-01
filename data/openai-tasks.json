@@ -306,7 +306,16 @@
         "at": "2027-01-01T11:27:20.269Z",
         "leagues": 12,
         "added": 0
-      }
+      },
+      "check": {
+        "at": "2027-01-01T11:28:00.273Z",
+        "ok": false,
+        "reasons": [
+          "le workflow « Cotes Winamax et Safe du jour » n’a rien publié après le relevé",
+          "état de la collecte non vérifié aujourd’hui"
+        ]
+      },
+      "alerted": true
     }
   }
 }
