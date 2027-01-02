@@ -1,21 +1,247 @@
 {
   "sport": "football",
   "bookKey": "winamax_fr",
-  "updatedAt": "2027-01-01T11:28:40.216194+00:00",
+  "updatedAt": "2027-01-02T09:22:23.272808+00:00",
   "status": "ok",
   "matches": [
     {
-      "id": "cha-millwall-wolverhampton-wanderers",
+      "id": "sa-cagliari-genoa",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T12:30Z",
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "leagueCode": "CHA",
+      "league": "Serie A - Italy",
+      "kickoff": "2027-01-02T11:30Z",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "leagueCode": "SA",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340258",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000002371945510",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 2.1,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.44,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.84,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.62,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Cagliari",
+              "odds": 2.6,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Genoa",
+              "odds": 2.8,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.0,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "1.5": {
+          "o": 1.36,
+          "u": 2.35
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "pl-brighton-and-hove-albion-manchester-united",
+      "sport": "football",
+      "league": "EPL",
+      "kickoff": "2027-01-02T12:30Z",
+      "home": "Brighton and Hove Albion",
+      "away": "Manchester United",
+      "leagueCode": "PL",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000001772221562",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Brighton and Hove Albion",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Manchester United",
+              "odds": 3.65,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.1,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.41,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.2,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.42,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 2.1,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "4.5": {
+          "o": 3.25,
+          "u": 1.17
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "liga-rayo-vallecano-atletico-madrid",
+      "sport": "football",
+      "league": "La Liga - Spain",
+      "kickoff": "2027-01-02T13:00Z",
+      "home": "Rayo Vallecano",
+      "away": "Atlético Madrid",
+      "leagueCode": "LIGA",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000000872478818",
       "gender": "unspecified",
       "markets": [
         {
@@ -26,7 +252,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "BTTS_Y",
@@ -45,39 +271,6 @@
           ]
         },
         {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Millwall",
-              "odds": 3.0,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Wolverhampton Wanderers",
-              "odds": 1.96,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.35,
-              "participant": ""
-            }
-          ]
-        },
-        {
           "id": "totals||2.5",
           "family": "totals",
           "key": "totals",
@@ -85,41 +278,70 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.7,
+              "odds": 1.54,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 1.76,
+              "odds": 1.94,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Rayo Vallecano",
+              "odds": 4.7,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Atlético Madrid",
+              "odds": 1.6,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.1,
               "participant": ""
             }
           ]
         }
       ],
       "extraTotals": {
-        "4.5": {
-          "o": 5.0,
-          "u": 1.07
+        "3.5": {
+          "o": 2.25,
+          "u": 1.37
         },
         "1.5": {
-          "o": 1.2,
-          "u": 3.1
+          "o": 1.14,
+          "u": 3.7
         },
-        "3.5": {
-          "o": 2.6,
-          "u": 1.27
-        },
-        "0.5": {
-          "o": 1.02,
-          "u": 9.5
+        "4.5": {
+          "o": 4.0,
+          "u": 1.12
         }
       },
       "availableMarkets": [
@@ -130,17 +352,103 @@
       "fromDayFile": true
     },
     {
-      "id": "cha-birmingham-city-portsmouth",
+      "id": "liga2-sd-eibar-real-sociedad-b",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "leagueCode": "CHA",
+      "league": "LIGA2",
+      "kickoff": "2027-01-02T13:00Z",
+      "home": "SD Eibar",
+      "away": "Real Sociedad B",
+      "leagueCode": null,
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340248",
+      "asOf": "2027-01-02T09:22:27Z",
+      "oddspapiFixtureId": "id1000005472477718",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.56,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.92,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire SD Eibar",
+              "odds": 1.64,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Real Sociedad B",
+              "odds": 3.75,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.55,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "1.5": {
+          "o": 1.15,
+          "u": 3.6
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "sa-fiorentina-lazio",
+      "sport": "football",
+      "league": "Serie A - Italy",
+      "kickoff": "2027-01-02T14:00Z",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "leagueCode": "SA",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000002371945514",
       "gender": "unspecified",
       "markets": [
         {
@@ -151,31 +459,52 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Birmingham City",
-              "odds": 1.64,
+              "label": "Victoire Fiorentina",
+              "odds": 3.2,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Portsmouth",
-              "odds": 4.1,
+              "label": "Victoire Lazio",
+              "odds": 1.96,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 3.5,
+              "odds": 3.85,
               "participant": ""
             }
           ]
-        },
+        }
+      ],
+      "extraTotals": {},
+      "availableMarkets": [
+        "h2h"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "pl-arsenal-ipswich-town",
+      "sport": "football",
+      "league": "EPL",
+      "kickoff": "2027-01-02T15:00Z",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "leagueCode": "PL",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000001772221556",
+      "gender": "unspecified",
+      "markets": [
         {
           "id": "btts||None",
           "family": "btts",
@@ -184,20 +513,20 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "BTTS_Y",
               "side": "yes",
               "label": "Les deux équipes marquent",
-              "odds": 1.76,
+              "odds": 2.0,
               "participant": ""
             },
             {
               "code": "BTTS_N",
               "side": "no",
               "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 1.68,
+              "odds": 1.49,
               "participant": ""
             }
           ]
@@ -210,20 +539,53 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.8,
+              "odds": 1.34,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 1.66,
+              "odds": 2.35,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Arsenal",
+              "odds": 1.15,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Ipswich Town",
+              "odds": 15.0,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 8.0,
               "participant": ""
             }
           ]
@@ -231,14 +593,14 @@
       ],
       "extraTotals": {
         "1.5": {
-          "o": 1.24,
-          "u": 2.85
-        },
-        "4.5": {
-          "o": 5.9,
-          "u": 1.05
+          "o": 1.08,
+          "u": 5.0
         },
         "3.5": {
+          "o": 1.86,
+          "u": 1.58
+        },
+        "4.5": {
           "o": 2.95,
           "u": 1.23
         }
@@ -251,45 +613,19 @@
       "fromDayFile": true
     },
     {
-      "id": "cha-bristol-city-west-ham-united",
+      "id": "pl-brentford-crystal-palace",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "leagueCode": "CHA",
+      "league": "EPL",
+      "kickoff": "2027-01-02T15:00Z",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "leagueCode": "PL",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340250",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000001772221560",
       "gender": "unspecified",
       "markets": [
-        {
-          "id": "btts||None",
-          "family": "btts",
-          "key": "btts",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "BTTS_Y",
-              "side": "yes",
-              "label": "Les deux équipes marquent",
-              "odds": 1.72,
-              "participant": ""
-            },
-            {
-              "code": "BTTS_N",
-              "side": "no",
-              "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 1.74,
-              "participant": ""
-            }
-          ]
-        },
         {
           "id": "totals||2.5",
           "family": "totals",
@@ -298,20 +634,20 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.7,
+              "odds": 1.52,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 1.76,
+              "odds": 1.98,
               "participant": ""
             }
           ]
@@ -324,100 +660,27 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Bristol City",
-              "odds": 4.3,
+              "label": "Victoire Brentford",
+              "odds": 1.54,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire West Ham United",
-              "odds": 1.58,
+              "label": "Victoire Crystal Palace",
+              "odds": 5.1,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 3.65,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "extraTotals": {
-        "4.5": {
-          "o": 5.2,
-          "u": 1.07
-        },
-        "0.5": {
-          "o": 1.02,
-          "u": 9.5
-        },
-        "3.5": {
-          "o": 2.7,
-          "u": 1.27
-        },
-        "1.5": {
-          "o": 1.2,
-          "u": 3.1
-        }
-      },
-      "availableMarkets": [
-        "btts",
-        "h2h",
-        "totals"
-      ],
-      "fromDayFile": true
-    },
-    {
-      "id": "cha-derby-county-blackburn-rovers",
-      "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Derby County",
-      "away": "Blackburn Rovers",
-      "leagueCode": "CHA",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340254",
-      "gender": "unspecified",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Derby County",
-              "odds": 2.2,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Blackburn Rovers",
-              "odds": 2.7,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.15,
+              "odds": 4.2,
               "participant": ""
             }
           ]
@@ -430,63 +693,37 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "BTTS_Y",
               "side": "yes",
               "label": "Les deux équipes marquent",
-              "odds": 1.64,
+              "odds": 1.6,
               "participant": ""
             },
             {
               "code": "BTTS_N",
               "side": "no",
               "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 1.82,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.82,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.64,
+              "odds": 1.86,
               "participant": ""
             }
           ]
         }
       ],
       "extraTotals": {
-        "1.5": {
-          "o": 1.24,
-          "u": 2.85
+        "3.5": {
+          "o": 2.25,
+          "u": 1.39
         },
         "4.5": {
-          "o": 6.0,
-          "u": 1.05
+          "o": 3.95,
+          "u": 1.12
         },
-        "3.5": {
-          "o": 2.95,
-          "u": 1.22
+        "1.5": {
+          "o": 1.13,
+          "u": 3.75
         }
       },
       "availableMarkets": [
@@ -497,19 +734,52 @@
       "fromDayFile": true
     },
     {
-      "id": "cha-southampton-cardiff-city",
+      "id": "pl-liverpool-coventry-city",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Southampton",
-      "away": "Cardiff City",
-      "leagueCode": "CHA",
+      "league": "EPL",
+      "kickoff": "2027-01-02T15:00Z",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "leagueCode": "PL",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340262",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000001772221568",
       "gender": "unspecified",
       "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Liverpool",
+              "odds": 1.21,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Coventry City",
+              "odds": 9.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 6.75,
+              "participant": ""
+            }
+          ]
+        },
         {
           "id": "totals||2.5",
           "family": "totals",
@@ -518,13 +788,13 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.23,
+              "odds": 1.24,
               "participant": ""
             },
             {
@@ -544,135 +814,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "BTTS_Y",
-              "side": "yes",
-              "label": "Les deux équipes marquent",
-              "odds": 1.25,
-              "participant": ""
-            },
-            {
-              "code": "BTTS_N",
-              "side": "no",
-              "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 2.75,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Southampton",
-              "odds": 1.74,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Cardiff City",
-              "odds": 2.8,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.85,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "extraTotals": {
-        "4.5": {
-          "o": 2.35,
-          "u": 1.34
-        },
-        "1.5": {
-          "o": 1.04,
-          "u": 6.75
-        },
-        "3.5": {
-          "o": 1.62,
-          "u": 1.82
-        }
-      },
-      "availableMarkets": [
-        "btts",
-        "h2h",
-        "totals"
-      ],
-      "fromDayFile": true
-    },
-    {
-      "id": "cha-swansea-city-charlton-athletic",
-      "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Swansea City",
-      "away": "Charlton Athletic",
-      "leagueCode": "CHA",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340264",
-      "gender": "unspecified",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Swansea City",
-              "odds": 1.48,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Charlton Athletic",
-              "odds": 4.6,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 4.0,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "btts||None",
-          "family": "btts",
-          "key": "btts",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "BTTS_Y",
@@ -689,171 +831,20 @@
               "participant": ""
             }
           ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.52,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.96,
-              "participant": ""
-            }
-          ]
         }
       ],
       "extraTotals": {
         "1.5": {
-          "o": 1.13,
-          "u": 3.75
-        },
-        "3.5": {
-          "o": 2.25,
-          "u": 1.37
+          "o": 1.04,
+          "u": 6.5
         },
         "4.5": {
-          "o": 4.0,
-          "u": 1.12
-        }
-      },
-      "availableMarkets": [
-        "btts",
-        "h2h",
-        "totals"
-      ],
-      "fromDayFile": true
-    },
-    {
-      "id": "cha-watford-queens-park-rangers",
-      "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "leagueCode": "CHA",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340266",
-      "gender": "unspecified",
-      "markets": [
-        {
-          "id": "h2h||None",
-          "family": "h2h",
-          "key": "h2h",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "1",
-              "side": "1",
-              "label": "Victoire Watford",
-              "odds": 2.6,
-              "participant": ""
-            },
-            {
-              "code": "2",
-              "side": "2",
-              "label": "Victoire Queens Park Rangers",
-              "odds": 2.15,
-              "participant": ""
-            },
-            {
-              "code": "X",
-              "side": "X",
-              "label": "Match nul",
-              "odds": 3.35,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "totals||2.5",
-          "family": "totals",
-          "key": "totals",
-          "unit": "goals",
-          "line": 2.5,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "O2.5",
-              "side": "over",
-              "label": "Plus de 2,5 buts",
-              "odds": 1.6,
-              "participant": ""
-            },
-            {
-              "code": "U2.5",
-              "side": "under",
-              "label": "Moins de 2,5 buts",
-              "odds": 1.86,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "btts||None",
-          "family": "btts",
-          "key": "btts",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "BTTS_Y",
-              "side": "yes",
-              "label": "Les deux équipes marquent",
-              "odds": 1.5,
-              "participant": ""
-            },
-            {
-              "code": "BTTS_N",
-              "side": "no",
-              "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 2.0,
-              "participant": ""
-            }
-          ]
-        }
-      ],
-      "extraTotals": {
-        "0.5": {
-          "o": 1.01,
-          "u": 10.5
-        },
-        "3.5": {
-          "o": 2.45,
+          "o": 2.35,
           "u": 1.33
         },
-        "4.5": {
-          "o": 4.5,
-          "u": 1.1
-        },
-        "1.5": {
-          "o": 1.15,
-          "u": 3.45
+        "3.5": {
+          "o": 1.66,
+          "u": 1.8
         }
       },
       "availableMarkets": [
@@ -864,17 +855,17 @@
       "fromDayFile": true
     },
     {
-      "id": "cha-west-bromwich-albion-stoke-city",
+      "id": "liga-levante-valencia",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "West Bromwich Albion",
-      "away": "Stoke City",
-      "leagueCode": "CHA",
+      "league": "La Liga - Spain",
+      "kickoff": "2027-01-02T15:15Z",
+      "home": "Levante",
+      "away": "Valencia",
+      "leagueCode": "LIGA",
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340268",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000000872478812",
       "gender": "unspecified",
       "markets": [
         {
@@ -885,46 +876,20 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.92,
+              "odds": 1.86,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 1.56,
-              "participant": ""
-            }
-          ]
-        },
-        {
-          "id": "btts||None",
-          "family": "btts",
-          "key": "btts",
-          "unit": "match",
-          "line": null,
-          "participant": "",
-          "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
-          "outcomes": [
-            {
-              "code": "BTTS_Y",
-              "side": "yes",
-              "label": "Les deux équipes marquent",
-              "odds": 1.74,
-              "participant": ""
-            },
-            {
-              "code": "BTTS_N",
-              "side": "no",
-              "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 1.72,
+              "odds": 1.58,
               "participant": ""
             }
           ]
@@ -937,71 +902,31 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire West Bromwich Albion",
-              "odds": 2.05,
+              "label": "Victoire Levante",
+              "odds": 2.65,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Stoke City",
-              "odds": 3.0,
+              "label": "Victoire Valencia",
+              "odds": 2.55,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 3.1,
+              "odds": 3.2,
               "participant": ""
             }
           ]
-        }
-      ],
-      "extraTotals": {
-        "0.5": {
-          "o": 1.03,
-          "u": 7.5
         },
-        "3.5": {
-          "o": 3.25,
-          "u": 1.17
-        },
-        "1.5": {
-          "o": 1.28,
-          "u": 2.6
-        },
-        "4.5": {
-          "o": 7.0,
-          "u": 1.03
-        }
-      },
-      "availableMarkets": [
-        "btts",
-        "h2h",
-        "totals"
-      ],
-      "fromDayFile": true
-    },
-    {
-      "id": "cha-wrexham-afc-bolton-wanderers",
-      "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T15:00Z",
-      "home": "Wrexham AFC",
-      "away": "Bolton Wanderers",
-      "leagueCode": "CHA",
-      "bookKey": "winamax_fr",
-      "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340270",
-      "gender": "unspecified",
-      "markets": [
         {
           "id": "btts||None",
           "family": "btts",
@@ -1010,7 +935,7 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "BTTS_Y",
@@ -1027,7 +952,43 @@
               "participant": ""
             }
           ]
+        }
+      ],
+      "extraTotals": {
+        "1.5": {
+          "o": 1.27,
+          "u": 2.7
         },
+        "3.5": {
+          "o": 3.1,
+          "u": 1.2
+        },
+        "4.5": {
+          "o": 6.75,
+          "u": 1.04
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "liga2-girona-fc-sabadell-fc",
+      "sport": "football",
+      "league": "LIGA2",
+      "kickoff": "2027-01-02T15:15Z",
+      "home": "Girona FC",
+      "away": "Sabadell FC",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:27Z",
+      "oddspapiFixtureId": "id1000005472477722",
+      "gender": "unspecified",
+      "markets": [
         {
           "id": "h2h||None",
           "family": "h2h",
@@ -1036,20 +997,20 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:27Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Wrexham AFC",
-              "odds": 1.82,
+              "label": "Victoire Girona FC",
+              "odds": 1.86,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Bolton Wanderers",
-              "odds": 3.5,
+              "label": "Victoire Sabadell FC",
+              "odds": 3.4,
               "participant": ""
             },
             {
@@ -1069,13 +1030,375 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:27Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.8,
+              "odds": 1.96,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.52,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.82,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.62,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 3.45,
+          "u": 1.16
+        },
+        "1.5": {
+          "o": 1.3,
+          "u": 2.5
+        },
+        "0.5": {
+          "o": 1.03,
+          "u": 7.5
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "liga-real-sociedad-ca-osasuna",
+      "sport": "football",
+      "league": "La Liga - Spain",
+      "kickoff": "2027-01-02T17:30Z",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "leagueCode": "LIGA",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000000872478822",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.52,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.98,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Real Sociedad",
+              "odds": 1.58,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire CA Osasuna",
+              "odds": 4.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.3,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 2.1,
+          "u": 1.44
+        },
+        "4.5": {
+          "o": 3.6,
+          "u": 1.14
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "pl-bournemouth-aston-villa",
+      "sport": "football",
+      "league": "EPL",
+      "kickoff": "2027-01-02T17:30Z",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "leagueCode": "PL",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000001772221558",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Bournemouth",
+              "odds": 2.1,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Aston Villa",
+              "odds": 2.8,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.6,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.39,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 2.25,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.45,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 2.1,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "1.5": {
+          "o": 1.11,
+          "u": 4.2
+        },
+        "3.5": {
+          "o": 2.1,
+          "u": 1.46
+        },
+        "4.5": {
+          "o": 3.5,
+          "u": 1.15
+        },
+        "0.5": {
+          "o": 1.01,
+          "u": 13.0
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": true
+    },
+    {
+      "id": "liga2-real-valladolid-cf-burgos-cf",
+      "sport": "football",
+      "league": "LIGA2",
+      "kickoff": "2027-01-02T17:30Z",
+      "home": "Real Valladolid CF",
+      "away": "Burgos CF",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:27Z",
+      "oddspapiFixtureId": "id1000005472477734",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Real Valladolid CF",
+              "odds": 1.7,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Burgos CF",
+              "odds": 3.9,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.74,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.72,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.78,
               "participant": ""
             },
             {
@@ -1107,44 +1430,51 @@
         "h2h",
         "totals"
       ],
-      "fromDayFile": true
+      "fromDayFile": false
     },
     {
-      "id": "cha-burnley-sheffield-united",
+      "id": "l2-clermont-pau-fc",
       "sport": "football",
-      "league": "Championship",
-      "kickoff": "2027-01-01T17:30Z",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "leagueCode": "CHA",
+      "league": "L2",
+      "kickoff": "2027-01-02T18:00Z",
+      "home": "Clermont",
+      "away": "Pau FC",
+      "leagueCode": null,
       "bookKey": "winamax_fr",
       "book": "Winamax France",
-      "asOf": "2027-01-01T11:28:42Z",
-      "oddspapiFixtureId": "id1000001872340252",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000018272037508",
       "gender": "unspecified",
       "markets": [
         {
-          "id": "btts||None",
-          "family": "btts",
-          "key": "btts",
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
           "unit": "match",
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
-              "code": "BTTS_Y",
-              "side": "yes",
-              "label": "Les deux équipes marquent",
-              "odds": 1.56,
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Clermont",
+              "odds": 2.55,
               "participant": ""
             },
             {
-              "code": "BTTS_N",
-              "side": "no",
-              "label": "Les deux équipes ne marquent pas toutes les deux",
-              "odds": 1.9,
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Pau FC",
+              "odds": 2.4,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.25,
               "participant": ""
             }
           ]
@@ -1157,20 +1487,229 @@
           "line": 2.5,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "O2.5",
               "side": "over",
               "label": "Plus de 2,5 buts",
-              "odds": 1.7,
+              "odds": 1.84,
               "participant": ""
             },
             {
               "code": "U2.5",
               "side": "under",
               "label": "Moins de 2,5 buts",
-              "odds": 1.76,
+              "odds": 1.62,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.66,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.8,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 3.0,
+          "u": 1.21
+        },
+        "4.5": {
+          "o": 6.25,
+          "u": 1.05
+        },
+        "1.5": {
+          "o": 1.25,
+          "u": 2.75
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "l2-usl-dunkerque-boulogne",
+      "sport": "football",
+      "league": "L2",
+      "kickoff": "2027-01-02T18:00Z",
+      "home": "USL Dunkerque",
+      "away": "Boulogne",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000018272037512",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire USL Dunkerque",
+              "odds": 2.45,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Boulogne",
+              "odds": 2.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.2,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.72,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.74,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.56,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.92,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 2.7,
+          "u": 1.27
+        },
+        "1.5": {
+          "o": 1.2,
+          "u": 3.1
+        },
+        "4.5": {
+          "o": 5.2,
+          "u": 1.07
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "l2-montpellier-guingamp",
+      "sport": "football",
+      "league": "L2",
+      "kickoff": "2027-01-02T18:00Z",
+      "home": "Montpellier",
+      "away": "Guingamp",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000018272037518",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.68,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.78,
               "participant": ""
             }
           ]
@@ -1183,27 +1722,53 @@
           "line": null,
           "participant": "",
           "bookKey": "winamax_fr",
-          "asOf": "2027-01-01T11:28:42Z",
+          "asOf": "2027-01-02T09:22:25Z",
           "outcomes": [
             {
               "code": "1",
               "side": "1",
-              "label": "Victoire Burnley",
-              "odds": 2.85,
+              "label": "Victoire Montpellier",
+              "odds": 1.9,
               "participant": ""
             },
             {
               "code": "2",
               "side": "2",
-              "label": "Victoire Sheffield United",
-              "odds": 2.05,
+              "label": "Victoire Guingamp",
+              "odds": 3.35,
               "participant": ""
             },
             {
               "code": "X",
               "side": "X",
               "label": "Match nul",
-              "odds": 3.15,
+              "odds": 3.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.58,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.86,
               "participant": ""
             }
           ]
@@ -1211,16 +1776,223 @@
       ],
       "extraTotals": {
         "1.5": {
-          "o": 1.2,
-          "u": 3.1
-        },
-        "4.5": {
-          "o": 5.2,
-          "u": 1.07
+          "o": 1.18,
+          "u": 3.25
         },
         "3.5": {
           "o": 2.6,
-          "u": 1.27
+          "u": 1.29
+        },
+        "4.5": {
+          "o": 5.0,
+          "u": 1.08
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "l2-rodez-af-red-star",
+      "sport": "football",
+      "league": "L2",
+      "kickoff": "2027-01-02T18:00Z",
+      "home": "Rodez AF",
+      "away": "Red Star",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000018272037522",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Rodez AF",
+              "odds": 2.4,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Red Star",
+              "odds": 2.35,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.4,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.42,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 2.1,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 2.2,
+          "u": 1.41
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "liga-espanyol-barcelona",
+      "sport": "football",
+      "league": "La Liga - Spain",
+      "kickoff": "2027-01-02T20:00Z",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "leagueCode": "LIGA",
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000000872478810",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Espanyol",
+              "odds": 11.5,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Barcelona",
+              "odds": 1.16,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 7.5,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.18,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 3.2,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.6,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.86,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 1.54,
+          "u": 1.94
+        },
+        "4.5": {
+          "o": 2.1,
+          "u": 1.42
+        },
+        "1.5": {
+          "o": 1.02,
+          "u": 7.5
         }
       },
       "availableMarkets": [
@@ -1229,8 +2001,479 @@
         "totals"
       ],
       "fromDayFile": true
+    },
+    {
+      "id": "l1-lorient-auxerre",
+      "sport": "football",
+      "league": "L1",
+      "kickoff": "2027-01-02T20:00Z",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000003472036372",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.9,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.56,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Lorient",
+              "odds": 1.62,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Auxerre",
+              "odds": 5.4,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.9,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.86,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.58,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 3.2,
+          "u": 1.18
+        },
+        "1.5": {
+          "o": 1.27,
+          "u": 2.7
+        },
+        "4.5": {
+          "o": 6.5,
+          "u": 1.04
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "l1-as-monaco-nice",
+      "sport": "football",
+      "league": "L1",
+      "kickoff": "2027-01-02T20:00Z",
+      "home": "AS Monaco",
+      "away": "Nice",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000003472036374",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire AS Monaco",
+              "odds": 1.88,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Nice",
+              "odds": 3.55,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 3.7,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.56,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.9,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.52,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.98,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {},
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "l1-toulouse-angers",
+      "sport": "football",
+      "league": "L1",
+      "kickoff": "2027-01-02T20:00Z",
+      "home": "Toulouse",
+      "away": "Angers",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:25Z",
+      "oddspapiFixtureId": "id1000003472036378",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.52,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.98,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.68,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.78,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Toulouse",
+              "odds": 1.47,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Angers",
+              "odds": 5.8,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 4.7,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "3.5": {
+          "o": 2.25,
+          "u": 1.38
+        },
+        "1.5": {
+          "o": 1.13,
+          "u": 3.75
+        },
+        "4.5": {
+          "o": 4.0,
+          "u": 1.12
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
+    },
+    {
+      "id": "liga2-granada-cf-almeria",
+      "sport": "football",
+      "league": "LIGA2",
+      "kickoff": "2027-01-02T20:00Z",
+      "home": "Granada CF",
+      "away": "Almería",
+      "leagueCode": null,
+      "bookKey": "winamax_fr",
+      "book": "Winamax France",
+      "asOf": "2027-01-02T09:22:27Z",
+      "oddspapiFixtureId": "id1000005472477724",
+      "gender": "unspecified",
+      "markets": [
+        {
+          "id": "btts||None",
+          "family": "btts",
+          "key": "btts",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "BTTS_Y",
+              "side": "yes",
+              "label": "Les deux équipes marquent",
+              "odds": 1.62,
+              "participant": ""
+            },
+            {
+              "code": "BTTS_N",
+              "side": "no",
+              "label": "Les deux équipes ne marquent pas toutes les deux",
+              "odds": 1.84,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "totals||2.5",
+          "family": "totals",
+          "key": "totals",
+          "unit": "goals",
+          "line": 2.5,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "O2.5",
+              "side": "over",
+              "label": "Plus de 2,5 buts",
+              "odds": 1.82,
+              "participant": ""
+            },
+            {
+              "code": "U2.5",
+              "side": "under",
+              "label": "Moins de 2,5 buts",
+              "odds": 1.64,
+              "participant": ""
+            }
+          ]
+        },
+        {
+          "id": "h2h||None",
+          "family": "h2h",
+          "key": "h2h",
+          "unit": "match",
+          "line": null,
+          "participant": "",
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:27Z",
+          "outcomes": [
+            {
+              "code": "1",
+              "side": "1",
+              "label": "Victoire Granada CF",
+              "odds": 2.45,
+              "participant": ""
+            },
+            {
+              "code": "2",
+              "side": "2",
+              "label": "Victoire Almería",
+              "odds": 2.5,
+              "participant": ""
+            },
+            {
+              "code": "X",
+              "side": "X",
+              "label": "Match nul",
+              "odds": 2.95,
+              "participant": ""
+            }
+          ]
+        }
+      ],
+      "extraTotals": {
+        "1.5": {
+          "o": 1.24,
+          "u": 2.85
+        },
+        "4.5": {
+          "o": 6.0,
+          "u": 1.05
+        },
+        "3.5": {
+          "o": 2.95,
+          "u": 1.23
+        }
+      },
+      "availableMarkets": [
+        "btts",
+        "h2h",
+        "totals"
+      ],
+      "fromDayFile": false
     }
   ],
   "source": "OddsPapi (Winamax FR)",
-  "day": "2027-01-01"
+  "day": "2027-01-02"
 }

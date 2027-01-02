@@ -1457,6 +1457,80 @@
           "matches": 118
         }
       ]
+    },
+    {
+      "id": "btts-v1|2027-01-02|football",
+      "day": "2027-01-02",
+      "method": "btts",
+      "sport": "football",
+      "version": "btts-v1",
+      "createdAt": "2027-01-02T09:22:52.949Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 100,
+      "currency": "EUR",
+      "status": "pending",
+      "odds": 1.9737999999999998,
+      "probability": 0.4087517439564249,
+      "legs": [
+        {
+          "id": "football|pl-bournemouth-aston-villa|2027-01-02T17:30Z|btts|BTTS_Y",
+          "matchId": "pl-bournemouth-aston-villa",
+          "sport": "football",
+          "league": "EPL",
+          "home": "Bournemouth",
+          "away": "Aston Villa",
+          "kickoff": "2027-01-02T17:30Z",
+          "date": "2027-01-02",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.39,
+          "p": 0.6516557148991164,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        },
+        {
+          "id": "football|l2-rodez-af-red-star|2027-01-02T18:00Z|btts|BTTS_Y",
+          "matchId": "l2-rodez-af-red-star",
+          "sport": "football",
+          "league": "L2",
+          "home": "Rodez AF",
+          "away": "Red Star",
+          "kickoff": "2027-01-02T18:00Z",
+          "date": "2027-01-02",
+          "code": "BTTS_Y",
+          "label": "Les deux équipes marquent : Oui",
+          "o": 1.42,
+          "p": 0.6272510692547278,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:25Z",
+          "marketId": "btts||None",
+          "marketFamily": "btts",
+          "marketLine": null,
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "matches": 20
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "matches": 105
+        }
+      ]
     }
   ]
 }

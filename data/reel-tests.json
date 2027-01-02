@@ -1417,6 +1417,65 @@
         }
       ],
       "resultSource": "application-football-score"
+    },
+    {
+      "id": "reel-v3|2027-01-02|football",
+      "day": "2027-01-02",
+      "method": "reel",
+      "sport": "football",
+      "version": "reel-v3",
+      "createdAt": "2027-01-02T09:22:52.828Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 3,
+      "odds": 1.54,
+      "probability": 0.6235843929451578,
+      "step": 0,
+      "legs": [
+        {
+          "id": "football|football-65fb374c9824e5fc73c075002d5bf2d9|2027-01-02T15:00:00Z|h2h||None|1",
+          "matchId": "football-65fb374c9824e5fc73c075002d5bf2d9",
+          "sport": "football",
+          "gender": "unspecified",
+          "league": "EPL",
+          "home": "Brentford",
+          "away": "Crystal Palace",
+          "kickoff": "2027-01-02T15:00:00Z",
+          "date": "2027-01-02",
+          "code": "1",
+          "label": "Victoire Brentford",
+          "o": 1.54,
+          "p": 0.6235843929451578,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:00Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "marketLine": null,
+          "marketParticipant": "",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "sourceSnapshots": [
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "matches": 113,
+          "source": null
+        },
+        {
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "matches": 22,
+          "source": "OddsPapi (Winamax FR)"
+        }
+      ]
     }
   ]
 }

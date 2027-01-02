@@ -2250,6 +2250,87 @@
       ],
       "resultSource": "manual-web",
       "settledAt": "2027-01-01T19:10:00.000Z"
+    },
+    {
+      "id": "basket-tennis-v1|2027-01-02|basket",
+      "day": "2027-01-02",
+      "method": "basket",
+      "sport": "basket",
+      "version": "basket-tennis-v1",
+      "createdAt": "2027-01-02T09:22:56.891Z",
+      "mode": "paper",
+      "unitStake": 1,
+      "simulatedStake": 50,
+      "currency": "EUR",
+      "status": "pending",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": 1.52,
+      "probability": 0.5865406123636544,
+      "legs": [
+        {
+          "id": "basket|basket-oddspapi-id1100013273720174|2027-01-03T00:00:00Z|2",
+          "matchId": "basket-oddspapi-id1100013273720174",
+          "sport": "basket",
+          "gender": "unspecified",
+          "league": "USA · NBA",
+          "home": "Indiana Pacers",
+          "away": "Minnesota Timberwolves",
+          "kickoff": "2027-01-03T00:00:00Z",
+          "date": "2027-01-03",
+          "code": "2",
+          "label": "Victoire Minnesota Timberwolves",
+          "o": 1.52,
+          "p": 0.5865406123636544,
+          "bookKey": "winamax_fr",
+          "asOf": "2027-01-02T09:22:31Z",
+          "marketId": "h2h||None",
+          "marketFamily": "h2h",
+          "est": false,
+          "quoteSource": "api",
+          "probabilityMethod": "winamax-power-devig"
+        }
+      ],
+      "executionVerified": false,
+      "candidates": 2,
+      "sourceSnapshots": [
+        {
+          "sport": "basket",
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 17
+        }
+      ]
+    },
+    {
+      "id": "basket-tennis-v1|2027-01-02|tennis",
+      "day": "2027-01-02",
+      "method": "tennis",
+      "sport": "tennis",
+      "version": "basket-tennis-v1",
+      "createdAt": "2027-01-02T09:22:56.891Z",
+      "mode": "paper",
+      "unitStake": 0,
+      "simulatedStake": 0,
+      "currency": "EUR",
+      "status": "no_pick",
+      "minOdds": 1.5,
+      "maxOdds": 2.2,
+      "odds": null,
+      "probability": null,
+      "legs": [],
+      "executionVerified": false,
+      "candidates": 3,
+      "sourceSnapshots": [
+        {
+          "sport": "tennis",
+          "status": "ok",
+          "updatedAt": "2027-01-02T09:22:23.272808+00:00",
+          "source": "OddsPapi (Winamax FR)",
+          "matches": 4
+        }
+      ]
     }
   ]
 }
